@@ -39,7 +39,7 @@ def normalize_medal(value):
         "bronze": "Bronze",
     }
 
-    return medal_map.get(value, pd.NA)
+   return medal_map.get(value, value)
 
 
 def clean_year_column(df, year_col="year"):
