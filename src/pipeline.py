@@ -5,8 +5,11 @@ from collections.abc import Callable
 from typing import Any
 
 from .logging_setup import get_logger
+from .fetch_restcountries import MissingRawDataError, fetch_restcountries
 from .ingest_worldbank import ingest_worldbank
+from .integrate import MissingDependencyError, integrate_stage
 from .validate import validate_stage
+from .scrape_medals import scrape_stage
 
 LOGGER = get_logger("pipeline")
 
@@ -23,7 +26,23 @@ def not_implemented(stage_name: str) -> Callable[..., None]:
 for stage in ["ingest", "scrape", "clean", "transform", "integrate", "analysis", "validate", "figures"]:
     STAGES[stage] = not_implemented(stage)
 
-STAGES["ingest"] = ingest_worldbank
+
+
+def ingest_all(offline: bool = False, download: bool = False,
+               sample_n: int | None = None, **kwargs: Any) -> None:
+    """Ingest World Bank (R1) and REST Countries (R2) data."""
+    ingest_worldbank(offline=offline, download=download, sample_n=sample_n, **kwargs)
+    try:
+        fetch_restcountries(offline=offline, download=download, sample_n=sample_n)
+    except MissingRawDataError as error:
+        # Offline mode never touches the network; report the gap loudly. The integrate stage
+        # will stop with a clear missing-dependency message until the raw file exists.
+        LOGGER.error("REST Countries not ingested: %s", error)
+
+
+STAGES["ingest"] = ingest_all
+STAGES["scrape"] = scrape_stage
+STAGES["integrate"] = integrate_stage
 STAGES["validate"] = validate_stage
 
 
@@ -46,10 +65,17 @@ def main() -> int:
     """Run one or all stages."""
     args = parse_args()
     if args.stage:
-        STAGES[args.stage](offline=args.offline, download=args.download, sample_n=args.sample)
+        try:
+            STAGES[args.stage](offline=args.offline, download=args.download, sample_n=args.sample)
+        except MissingDependencyError as error:
+            LOGGER.error("stage %s cannot run:\n%s", args.stage, error)
+            return 2
     else:
         for name, stage in STAGES.items():
-            stage(offline=args.offline, download=args.download, sample_n=args.sample)
+            try:
+                stage(offline=args.offline, download=args.download, sample_n=args.sample)
+            except MissingDependencyError as error:
+                LOGGER.error("stage %s skipped, missing upstream inputs:\n%s", name, error)
     return 0
 
 
