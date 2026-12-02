@@ -1,102 +1,104 @@
 """Cleaning utilities placeholder for R4."""
 
-from pathlib import Path
-from datetime import datetime
-import re
+
+
+
 import pandas as pd
-import yaml
 
 
-def load_config(config_path="config.yaml"):
-   
-    config_path = Path(config_path)
-
-    if not config_path.exists():
-        raise FileNotFoundError(
-            f"Configuration file not found: {config_path}"
-        )
-
-    with open(config_path, "r", encoding="utf-8") as file:
-        config = yaml.safe_load(file)
-
-    return config
-
-
-def get_project_path(path_key, config_path="config.yaml"):
-
-    config_path = Path(config_path).resolve()
-    project_root = config_path.parent
-
-    config = load_config(config_path)
-
-    relative_path = config["paths"][path_key]
-
-    return project_root / relative_path
-
-
-def log_step(
-    step,
-    column,
-    rule,
-    rows_affected,
-    before,
-    after
-):
-   
-
-    reports_dir = get_project_path("reports")
-    reports_dir.mkdir(parents=True, exist_ok=True)
-
-    changelog_path = reports_dir / "cleaning_changelog.csv"
-
-    log_entry = pd.DataFrame([{
-        "step": step,
-        "column": column,
-        "rule": rule,
-        "rows_affected": rows_affected,
-        "before": before,
-        "after": after
-    }])
-
+def normalize_text(value):
     
-    log_entry.to_csv(
-        changelog_path,
-        mode="a",
-        header=not changelog_path.exists(),
-        index=False,
-        encoding="utf-8-sig"
-    )
+    if pd.isna(value):
+        return pd.NA
 
-    return changelog_path
+    value = str(value).strip()
+    return pd.NA if value == "" else value
 
 
-def reject_rows(df, reason, source):
-   
-
-    if not isinstance(df, pd.DataFrame):
-        raise TypeError("df must be a pandas DataFrame")
-
-    rejected_dir = get_project_path("rejected")
-    rejected_dir.mkdir(parents=True, exist_ok=True)
-
-    source_name = Path(str(source)).stem
-    source_name = re.sub(r"[^A-Za-z0-9_-]", "_", source_name)
-
-    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
-
-    output_path = rejected_dir / (
-        f"{source_name}_rejected_{timestamp}.csv"
-    )
-
-    rejected_df = df.copy()
-
+def normalize_text_columns(df, columns):
     
-    rejected_df["reject_reason"] = reason
+    df = df.copy()
 
-    rejected_df.to_csv(
-        output_path,
-        index=False,
-        encoding="utf-8-sig"
+    for col in columns:
+        if col in df.columns:
+            df[col] = df[col].map(normalize_text)
+
+    return df
+
+
+def normalize_medal(value):
+    
+    if pd.isna(value):
+        return pd.NA
+
+    value = str(value).strip().lower()
+
+    medal_map = {
+        "gold": "Gold",
+        "silver": "Silver",
+        "bronze": "Bronze",
+    }
+
+    return medal_map.get(value, pd.NA)
+
+
+def clean_year_column(df, year_col="year"):
+  
+    df = df.copy()
+
+    if year_col not in df.columns:
+        raise KeyError(f"Required column not found: {year_col}")
+
+    df[year_col] = pd.to_numeric(df[year_col], errors="coerce")
+    df[year_col] = df[year_col].astype("Int64")
+
+    return df
+
+
+def remove_exact_duplicates(df):
+   
+    before = len(df)
+    cleaned = df.drop_duplicates().copy()
+    removed = before - len(cleaned)
+
+    return cleaned, removed
+
+
+def validate_required_columns(df, required_columns):
+    
+    missing = [col for col in required_columns if col not in df.columns]
+
+    if missing:
+        raise ValueError(f"Missing required columns: {missing}")
+
+
+def quality_report(df):
+  
+    return pd.DataFrame({
+        "column": df.columns,
+        "missing_values": [df[col].isna().sum() for col in df.columns],
+        "missing_percent": [
+            round(df[col].isna().mean() * 100, 2)
+            for col in df.columns
+        ],
+        "data_type": [str(df[col].dtype) for col in df.columns],
+        "unique_values": [df[col].nunique(dropna=True) for col in df.columns],
+    })
+
+
+def validate_medal_values(df, medal_col="medal"):
+    
+    allowed = {"Gold", "Silver", "Bronze"}
+
+    if medal_col not in df.columns:
+        raise KeyError(f"Required column not found: {medal_col}")
+
+    invalid = (
+        df[medal_col].dropna()
+        .loc[lambda s: ~s.isin(allowed)]
+        .unique()
+        .tolist()
     )
 
-    return output_path
+    return invalid
+
