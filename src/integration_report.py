@@ -55,21 +55,23 @@ def write_integration_report(merge_log: list[dict[str, Any]], unmatched: pd.Data
 
 
 def write_figure_3(merge_log: list[dict[str, Any]], path: Path) -> None:
-    """Sorted bar chart of matched / left-only / right-only rows for the main (medals x countries) merge."""
+    """Sorted horizontal bar chart of outcomes for the main medals/countries merge."""
     if not merge_log:
         raise ValueError("Merge log is empty; cannot draw Figure 3")
     main = next((m for m in merge_log if m["name"] == MAIN_MERGE), merge_log[0])
-    counts = {"Matched": main["matched_rows"], "Left-only": main["left_only_rows"],
-              "Right-only": main["right_only_rows"]}
-    ordered = sorted(counts.items(), key=lambda item: item[1], reverse=True)
-    fig, ax = plt.subplots(figsize=(7, 4.5))
-    bars = ax.bar([k for k, _ in ordered], [v for _, v in ordered], color="#4C78A8")
-    ax.bar_label(bars, padding=2)
+    counts = pd.DataFrame({
+        "outcome": ["Matched", "Left-only", "Right-only"],
+        "rows": [main["matched_rows"], main["left_only_rows"], main["right_only_rows"]],
+    }).set_index("outcome").sort_values("rows", ascending=False)
+    ax = counts.plot(kind="barh", legend=False, color="#4C78A8", figsize=(7, 4.5))
+    ax.invert_yaxis()
+    for bars in ax.containers:
+        ax.bar_label(bars, padding=2)
     ax.set_title(f"Merge row counts: {main['name']}")
-    ax.set_xlabel("Merge outcome")
-    ax.set_ylabel("Number of rows")
-    fig.tight_layout()
+    ax.set_xlabel("Rows (count)")
+    ax.set_ylabel("Merge outcome")
+    ax.figure.tight_layout()
     path.parent.mkdir(parents=True, exist_ok=True)
-    fig.savefig(path)
-    plt.close(fig)
+    ax.figure.savefig(path)
+    plt.close(ax.figure)
     LOGGER.info("Wrote %s", path)

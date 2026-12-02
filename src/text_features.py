@@ -60,7 +60,7 @@ _HOST_STAR_RE = re.compile(r"[*✱†‡§¶]")                                 
 _NBSP_RE = re.compile(r"[\u00a0\u200b\u200c\u200d\ufeff]+")
 _WHITESPACE_RE = re.compile(r"\s{2,}")
 # Exactly three UPPERCASE letters inside parentheses: (USA) (URS) (EUN) (ROC); not (host) or (AUS 1)
-_NOC_CODE_RE = re.compile(r"\(\s*([A-Z]{3})\s*\)")
+NOC_RE = r"\(\s*([A-Z]{3})\s*\)"
 
 
 # ---------------------------------------------------------------------------
@@ -111,7 +111,7 @@ def extract_noc_code(text: str) -> str | None:
     """
     if not isinstance(text, str):
         return None
-    match = _NOC_CODE_RE.search(unicodedata.normalize("NFC", text))
+    match = re.search(NOC_RE, unicodedata.normalize("NFC", text))
     return match.group(1) if match else None
 
 

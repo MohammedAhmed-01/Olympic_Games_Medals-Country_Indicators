@@ -230,10 +230,20 @@ class TestAddTextFeatures:
 class TestNewRoleFunctions:
     @pytest.mark.parametrize("text,expected", [
         ("United States (USA)", "USA"),
+        ("ROC (ROC)[a]", "ROC"),
         ("France (FRA)*", "FRA"),
         ("Soviet Union (URS)", "URS"),
         ("Unified Team (EUN)", "EUN"),
-        ("ROC (ROC) [a]", "ROC"),
+        ("East Germany (GDR)", "GDR"),
+        ("West Germany (FRG)", "FRG"),
+        ("Russian Olympic Committee (ROC)", "ROC"),
+        ("AIN (AIN)", "AIN"),
+        ("Czechoslovakia (TCH)", "TCH"),
+        ("Yugoslavia (YUG)", "YUG"),
+        ("Australasia (ANZ)", "ANZ"),
+        ("Bohemia (BOH)", "BOH"),
+        ("Mixed team (ZZX)", "ZZX"),
+        ("Japan *", None),
         ("Australia (host)", None),
         ("Soviet Union", None),
         ("", None),
@@ -252,6 +262,8 @@ class TestNewRoleFunctions:
     def test_strip_host_marker(self):
         assert strip_host_marker("France*") == "France"
         assert strip_host_marker("Japan \u2020") == "Japan"
+        assert extract_noc_code("Japan *") is None
+        assert extract_noc_code("Soviet Union") is None
 
     def test_add_text_features_has_noc_code(self):
         df = pd.DataFrame({"team_original": ["United States (USA)", "Soviet Union"]})

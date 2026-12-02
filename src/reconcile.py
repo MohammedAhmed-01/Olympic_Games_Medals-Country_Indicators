@@ -1,6 +1,7 @@
-"""Reconcile available ingestion row counts before running validation."""
+"""Reconcile raw, final and rejected records across available project sources."""
 
 import io
+import json
 import zipfile
 from pathlib import Path
 from typing import Any
@@ -12,7 +13,7 @@ from .logging_setup import get_logger
 
 
 LOGGER = get_logger("reconcile")
-ROW_COUNT_COLUMNS = ["source", "raw", "final", "rejected"]
+ROW_COUNT_COLUMNS = ["source", "raw", "final", "rejected", "difference"]
 
 
 def _worldbank_raw_count(zip_path: Path, indicator: str) -> int:
@@ -30,56 +31,89 @@ def _worldbank_raw_count(zip_path: Path, indicator: str) -> int:
     return len(frame)
 
 
-def _row_count(path: Path) -> int:
+def _csv_count(path: Path) -> int:
     return len(pd.read_csv(path))
 
 
+def _rejected_count(path: Path) -> int:
+    return _csv_count(path) if path.exists() else 0
+
+
+def _checked_row(source: str, raw: int, final: int, rejected: int) -> dict[str, Any]:
+    difference = raw - final - rejected
+    if difference != 0:
+        raise ValueError(
+            f"Row-count reconciliation failed for {source}: "
+            f"raw {raw} != final {final} + rejected {rejected} (difference {difference})"
+        )
+    return {
+        "source": source,
+        "raw": raw,
+        "final": final,
+        "rejected": rejected,
+        "difference": difference,
+    }
+
+
 def build_row_counts() -> pd.DataFrame:
-    """Write counts only for sources with both raw and ingested rows available."""
-    raw_dir = PROJECT_ROOT / "data" / "raw"
-    interim_dir = PROJECT_ROOT / "data" / "interim"
-    rejected_dir = PROJECT_ROOT / "data" / "rejected"
-    sources: list[tuple[str, str, str]] = [
-        ("population", "SP.POP.TOTL.zip", "wb_population_raw.csv"),
-        ("gdp", "NY.GDP.MKTP.CD.zip", "wb_gdp_raw.csv"),
-    ]
+    """Write per-source counts, explicitly marking unavailable downstream outputs pending."""
+    raw_dir = PROJECT_ROOT / str(get("paths", "raw"))
+    interim_dir = PROJECT_ROOT / str(get("paths", "interim"))
+    rejected_dir = PROJECT_ROOT / str(get("paths", "rejected"))
     rows: list[dict[str, Any]] = []
-    for source, archive_name, output_name in sources:
+
+    worldbank_sources = [
+        ("wb_population", "SP.POP.TOTL.zip", "wb_population_raw.csv",
+         str(get("worldbank", "population_indicator"))),
+        ("wb_gdp", "NY.GDP.MKTP.CD.zip", "wb_gdp_raw.csv",
+         str(get("worldbank", "gdp_indicator"))),
+    ]
+    for source, archive_name, output_name, indicator in worldbank_sources:
         raw_path = raw_dir / archive_name
         final_path = interim_dir / output_name
-        if not raw_path.exists() or not final_path.exists():
-            LOGGER.warning(
-                "Row-count reconciliation skipped for %s: raw archive or ingested table is missing",
-                source,
-            )
-            continue
-        indicator = (
-            str(get("worldbank", "population_indicator"))
-            if source == "population"
-            else str(get("worldbank", "gdp_indicator"))
-        )
-        raw_count = _worldbank_raw_count(raw_path, indicator)
-        final_count = _row_count(final_path)
         rejected_path = rejected_dir / f"{source}_rejected.csv"
-        rejected_count = _row_count(rejected_path) if rejected_path.exists() else 0
-        rows.append({
-            "source": source,
-            "raw": raw_count,
-            "final": final_count,
-            "rejected": rejected_count,
-        })
+        if not raw_path.exists():
+            LOGGER.warning("Row-count reconciliation pending and skipped for %s: raw archive is missing", source)
+            continue
+        rejected = _rejected_count(rejected_path)
+        raw = _worldbank_raw_count(raw_path, indicator)
+        if not final_path.exists():
+            LOGGER.warning("Row-count reconciliation pending and skipped for %s: final output is missing", source)
+            continue
+        rows.append(_checked_row(source, raw, _csv_count(final_path), rejected))
 
-    pending = [
-        ("countries_api", raw_dir / "restcountries_all.json", interim_dir / "countries_api.csv"),
-        ("medals_clean", interim_dir / "medals_parsed", interim_dir / "medals_clean.csv"),
-        ("indicators_long", interim_dir / "indicators_long.csv", interim_dir / "indicators_long.csv"),
-    ]
-    for source, raw_path, final_path in pending:
-        if not raw_path.exists() or not final_path.exists():
-            LOGGER.warning("Row-count reconciliation skipped for %s: upstream/downstream output is pending", source)
+    countries_raw = raw_dir / "restcountries_all.json"
+    countries_final = interim_dir / "countries_api.csv"
+    countries_rejected = _rejected_count(rejected_dir / "countries_api_rejected.csv")
+    if countries_raw.exists():
+        payload = json.loads(countries_raw.read_text(encoding="utf-8"))
+        raw = len(payload)
+        if countries_final.exists():
+            rows.append(_checked_row(
+                "countries_api", raw, _csv_count(countries_final), countries_rejected
+            ))
+        else:
+            LOGGER.warning("Row-count reconciliation pending and skipped for countries_api: final output is missing")
+    else:
+        LOGGER.warning("Row-count reconciliation pending and skipped for countries_api: raw response is missing")
+
+    parsed_dir = interim_dir / "medals_parsed"
+    parsed_files = sorted(parsed_dir.glob("games_*.csv")) if parsed_dir.exists() else []
+    medals_rejected = _rejected_count(rejected_dir / "scrape_failures.csv")
+    medals_final = interim_dir / "medals_clean.csv"
+    if parsed_files:
+        raw = sum(_csv_count(path) for path in parsed_files)
+        if medals_final.exists():
+            rows.append(_checked_row(
+                "medals_parsed", raw, _csv_count(medals_final), medals_rejected
+            ))
+        else:
+            LOGGER.warning("Row-count reconciliation pending and skipped for medals_parsed: cleaned output is missing")
+    else:
+        LOGGER.warning("Row-count reconciliation pending and skipped for medals_parsed: parsed input is missing")
 
     result = pd.DataFrame(rows, columns=ROW_COUNT_COLUMNS)
-    report_path = PROJECT_ROOT / "reports" / "row_counts.csv"
+    report_path = PROJECT_ROOT / str(get("paths", "reports")) / "row_counts.csv"
     report_path.parent.mkdir(parents=True, exist_ok=True)
     result.to_csv(report_path, index=False, encoding="utf-8")
     LOGGER.info("Wrote row-count reconciliation: %s (%d sources)", report_path, len(result))

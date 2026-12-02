@@ -63,26 +63,52 @@ def _process_csv(csv_path: Path, output_name: str, skiprows: int,
         )
     if sample_n is not None:
         frame = frame.iloc[:sample_n].copy()
-    output_path = PROJECT_ROOT / "data" / "interim" / output_name
+        output_file = f"{Path(output_name).stem}_sample{Path(output_name).suffix}"
+    else:
+        output_file = output_name
+    output_path = PROJECT_ROOT / str(get("paths", "interim")) / output_file
     output_path.parent.mkdir(parents=True, exist_ok=True)
     frame.to_csv(output_path, index=False, encoding="utf-8")
     LOGGER.info("Shape after cleaning: %s", frame.shape)
     return frame
 
 
+def _write_country_metadata(extracted_dir: Path, sample_n: int | None) -> Path:
+    """Write the complete World Bank country metadata table, never a sampled subset."""
+    candidates = sorted(extracted_dir.glob("Metadata_Country_*.csv"))
+    if not candidates:
+        raise FileNotFoundError(f"No World Bank country metadata CSV found in {extracted_dir}")
+    output_path = PROJECT_ROOT / str(get("paths", "interim")) / "wb_country_metadata.csv"
+    if sample_n is not None and output_path.exists():
+        LOGGER.info("Sample mode: retaining existing full country metadata %s", output_path)
+        return output_path
+    metadata = pd.read_csv(candidates[0], encoding="utf-8-sig")
+    unnamed = [column for column in metadata.columns if str(column).startswith("Unnamed")]
+    if unnamed:
+        metadata = metadata.drop(columns=unnamed)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    metadata.to_csv(output_path, index=False, encoding="utf-8")
+    LOGGER.info("Wrote full World Bank country metadata: %s (%d rows)", output_path, len(metadata))
+    return output_path
+
+
 def ingest_worldbank(offline: bool = False, download: bool = False,
                      sample_n: int | None = None, **_: Any) -> None:
     """Download or reuse both World Bank bulk indicators."""
+    from .games_index import prepare_games_index
+
+    prepare_games_index(offline=offline, download=download, sample_n=sample_n)
     population_indicator = str(get("worldbank", "population_indicator"))
     gdp_indicator = str(get("worldbank", "gdp_indicator"))
     template = str(get("worldbank", "download_url_template"))
     skiprows = int(get("worldbank", "skiprows"))
-    raw_dir = PROJECT_ROOT / "data" / "raw"
+    raw_dir = PROJECT_ROOT / str(get("paths", "raw"))
     raw_dir.mkdir(parents=True, exist_ok=True)
     indicators = [
         (population_indicator, "wb_population_raw.csv", "SP.POP.TOTL.zip"),
         (gdp_indicator, "wb_gdp_raw.csv", "NY.GDP.MKTP.CD.zip"),
     ]
+    metadata_written = False
     for indicator, output_name, zip_name in indicators:
         zip_path = raw_dir / zip_name
         extracted_dir = raw_dir / zip_name.replace(".zip", "")
@@ -117,5 +143,11 @@ def ingest_worldbank(offline: bool = False, download: bool = False,
                 f"Offline mode has no saved raw file for {indicator}: {zip_path}"
             )
         verify_manifest()
+        if not metadata_written:
+            _write_country_metadata(extracted_dir, sample_n)
+            metadata_written = True
         data_csv = _find_data_csv(extracted_dir, indicator)
         _process_csv(data_csv, output_name, skiprows, sample_n)
+    from .profiling import run_profiling
+
+    run_profiling(sample_n=sample_n)

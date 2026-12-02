@@ -6,7 +6,7 @@ from typing import Any
 
 import pandas as pd
 
-from .config import PROJECT_ROOT
+from .config import PROJECT_ROOT, get
 from .logging_setup import get_logger
 
 
@@ -99,7 +99,7 @@ COUNTRY_COLUMNS = ["cca2", "cioc", "name_common", "name_official", "region", "su
 
 
 def input_paths() -> dict[str, Path]:
-    interim = PROJECT_ROOT / "data" / "interim"
+    interim = PROJECT_ROOT / str(get("paths", "interim"))
     return {
         "medals_stacked": interim / "medals_stacked.csv",
         "countries_api": interim / "countries_api.csv",
@@ -110,11 +110,14 @@ def input_paths() -> dict[str, Path]:
 
 def output_dirs(sample_n: int | None) -> dict[str, Path]:
     """Sample runs write below ``sample/`` subfolders so production outputs are never replaced."""
-    final = PROJECT_ROOT / "data" / "final"
-    reports = PROJECT_ROOT / "reports"
+    final = PROJECT_ROOT / str(get("paths", "final"))
+    reports = PROJECT_ROOT / str(get("paths", "reports"))
     if sample_n is not None:
         final, reports = final / "sample", reports / "sample"
-    return {"final": final, "reports": reports, "figures": reports / "figures"}
+    figures = PROJECT_ROOT / str(get("paths", "figures"))
+    if sample_n is not None:
+        figures = reports / "figures"
+    return {"final": final, "reports": reports, "figures": figures}
 
 
 def check_inputs(paths: dict[str, Path]) -> None:
@@ -152,7 +155,7 @@ def apply_team_mapping(medals: pd.DataFrame) -> pd.DataFrame:
     """If medals carry no country_code yet, attach R4's team_mapping.csv (many teams-rows to one mapping row)."""
     if "country_code" in medals.columns:
         return medals
-    mapping_path = PROJECT_ROOT / "data" / "interim" / "team_mapping.csv"
+    mapping_path = PROJECT_ROOT / str(get("paths", "interim")) / "team_mapping.csv"
     if not mapping_path.exists():
         raise MissingDependencyError(
             "medals_stacked.csv has no country_code column and data/interim/team_mapping.csv (R4) does not exist"
@@ -172,17 +175,26 @@ def integrate(medals: pd.DataFrame, countries: pd.DataFrame, indicators: pd.Data
     _require_columns(indicators, ["country_code", "year"], "indicators_long")
     medals = attach_held_year(medals, games_index)
 
-    country_ref = countries[["cca3"] + COUNTRY_COLUMNS].rename(columns={"cca3": "country_code"})
+    medal_columns = list(medals.columns)
+    country_ref = countries[["cca3", "name_common", "region", "subregion"]].rename(
+        columns={"cca3": "country_code"}
+    )
     step1 = merge_checked(medals, country_ref, on="country_code", expected="many_to_one",
                           name="medals_stacked_x_countries_api")
 
-    indicator_ref = indicators.rename(columns={"year": "held_year"}).copy()
+    indicator_ref = indicators[["country_code", "year", "population", "gdp_usd"]].rename(
+        columns={"year": "held_year"}
+    ).copy()
     indicator_ref["held_year"] = pd.to_numeric(indicator_ref["held_year"]).astype("Int64")
     step2 = merge_checked(step1, indicator_ref, on=["country_code", "held_year"], expected="many_to_one",
                           name="medals_countries_x_indicators_long")
     if len(step2) != len(medals):
         raise MergeCardinalityError("Integration changed the number of medal rows")
-    return step2
+    output_columns = medal_columns + [
+        column for column in ["name_common", "region", "subregion", "population", "gdp_usd"]
+        if column not in medal_columns
+    ]
+    return step2[output_columns]
 
 
 def teams_without_country(final: pd.DataFrame) -> pd.DataFrame:
@@ -249,6 +261,7 @@ def integrate_stage(offline: bool = False, download: bool = False,
                     unresolved_codes(medals["country_code"], countries) or "none")
     final = integrate(medals, countries, indicators, games_index)
     out["final"].mkdir(parents=True, exist_ok=True)
+    out["reports"].mkdir(parents=True, exist_ok=True)
     final.to_csv(out["final"] / "medals_by_games_team.csv", index=False, encoding="utf-8")
 
     if "mapping_type" in final.columns:
@@ -263,7 +276,10 @@ def integrate_stage(offline: bool = False, download: bool = False,
         LOGGER.warning("Egypt case study skipped: %s", error)
 
     unmatched = unmatched_country_info(final)
-    save_merge_log(PROJECT_ROOT / "data" / "interim" / ("merge_log_sample.json" if sample_n else "merge_log.json"))
+    interim = PROJECT_ROOT / str(get("paths", "interim"))
+    if sample_n is not None:
+        interim = interim / "sample"
+    save_merge_log(interim / "merge_log.json")
     write_integration_report(MERGE_LOG, unmatched, out["reports"] / "integration_report.md")
     write_figure_3(MERGE_LOG, out["figures"] / "figure_3_merge_counts.png")
     LOGGER.info("Integration complete: %d rows written to %s", len(final), out["final"] / "medals_by_games_team.csv")
