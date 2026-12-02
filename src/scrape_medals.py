@@ -14,8 +14,8 @@ Responsibilities
 Output files
 ------------
 data/raw/wikipedia/{games_year}_medal_table.html   – raw cached pages (sacred)
-data/interim/medals_raw.csv                        – flat extracted rows
-data/interim/medals_stacked.csv                    – same, text features added
+data/interim/medals_parsed/games_{games_year}.csv  – parsed medal rows
+data/rejected/scrape_failures.csv                  – pages that could not be parsed
 """
 
 from __future__ import annotations
@@ -35,7 +35,14 @@ from bs4 import BeautifulSoup, Tag
 from . import manifest
 from .config import PROJECT_ROOT, get
 from .logging_setup import get_logger
-from .text_features import add_text_features
+from .noc_crosswalk import lookup_noc_code
+from .text_features import (
+    extract_noc_code,
+    has_special_marker,
+    normalize_team_name,
+    strip_footnotes,
+    strip_host_marker,
+)
 
 
 LOGGER = get_logger("scrape_medals")
@@ -45,28 +52,22 @@ LOGGER = get_logger("scrape_medals")
 # ---------------------------------------------------------------------------
 
 PLACEHOLDER_EMAIL_MARKER = "<<FILL:"
-STANDARD_COLUMNS = [
+PARSED_COLUMNS = [
     "games_year",
-    "held_year",
-    "games_name",
-    "rank",
-    "team_original",
+    "rank_raw",
+    "team_raw",
+    "team_text_clean",
+    "noc_code",
     "gold",
     "silver",
     "bronze",
-    "total",
-    "source_url",
-    "layout_type",
+    "total_raw",
+    "host_flag",
+    "source_layout",
 ]
 
-# Rows that Wikipedia inserts as a summary / totals line — skip them.
-_TOTALS_PATTERN = re.compile(
-    r"total|combined|nation|noc|\ball\b",
-    re.IGNORECASE,
-)
-
-# Superscripts and bracket markers that may appear inside <td> cells
-_CELL_JUNK_RE = re.compile(r"\[\w+\]|[*†‡§✱]|[\u00b2\u00b3\u00b9\u2070-\u209f]")
+LIVE_REQUESTS_THIS_RUN = 0
+TOTALS_DISCREPANCIES: list[dict[str, Any]] = []
 
 
 # ---------------------------------------------------------------------------
@@ -274,12 +275,16 @@ def _fetch_live(url: str, user_agent: str, delay: float, timeout: float = 30.0) 
     requests.HTTPError
         The article request itself returned an HTTP error status.
     """
+    global LIVE_REQUESTS_THIS_RUN
     _robots_checker.check(url, user_agent)   # raises on disallow or fetch failure
     headers = {"User-Agent": user_agent}
     LOGGER.info("Downloading: %s", url)
+    LIVE_REQUESTS_THIS_RUN += 1
     resp = requests.get(url, headers=headers, timeout=timeout)
-    resp.raise_for_status()
-    time.sleep(delay)
+    try:
+        resp.raise_for_status()
+    finally:
+        time.sleep(delay)
     LOGGER.info("Downloaded %d bytes from %s", len(resp.content), url)
     return resp.content
 
@@ -346,7 +351,7 @@ def fetch_page(
 
 def load_games_index() -> pd.DataFrame:
     """Read data/interim/games_index.csv and return in-scope rows only."""
-    idx_path = PROJECT_ROOT / "data" / "interim" / "games_index.csv"
+    idx_path = PROJECT_ROOT / str(get("paths", "interim")) / "games_index.csv"
     if not idx_path.exists():
         raise FileNotFoundError(f"games_index.csv not found: {idx_path}")
     df = pd.read_csv(idx_path, encoding="utf-8")
@@ -361,499 +366,352 @@ def load_games_index() -> pd.DataFrame:
 # Cell-value parsing helpers
 # ---------------------------------------------------------------------------
 
-def _clean_cell(cell: Tag) -> str:
-    """Return stripped text of a BeautifulSoup <td>/<th> cell, removing junk."""
-    text = cell.get_text(separator=" ")
-    text = _CELL_JUNK_RE.sub("", text)
-    # Replace non-breaking spaces
-    text = text.replace("\u00a0", " ").replace("\u200b", "")
-    return text.strip()
+_TOTAL_COUNT_RE = re.compile(
+    r"^\s*totals?\s*\(\s*([\d,]+)\s+(?:nocs?|nations?|entries|teams?|countries)\b",
+    re.IGNORECASE,
+)
 
 
-def _parse_int(value: str) -> int | None:
-    """Parse an integer from a cell string; return None when non-numeric."""
-    cleaned = re.sub(r"[^\d]", "", value)
-    return int(cleaned) if cleaned else None
+class UnknownLayoutError(ValueError):
+    """Raised when a medal table's column headers do not match a known layout."""
 
 
-def _parse_rank(value: str) -> int | None:
-    """Parse a rank cell; handles ties expressed as plain integers."""
-    return _parse_int(re.sub(r"[^0-9]", "", value.split()[0] if value.strip() else ""))
+def _cell_text(cell: Tag | None) -> str:
+    """Return visible text from a cell without altering its source markers."""
+    return cell.get_text(" ", strip=True).replace("\u00a0", " ") if cell is not None else ""
 
 
-def _is_totals_row(cells: list[str]) -> bool:
-    """Return True if the row looks like a totals/summary row to skip."""
-    combined = " ".join(cells[:3])
-    return bool(_TOTALS_PATTERN.search(combined))
-
-
-# ---------------------------------------------------------------------------
-# Layout detection
-# ---------------------------------------------------------------------------
-
-def _get_medal_tables(soup: BeautifulSoup) -> list[Tag]:
-    """Return candidate medal-table elements from the page."""
-    tables = soup.find_all("table", class_=re.compile(r"wikitable"))
-    return tables
-
-
-def _header_texts(table: Tag) -> list[str]:
-    """Return normalised header text from the first <tr> that contains <th> cells."""
+def _layout_grid(table: Tag) -> list[tuple[Tag, dict[int, Tag]]]:
+    """Map table cells to logical columns, respecting cells that span rows."""
+    rows: list[tuple[Tag, dict[int, Tag]]] = []
+    occupied: dict[int, int] = {}
     for row in table.find_all("tr"):
-        headers = row.find_all("th")
-        if headers:
-            return [h.get_text(strip=True).lower() for h in headers]
-    return []
+        cells = row.find_all(["th", "td"], recursive=False)
+        positions: dict[int, Tag] = {}
+        new_spans: dict[int, int] = {}
+        column = 0
+        for cell in cells:
+            while column in occupied:
+                column += 1
+            colspan = max(1, int(cell.get("colspan", 1)))
+            rowspan = max(1, int(cell.get("rowspan", 1)))
+            positions[column] = cell
+            if rowspan > 1:
+                for offset in range(colspan):
+                    new_spans[column + offset] = rowspan - 1
+            column += colspan
+        occupied = {col: remaining - 1 for col, remaining in occupied.items() if remaining > 1}
+        for col, remaining in new_spans.items():
+            occupied[col] = max(occupied.get(col, 0), remaining)
+        rows.append((row, positions))
+    return rows
 
 
-def detect_layout(table: Tag) -> str:
-    """Return one of 'type1', 'type2', 'type3', or 'unknown' for the given table.
+def _header_and_columns(table: Tag) -> tuple[int, dict[str, int], list[str]]:
+    """Find medal headings and map recognized column names to logical positions."""
+    for row_index, (row, cells) in enumerate(_layout_grid(table)):
+        if not row.find_all("th"):
+            continue
+        labels = [""] * (max(cells, default=-1) + 1)
+        for column, cell in cells.items():
+            labels[column] = _cell_text(cell).casefold()
+        joined = " ".join(labels)
+        has_recognized_structure = re.search(
+            r"\b(?:rank|team|noc|nation)\b", joined
+        )
+        has_medal_heading = re.search(r"\b(?:gold|silver|bronze)\b", joined)
+        if not has_recognized_structure and not has_medal_heading:
+            continue
+        columns: dict[str, int] = {}
+        for column, label in enumerate(labels):
+            if re.search(r"\bgold\b", label):
+                columns.setdefault("gold", column)
+            elif re.search(r"\bsilver\b", label):
+                columns.setdefault("silver", column)
+            elif re.search(r"\bbronze\b", label):
+                columns.setdefault("bronze", column)
+            elif re.search(r"\btotal\b", label):
+                columns.setdefault("total_raw", column)
+            elif re.search(r"\brank\b", label):
+                columns.setdefault("rank", column)
+            elif re.search(r"\b(?:nation|team|noc|country)\b", label):
+                columns.setdefault("team", column)
+        return row_index, columns, labels
+    return -1, {}, []
 
-    Layout type determination
-    -------------------------
-    type1 — Modern (≈ 2000–present): wikitable sortable, header includes
-            "team (noc)" or "team" and "gold".
-    type2 — Mid-era (≈ 1960–1996): plain wikitable, header includes
-            "nation" and "gold".
-    type3 — Early (≈ 1896–1956): plain wikitable, no "gold" / "silver" header
-            or only "nation" column plus three numeric columns.
-    """
-    headers = _header_texts(table)
-    headers_joined = " ".join(headers)
 
-    has_gold = "gold" in headers_joined
-    has_team_noc = "team" in headers_joined and "noc" in headers_joined
-    has_nation = "nation" in headers_joined
-    has_rank = "rank" in headers_joined
-    is_sortable = "sortable" in " ".join(table.get("class", []))
+def _as_table_list(tables: Tag | list[Tag] | tuple[Tag, ...]) -> list[Tag]:
+    if isinstance(tables, Tag):
+        return [tables]
+    return list(tables)
 
-    if has_gold and (has_team_noc or is_sortable):
-        return "type1"
-    if has_gold and has_nation:
-        return "type2"
-    if has_nation or has_gold:
-        return "type3"
+
+def detect_layout(tables: Tag | list[Tag] | tuple[Tag, ...]) -> str:
+    """Classify a medal table from its named team and rank headers."""
+    for table in _as_table_list(tables):
+        header_index, columns, labels = _header_and_columns(table)
+        if header_index < 0:
+            continue
+        header = " ".join(labels)
+        has_rank = "rank" in columns
+        if has_rank and re.search(r"\b(?:team|noc)\b", header):
+            return "type1"
+        if has_rank and re.search(r"\bnation\b", header):
+            return "type2"
+        if not has_rank:
+            return "type3"
     return "unknown"
 
 
-# ---------------------------------------------------------------------------
-# Layout-specific extractors
-# ---------------------------------------------------------------------------
+def _is_totals_row(row: Tag, row_cells: dict[int, Tag]) -> bool:
+    classes = {str(name).casefold() for name in row.get("class", [])}
+    first_cell = _cell_text(row_cells[min(row_cells)]) if row_cells else ""
+    return "sortbottom" in classes or first_cell.casefold().lstrip().startswith("total")
 
-def _build_record(
-    rank: int | None,
-    team_original: str,
-    gold: int | None,
-    silver: int | None,
-    bronze: int | None,
-    total: int | None,
-    meta: dict[str, Any],
-    layout_type: str,
-) -> dict[str, Any]:
-    """Assemble a standardised medal record dict."""
-    return {
-        "games_year": meta["games_year"],
-        "held_year": meta["held_year"],
-        "games_name": meta["games_name"],
-        "rank": rank,
-        "team_original": team_original,
-        "gold": gold,
-        "silver": silver,
-        "bronze": bronze,
-        "total": total if total is not None else (
-            (gold or 0) + (silver or 0) + (bronze or 0)
-        ),
-        "source_url": meta["source_url"],
-        "layout_type": layout_type,
-    }
+
+def _text_at(row_cells: dict[int, Tag], column: int | None) -> str:
+    return _cell_text(row_cells.get(column)) if column is not None else ""
+
+
+def _count_text(text: str) -> str:
+    """Remove only presentational footnote and host markers from a text value."""
+    return strip_host_marker(strip_footnotes(text))
+
+
+def _sum_count_text(values: list[str]) -> int | None:
+    """Sum integer-looking source values for totals checks, without changing output text."""
+    try:
+        return sum(int(value.replace(",", "")) for value in values)
+    except ValueError:
+        return None
 
 
 def _extract_rows_generic(
     table: Tag,
     meta: dict[str, Any],
-    layout_type: str,
-    has_rank_col: bool,
+    source_layout: str,
 ) -> list[dict[str, Any]]:
-    """Generic row extractor shared by all layout types.
-
-    Finds the positions of gold/silver/bronze/total columns from the header
-    row, then iterates data rows.
-    """
-    # ----- locate header row -----
-    header_row = None
-    for row in table.find_all("tr"):
-        ths = row.find_all("th")
-        if ths and len(ths) >= 3:
-            header_row = row
-            break
-    if header_row is None:
-        LOGGER.warning("No header row found in table for %s", meta["games_year"])
+    """Extract text-preserving records using named headers and explicit fallbacks."""
+    header_index, columns, _ = _header_and_columns(table)
+    if header_index < 0:
         return []
 
-    headers_raw = [_clean_cell(h).lower() for h in header_row.find_all(["th", "td"])]
-
-    # Map column names to indices
-    col_idx: dict[str, int] = {}
-    for i, h in enumerate(headers_raw):
-        if re.search(r"\bgold\b", h):
-            col_idx.setdefault("gold", i)
-        elif re.search(r"\bsilver\b", h):
-            col_idx.setdefault("silver", i)
-        elif re.search(r"\bbronze\b", h):
-            col_idx.setdefault("bronze", i)
-        elif re.search(r"\btotal\b", h):
-            col_idx.setdefault("total", i)
-        elif re.search(r"\brank\b", h):
-            col_idx.setdefault("rank", i)
-        elif re.search(r"\bnation\b|\bteam\b|\bnoc\b|\bcountry\b", h):
-            col_idx.setdefault("team", i)
-
-    # Fallback positional guesses when headers are absent/unusual
-    ncols = len(headers_raw)
-    if "team" not in col_idx:
-        col_idx["team"] = 1 if has_rank_col else 0
-    if "gold" not in col_idx and ncols >= 4:
-        col_idx["gold"] = col_idx["team"] + 1
-    if "silver" not in col_idx and ncols >= 5:
-        col_idx["silver"] = col_idx.get("gold", 1) + 1
-    if "bronze" not in col_idx and ncols >= 6:
-        col_idx["bronze"] = col_idx.get("silver", 2) + 1
-    if "total" not in col_idx and ncols >= 7:
-        col_idx["total"] = col_idx.get("bronze", 3) + 1
-
-    records: list[dict[str, Any]] = []
-
-    for row in table.find_all("tr"):
-        # Skip header rows and rows with only <th> cells
-        cells = row.find_all(["td", "th"])
-        if not cells:
-            continue
-        # Skip purely header rows
-        if all(c.name == "th" for c in cells):
-            continue
-        # Skip rows that use a "sortbottom" / totals class
-        row_classes = " ".join(row.get("class", []))
-        if "sortbottom" in row_classes or "total" in row_classes.lower():
-            continue
-
-        texts = [_clean_cell(c) for c in cells]
-        if len(texts) < 2:
-            continue
-        if _is_totals_row(texts):
-            continue
-
-        # -- rank --
-        rank_val: int | None = None
-        if "rank" in col_idx and col_idx["rank"] < len(texts):
-            rank_val = _parse_rank(texts[col_idx["rank"]])
-
-        # -- team name --
-        team_idx = col_idx.get("team", 0)
-        if team_idx >= len(texts):
-            continue
-        team_cell = cells[team_idx]
-        # Prefer the linked text (the actual team name without NOC code)
-        link = team_cell.find("a")
-        if link:
-            team_raw = link.get_text(separator=" ", strip=True)
-        else:
-            team_raw = texts[team_idx]
-        # Strip any trailing NOC code like "(USA)" already in the text
-        # but keep it in team_original for provenance
-        team_original = _CELL_JUNK_RE.sub("", team_raw).strip()
-        # Remove nbsp and invisible chars
-        team_original = team_original.replace("\u00a0", " ").replace("\u200b", "").strip()
-
-        if not team_original:
-            continue
-
-        # -- medal counts --
-        def _get_int(key: str) -> int | None:
-            idx = col_idx.get(key)
-            if idx is None or idx >= len(texts):
-                return None
-            return _parse_int(texts[idx])
-
-        gold = _get_int("gold")
-        silver = _get_int("silver")
-        bronze = _get_int("bronze")
-        total = _get_int("total")
-
-        if gold is None and silver is None and bronze is None:
-            continue  # Row with no medal data — skip
-
-        records.append(
-            _build_record(rank_val, team_original, gold, silver, bronze, total, meta, layout_type)
+    if "team" not in columns:
+        columns["team"] = 1 if "rank" in columns else 0
+        LOGGER.warning(
+            "games_year=%s: team header missing; using positional column fallback %d",
+            meta.get("games_year"), columns["team"],
         )
+    for offset, medal in enumerate(("gold", "silver", "bronze"), start=1):
+        if medal not in columns:
+            columns[medal] = columns["team"] + offset
+            LOGGER.warning(
+                "games_year=%s: %s header missing; using positional column fallback %d",
+                meta.get("games_year"), medal, columns[medal],
+            )
 
+    grid = _layout_grid(table)
+    records: list[dict[str, Any]] = []
+    totals_row: dict[int, Tag] | None = None
+    declared_rows: int | None = None
+
+    for row, row_cells in grid[header_index + 1:]:
+        if _is_totals_row(row, row_cells):
+            totals_row = row_cells
+            first_cell = _cell_text(row_cells[min(row_cells)]) if row_cells else ""
+            match = _TOTAL_COUNT_RE.search(first_cell)
+            if match:
+                declared_rows = int(match.group(1).replace(",", ""))
+            continue
+        if not row.find_all("td"):
+            continue
+
+        team_cell = row_cells.get(columns["team"])
+        if team_cell is None:
+            continue
+        team_raw = _cell_text(team_cell)
+        if not team_raw:
+            continue
+
+        medal_text = {
+            key: _count_text(_text_at(row_cells, columns.get(key)))
+            for key in ("gold", "silver", "bronze")
+        }
+        if not any(medal_text.values()):
+            continue
+
+        records.append({
+            "games_year": int(meta["games_year"]),
+            "rank_raw": _count_text(_text_at(row_cells, columns.get("rank"))),
+            "team_raw": team_raw,
+            "team_text_clean": normalize_team_name(team_raw),
+            "noc_code": extract_noc_code(team_raw)
+            or lookup_noc_code(team_raw, int(meta["games_year"])),
+            "gold": medal_text["gold"],
+            "silver": medal_text["silver"],
+            "bronze": medal_text["bronze"],
+            "total_raw": _count_text(_text_at(row_cells, columns.get("total_raw"))),
+            "host_flag": has_special_marker(team_raw),
+            "source_layout": source_layout,
+        })
+
+    mismatches: dict[str, Any] = {"games_year": int(meta["games_year"]), "issues": []}
+    if declared_rows is not None and declared_rows != len(records):
+        mismatches["issues"].append(
+            f"parsed {len(records)} rows but Totals row says {declared_rows} NOCs"
+        )
+    if totals_row is not None:
+        for medal in ("gold", "silver", "bronze"):
+            parsed_sum = _sum_count_text([record[medal] for record in records])
+            totals_value = _count_text(_text_at(totals_row, columns.get(medal)))
+            try:
+                declared_sum = int(totals_value.replace(",", ""))
+            except ValueError:
+                continue
+            if parsed_sum is not None and parsed_sum != declared_sum:
+                mismatches["issues"].append(
+                    f"{medal} sum {parsed_sum}; Totals row says {declared_sum}"
+                )
+    if mismatches["issues"]:
+        TOTALS_DISCREPANCIES.append(mismatches)
+        LOGGER.warning(
+            "games_year=%d totals-row mismatch: %s",
+            mismatches["games_year"], "; ".join(mismatches["issues"]),
+        )
     return records
 
 
 def extract_layout_type1(table: Tag, meta: dict[str, Any]) -> list[dict[str, Any]]:
-    """Extract from modern wikitable sortable layout (≈ 2000–present).
-
-    Columns: Rank | Team (NOC) | Gold | Silver | Bronze | Total
-    """
-    return _extract_rows_generic(table, meta, layout_type="type1", has_rank_col=True)
+    """Parse tables with a Team/NOC and Rank header."""
+    return _extract_rows_generic(table, meta, "type1")
 
 
 def extract_layout_type2(table: Tag, meta: dict[str, Any]) -> list[dict[str, Any]]:
-    """Extract from mid-era plain wikitable layout (≈ 1960–1996).
-
-    Columns: Rank | Nation | Gold | Silver | Bronze | Total
-    """
-    return _extract_rows_generic(table, meta, layout_type="type2", has_rank_col=True)
+    """Parse tables with a Nation and Rank header."""
+    return _extract_rows_generic(table, meta, "type2")
 
 
 def extract_layout_type3(table: Tag, meta: dict[str, Any]) -> list[dict[str, Any]]:
-    """Extract from early-era plain wikitable layout (≈ 1896–1956).
-
-    Columns may omit Rank entirely: Nation | Gold | Silver | Bronze | Total
-    """
-    return _extract_rows_generic(table, meta, layout_type="type3", has_rank_col=False)
+    """Parse tables without a Rank column."""
+    return _extract_rows_generic(table, meta, "type3")
 
 
-# ---------------------------------------------------------------------------
-# Top-level extraction dispatcher
-# ---------------------------------------------------------------------------
 
-def extract_medals_from_html(
-    html: bytes | str,
-    meta: dict[str, Any],
-) -> list[dict[str, Any]]:
-    """Parse *html* and return a list of standardised medal records.
-
-    Tries each medal-table candidate in the page; dispatches to the
-    appropriate layout extractor; returns the first successful result.
-
-    Parameters
-    ----------
-    html:
-        Raw HTML bytes or string of the Wikipedia medal-table page.
-    meta:
-        Dict with keys: games_year, held_year, games_name, source_url.
-    """
+def parse_page(html: bytes | str, meta: dict[str, Any] | pd.Series) -> pd.DataFrame:
+    """Parse one medal table into the exact text-preserving parsed schema."""
+    page = meta.to_dict() if isinstance(meta, pd.Series) else dict(meta)
     soup = BeautifulSoup(html, "lxml")
-    tables = _get_medal_tables(soup)
-
-    if not tables:
-        LOGGER.warning("No wikitable found on page for games_year=%s", meta.get("games_year"))
-        return []
-
+    medal_tables = [
+        table for table in soup.find_all("table", class_=re.compile(r"wikitable"))
+        if _header_and_columns(table)[0] >= 0
+    ]
     extractors = {
         "type1": extract_layout_type1,
         "type2": extract_layout_type2,
         "type3": extract_layout_type3,
     }
-
-    for table in tables:
+    unknown_tables: list[Tag] = []
+    for table in medal_tables:
         layout = detect_layout(table)
-        LOGGER.info(
-            "games_year=%s: detected layout %s (table headers: %s)",
-            meta.get("games_year"), layout, _header_texts(table)[:6],
-        )
-
         extractor = extractors.get(layout)
         if extractor is None:
-            LOGGER.warning(
-                "games_year=%s: unsupported layout '%s'; attempting type3 fallback.",
-                meta.get("games_year"), layout,
-            )
-            extractor = extract_layout_type3
-
-        records = extractor(table, meta)
-        if records:
-            return records
-        LOGGER.info(
-            "games_year=%s: no rows extracted with layout %s; trying next table.",
-            meta.get("games_year"), layout,
-        )
-
-    LOGGER.error("games_year=%s: failed to extract any medal rows.", meta.get("games_year"))
-    return []
-
-
-# ---------------------------------------------------------------------------
-# Scrape orchestration
-# ---------------------------------------------------------------------------
-
-def scrape_all_medals(
-    offline: bool = False,
-    download: bool = False,
-    force_refresh: bool = False,
-) -> pd.DataFrame:
-    """Scrape or load all in-scope Games pages and return a combined DataFrame.
-
-    Parameters
-    ----------
-    offline:
-        Read only from local cache; raise if any page is missing.
-    download:
-        Allow live HTTP downloads for missing pages.
-    force_refresh:
-        Re-download all pages even when cached (use sparingly).
-
-    Returns
-    -------
-    pd.DataFrame with columns defined in STANDARD_COLUMNS.
-    """
-    games = load_games_index()
-    all_records: list[dict[str, Any]] = []
-    stats = {"cached": 0, "downloaded": 0, "failed": 0}
-
-    for _, row in games.iterrows():
-        year = int(row["games_year"])
-        held = int(row["held_year"])
-        name = str(row["games_name"])
-        url = str(row["url"])
-
-        meta = {
-            "games_year": year,
-            "held_year": held,
-            "games_name": name,
-            "source_url": url,
-        }
-
-        try:
-            html_bytes, source = fetch_page(
-                url=url,
-                games_year=year,
-                offline=offline,
-                download=download,
-                force_refresh=force_refresh,
-            )
-            stats[source] += 1
-        except (FileNotFoundError, RuntimeError, requests.HTTPError) as exc:
-            LOGGER.error("games_year=%d: fetch failed: %s", year, exc)
-            stats["failed"] += 1
+            unknown_tables.append(table)
             continue
-
-        records = extract_medals_from_html(html_bytes, meta)
-        if not records:
-            LOGGER.warning("games_year=%d: zero rows extracted.", year)
-        else:
-            LOGGER.info("games_year=%d: extracted %d rows (source=%s).", year, len(records), source)
-        all_records.extend(records)
-
-    if not all_records:
-        LOGGER.warning("No medal records extracted across all Games pages.")
-        return pd.DataFrame(columns=STANDARD_COLUMNS)
-
-    df = pd.DataFrame(all_records, columns=STANDARD_COLUMNS)
-    LOGGER.info(
-        "Scraping complete: %d total rows, %d pages cached, %d downloaded, %d failed.",
-        len(df), stats["cached"], stats["downloaded"], stats["failed"],
-    )
-    return df
+        records = extractor(table, page)
+        if records:
+            return pd.DataFrame(records, columns=PARSED_COLUMNS)
+    if unknown_tables:
+        year = page.get("games_year", "unknown")
+        LOGGER.error("games_year=%s: unknown medal-table layout; no positional fallback", year)
+        raise UnknownLayoutError(f"games_year={year}: unknown medal-table layout")
+    LOGGER.warning("games_year=%s: no medal table rows parsed", page.get("games_year"))
+    return pd.DataFrame(columns=PARSED_COLUMNS)
 
 
-# ---------------------------------------------------------------------------
-# Saving outputs
-# ---------------------------------------------------------------------------
-
-def save_medals_raw(df: pd.DataFrame) -> Path:
-    """Write data/interim/medals_raw.csv (extracted rows before text features)."""
-    out = PROJECT_ROOT / "data" / "interim" / "medals_raw.csv"
-    out.parent.mkdir(parents=True, exist_ok=True)
-    df.to_csv(out, index=False, encoding="utf-8")
-    LOGGER.info("Wrote medals_raw.csv: %d rows → %s", len(df), out)
-    return out
+def _failure_row(year: int, url: str, reason: str) -> dict[str, Any]:
+    return {"games_year": year, "url": url, "reject_reason": reason}
 
 
-def save_medals_stacked(df: pd.DataFrame) -> Path:
-    """Write data/interim/medals_stacked.csv (with text features; Integration Lead input)."""
-    enriched = add_text_features(df, source_col="team_original")
-    out = PROJECT_ROOT / "data" / "interim" / "medals_stacked.csv"
-    out.parent.mkdir(parents=True, exist_ok=True)
-    enriched.to_csv(out, index=False, encoding="utf-8")
-    LOGGER.info("Wrote medals_stacked.csv: %d rows → %s", len(enriched), out)
-    return out
-
-
-# ---------------------------------------------------------------------------
-# Scraping report
-# ---------------------------------------------------------------------------
-
-def _count_cached_pages(games: pd.DataFrame) -> dict[str, int]:
-    cached = sum(1 for y in games["games_year"] if is_cached(int(y)))
-    return {"cached": cached, "missing": len(games) - cached}
+def _noc_coverage_rows(games: pd.DataFrame, df: pd.DataFrame) -> tuple[list[str], list[str]]:
+    per_game: list[str] = []
+    no_codes: list[str] = []
+    for year in games["games_year"].astype(int):
+        part = df.loc[df["games_year"] == year] if not df.empty else pd.DataFrame(columns=PARSED_COLUMNS)
+        count = int(part["noc_code"].notna().sum()) if not part.empty else 0
+        rows = len(part)
+        share = count / rows if rows else None
+        display_share = f"{share:.1%}" if share is not None else "n/a"
+        per_game.append(f"| {year} | {count} | {rows} | {display_share} |")
+        if rows and count == 0:
+            no_codes.append(str(year))
+    return per_game, no_codes
 
 
 def write_scraping_report(
     df: pd.DataFrame,
     games: pd.DataFrame,
     stats: dict[str, Any],
+    failures: list[dict[str, Any]],
+    report_path: Path | None = None,
 ) -> Path:
-    """Write reports/scraping_report.md and return its path."""
-    out = PROJECT_ROOT / "reports" / "scraping_report.md"
+    """Write run-derived page, row, layout, NOC-coverage and totals-check results."""
+    out = report_path or (PROJECT_ROOT / str(get("paths", "reports")) / "scraping_report.md")
     out.parent.mkdir(parents=True, exist_ok=True)
-
-    year_counts = df.groupby("games_year").size().reset_index(name="rows") if not df.empty else pd.DataFrame()
-    layout_counts = df["layout_type"].value_counts().to_dict() if not df.empty and "layout_type" in df.columns else {}
-    cache_info = _count_cached_pages(games)
+    page_layouts = (
+        df.drop_duplicates("games_year").groupby("source_layout").size().to_dict()
+        if not df.empty else {}
+    )
+    year_counts = df.groupby("games_year").size() if not df.empty else pd.Series(dtype=int)
+    coverage_rows, no_code_games = _noc_coverage_rows(games, df)
+    total_rows = len(df)
+    coded_rows = int(df["noc_code"].notna().sum()) if not df.empty else 0
+    overall_share = coded_rows / total_rows if total_rows else 0.0
 
     lines = [
-        "# Scraping Report — Role 3: Scraping & Text Lead",
-        "",
-        f"Generated: {_utc_now()}",
-        "",
-        "## Summary",
-        "",
-        f"| Metric | Value |",
-        f"|--------|-------|",
+        "# Scraping Report — Role 3: Scraping & Text Lead", "",
+        f"Generated: {_utc_now()}", "", "## Summary", "",
+        "| Metric | Value |", "|---|---:|",
         f"| Games pages in scope | {len(games)} |",
-        f"| Pages read from cache | {stats.get('cached', cache_info['cached'])} |",
-        f"| Pages downloaded (live) | {stats.get('downloaded', 0)} |",
-        f"| Pages failed | {stats.get('failed', 0)} |",
-        f"| Total medal rows extracted | {len(df)} |",
-        f"| Distinct Games years | {df['games_year'].nunique() if not df.empty else 0} |",
-        f"| Layout types detected | {len(layout_counts)} ({', '.join(layout_counts.keys())}) |",
-        "",
-        "## Table Layouts Detected",
-        "",
-        "| Layout | Pages |",
-        "|--------|-------|",
+        f"| Pages read from cache | {stats['cached']} |",
+        f"| Pages downloaded live | {stats['downloaded']} |",
+        f"| Live requests this run | {LIVE_REQUESTS_THIS_RUN} |",
+        f"| Parsed Games pages | {len(df['games_year'].unique()) if not df.empty else 0} |",
+        f"| Failed Games pages | {len(failures)} |",
+        f"| Parsed medal rows | {total_rows} |",
+        f"| Overall NOC coverage | {coded_rows}/{total_rows} ({overall_share:.1%}) |", "",
+        "## Pages per layout", "", "| Layout | Pages |", "|---|---:|",
     ]
-    for lt, cnt in layout_counts.items():
-        lines.append(f"| {lt} | {cnt} |")
-
-    lines += [
-        "",
-        "## Rows Extracted per Games Year",
-        "",
-        "| games_year | rows |",
-        "|------------|------|",
-    ]
-    if not year_counts.empty:
-        for _, r in year_counts.iterrows():
-            lines.append(f"| {int(r['games_year'])} | {int(r['rows'])} |")
-
-    lines += [
-        "",
-        "## Layout Descriptions",
-        "",
-        "- **type1** — Modern wikitable sortable (≈ 2000–present). Columns: Rank, Team (NOC), Gold, Silver, Bronze, Total.",
-        "- **type2** — Mid-era plain wikitable (≈ 1960–1996). Columns: Rank, Nation, Gold, Silver, Bronze, Total.",
-        "- **type3** — Early-era plain wikitable (≈ 1896–1956). Columns: Nation, Gold, Silver, Bronze, Total (Rank may be absent).",
-        "",
-        "## Known Limitations",
-        "",
-        "- Rows with zero medals in all three columns are dropped (they would inflate team counts).",
-        "- The \"Totals\" summary row at the bottom of each table is excluded.",
-        "- NOC codes in parentheses (e.g. '(USA)') are stripped; `team_original` retains the linked team name from Wikipedia.",
-        "- Some early Games (1896–1912) may have footnotes in the team column that require manual review by Role 4.",
-        "- Live scraping requires a real email address in config.yaml → scraper.user_agent.",
-        "- This report reflects the last run only; re-run to update counts.",
-    ]
-
+    lines.extend(f"| {layout} | {count} |" for layout, count in sorted(page_layouts.items()))
+    lines.extend([
+        "", "## Rows and NOC coverage per Games", "",
+        "| games_year | rows with noc_code | parsed rows | coverage |",
+        "|---:|---:|---:|---:|",
+        *coverage_rows,
+        "", "### Games with zero NOC codes", "",
+        ", ".join(no_code_games) if no_code_games else "None", "",
+        "## Rows parsed per Games", "", "| games_year | rows |", "|---:|---:|",
+    ])
+    lines.extend(f"| {int(year)} | {int(count)} |" for year, count in year_counts.items())
+    lines.extend(["", "## Totals-row mismatches", ""])
+    if TOTALS_DISCREPANCIES:
+        for item in TOTALS_DISCREPANCIES:
+            for issue in item["issues"]:
+                lines.append(f"- {item['games_year']}: {issue}.")
+    else:
+        lines.append("None.")
+    lines.extend(["", "## Failures", ""])
+    if failures:
+        lines.extend(
+            f"- {failure['games_year']} ({failure['url']}): {failure['reject_reason']}"
+            for failure in failures
+        )
+    else:
+        lines.append("None.")
+    lines.append("")
     out.write_text("\n".join(lines), encoding="utf-8")
     LOGGER.info("Wrote scraping report: %s", out)
     return out
 
-
-# ---------------------------------------------------------------------------
-# Pipeline entry point
-# ---------------------------------------------------------------------------
 
 def scrape_stage(
     offline: bool = False,
@@ -861,67 +719,76 @@ def scrape_stage(
     sample_n: int | None = None,
     **_: Any,
 ) -> None:
-    """Pipeline entry: scrape/load medal pages, save interim CSVs and report.
-
-    Called by src/pipeline.py:
-        python -m src.pipeline --offline --stage scrape
-        python -m src.pipeline --download --stage scrape
-    """
-    LOGGER.info(
-        "scrape_stage: offline=%s download=%s sample_n=%s", offline, download, sample_n
-    )
+    """Parse in-scope cached/live Games pages into isolated parsed CSVs."""
+    global LIVE_REQUESTS_THIS_RUN
+    LIVE_REQUESTS_THIS_RUN = 0
+    TOTALS_DISCREPANCIES.clear()
     games = load_games_index()
-
-    all_records: list[dict[str, Any]] = []
-    stats: dict[str, int] = {"cached": 0, "downloaded": 0, "failed": 0}
-
-    if sample_n is not None:
+    is_sample = sample_n is not None
+    if is_sample:
         games = games.head(sample_n).copy()
-        LOGGER.info("Sample mode: processing first %d Games entries.", len(games))
+    interim_dir = PROJECT_ROOT / str(get("paths", "interim"))
+    reports_dir = PROJECT_ROOT / str(get("paths", "reports"))
+    rejected_root = PROJECT_ROOT / str(get("paths", "rejected"))
+    parsed_dir = interim_dir / "medals_parsed"
+    rejected_dir = rejected_root
+    report_path = reports_dir / "scraping_report.md"
+    if is_sample:
+        parsed_dir = parsed_dir / "sample"
+        rejected_dir = rejected_dir / "sample"
+        report_path = reports_dir / "sample" / "scraping_report.md"
+    parsed_dir.mkdir(parents=True, exist_ok=True)
+    rejected_dir.mkdir(parents=True, exist_ok=True)
+
+    failures: list[dict[str, Any]] = []
+    pages: list[pd.DataFrame] = []
+    stats = {"cached": 0, "downloaded": 0, "failed": 0}
 
     for _, row in games.iterrows():
-        year = int(row["games_year"])
-        held = int(row["held_year"])
-        name = str(row["games_name"])
-        url = str(row["url"])
-
-        meta = {
-            "games_year": year,
-            "held_year": held,
-            "games_name": name,
-            "source_url": url,
-        }
-
+        year, url = int(row["games_year"]), str(row["url"])
+        output_path = parsed_dir / f"games_{year}.csv"
+        if output_path.exists():
+            output_path.unlink()
         try:
-            html_bytes, source = fetch_page(
-                url=url,
-                games_year=year,
-                offline=offline,
-                download=download,
-            )
-            # fetch_page returns "cache" or "download"; map to stats keys
-            if source == "cache":
-                stats["cached"] += 1
-            else:
-                stats["downloaded"] += 1
-        except (FileNotFoundError, RuntimeError, requests.HTTPError) as exc:
-            LOGGER.error("games_year=%d: fetch failed: %s", year, exc)
+            html, source = fetch_page(url, year, offline=offline, download=download)
+        except (FileNotFoundError, RuntimeError, requests.RequestException, RobotsError) as error:
+            LOGGER.error("games_year=%d: fetch failed: %s", year, error)
+            failures.append(_failure_row(year, url, str(error)))
             stats["failed"] += 1
             continue
 
-        records = extract_medals_from_html(html_bytes, meta)
-        if records:
-            LOGGER.info("games_year=%d: %d rows (source=%s)", year, len(records), source)
-        else:
-            LOGGER.warning("games_year=%d: 0 rows extracted.", year)
-        all_records.extend(records)
+        stats["cached" if source == "cache" else "downloaded"] += 1
+        try:
+            parsed = parse_page(html, row)
+        except UnknownLayoutError as error:
+            failures.append(_failure_row(year, url, str(error)))
+            stats["failed"] += 1
+            continue
+        if parsed.empty:
+            failures.append(_failure_row(year, url, "zero medal rows parsed"))
+            stats["failed"] += 1
+            continue
+        parsed.to_csv(output_path, index=False, encoding="utf-8")
+        pages.append(parsed)
+        LOGGER.info("games_year=%d: parsed %d rows (source=%s, layout=%s)",
+                    year, len(parsed), source, parsed["source_layout"].iloc[0])
 
-    if all_records:
-        df = pd.DataFrame(all_records, columns=STANDARD_COLUMNS)
-    else:
-        df = pd.DataFrame(columns=STANDARD_COLUMNS)
+    failures_path = rejected_dir / "scrape_failures.csv"
+    pd.DataFrame(failures, columns=["games_year", "url", "reject_reason"]).to_csv(
+        failures_path, index=False, encoding="utf-8"
+    )
+    parsed_file_count = len(pages)
+    if len(games) != parsed_file_count + len(failures):
+        raise RuntimeError(
+            f"Scrape coverage invariant failed: {len(games)} Games != "
+            f"{parsed_file_count} parsed files + {len(failures)} failures"
+        )
+    LOGGER.info("Scrape coverage invariant: %d Games = %d parsed files + %d failures",
+                len(games), parsed_file_count, len(failures))
+    combined = pd.concat(pages, ignore_index=True) if pages else pd.DataFrame(columns=PARSED_COLUMNS)
+    LOGGER.info("live requests this run: %d", LIVE_REQUESTS_THIS_RUN)
+    write_scraping_report(combined, games, stats, failures, report_path)
+    from .profiling import run_profiling
 
-    save_medals_raw(df)
-    save_medals_stacked(df)
-    write_scraping_report(df, games, stats)
-    LOGGER.info("scrape_stage complete: %d medal rows total.", len(df))
+    run_profiling(sample_n=sample_n)
+    LOGGER.info("scrape_stage complete: %d medal rows parsed.", len(combined))

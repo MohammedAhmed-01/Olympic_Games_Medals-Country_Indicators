@@ -1,0 +1,45 @@
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout
+1960,1,Soviet Union,Soviet Union,URS,43,29,31,103,False,type1
+1960,2,United States,United States,USA,34,21,16,71,False,type1
+1960,3,Italy *,Italy,ITA,13,10,13,36,True,type1
+1960,4,United Team of Germany,United Team of Germany,EUA,12,19,11,42,False,type1
+1960,5,Australia,Australia,AUS,8,8,6,22,False,type1
+1960,6,Turkey,Turkey,TUR,7,2,0,9,False,type1
+1960,7,Hungary,Hungary,HUN,6,8,7,21,False,type1
+1960,8,Japan,Japan,JPN,4,7,7,18,False,type1
+1960,9,Poland,Poland,POL,4,6,11,21,False,type1
+1960,10,Czechoslovakia,Czechoslovakia,TCH,3,2,3,8,False,type1
+1960,11,Romania,Romania,ROU,3,1,6,10,False,type1
+1960,12,Great Britain,Great Britain,GBR,2,6,12,20,False,type1
+1960,13,Denmark,Denmark,DEN,2,3,1,6,False,type1
+1960,14,New Zealand,New Zealand,NZL,2,0,1,3,False,type1
+1960,15,Bulgaria,Bulgaria,BUL,1,3,3,7,False,type1
+1960,16,Sweden,Sweden,SWE,1,2,3,6,False,type1
+1960,17,Finland,Finland,FIN,1,1,3,5,False,type1
+1960,18,Austria,Austria,AUT,1,1,0,2,False,type1
+1960,,Yugoslavia,Yugoslavia,YUG,1,1,0,2,False,type1
+1960,20,Pakistan,Pakistan,PAK,1,0,1,2,False,type1
+1960,21,Ethiopia,Ethiopia,ETH,1,0,0,1,False,type1
+1960,,Greece,Greece,GRE,1,0,0,1,False,type1
+1960,,Norway,Norway,NOR,1,0,0,1,False,type1
+1960,24,Switzerland,Switzerland,SUI,0,3,3,6,False,type1
+1960,25,France,France,FRA,0,2,3,5,False,type1
+1960,26,Belgium,Belgium,BEL,0,2,2,4,False,type1
+1960,27,Iran,Iran,IRI,0,1,3,4,False,type1
+1960,28,Netherlands,Netherlands,NED,0,1,2,3,False,type1
+1960,,South Africa,South Africa,RSA,0,1,2,3,False,type1
+1960,30,Argentina,Argentina,ARG,0,1,1,2,False,type1
+1960,,United Arab Republic,United Arab Republic,RAU,0,1,1,2,False,type1
+1960,32,Canada,Canada,CAN,0,1,0,1,False,type1
+1960,,Formosa,Formosa,RCF,0,1,0,1,False,type1
+1960,,Ghana,Ghana,GHA,0,1,0,1,False,type1
+1960,,India,India,IND,0,1,0,1,False,type1
+1960,,Morocco,Morocco,MAR,0,1,0,1,False,type1
+1960,,Portugal,Portugal,POR,0,1,0,1,False,type1
+1960,,Singapore,Singapore,SGP,0,1,0,1,False,type1
+1960,39,Brazil,Brazil,BRA,0,0,2,2,False,type1
+1960,,British West Indies,British West Indies,BWI,0,0,2,2,False,type1
+1960,41,Iraq,Iraq,IRQ,0,0,1,1,False,type1
+1960,,Mexico,Mexico,MEX,0,0,1,1,False,type1
+1960,,Spain,Spain,ESP,0,0,1,1,False,type1
+1960,,Venezuela,Venezuela,VEN,0,0,1,1,False,type1

@@ -1,29 +1,70 @@
 # Scraping Report — Role 3: Scraping & Text Lead
 
-Generated: 2026-11-30T20:17:25Z
+Generated: 2026-12-02T15:15:38Z
 
 ## Summary
 
 | Metric | Value |
-|--------|-------|
+|---|---:|
 | Games pages in scope | 30 |
-| Pages read from cache | 0 |
-| Pages downloaded (live) | 30 |
-| Pages failed | 0 |
-| Total medal rows extracted | 1431 |
-| Distinct Games years | 30 |
-| Layout types detected | 1 (type1) |
+| Pages read from cache | 30 |
+| Pages downloaded live | 0 |
+| Live requests this run | 0 |
+| Parsed Games pages | 30 |
+| Failed Games pages | 0 |
+| Parsed medal rows | 1431 |
+| Overall NOC coverage | 1431/1431 (100.0%) |
 
-## Table Layouts Detected
+## Pages per layout
 
 | Layout | Pages |
-|--------|-------|
-| type1 | 1431 |
+|---|---:|
+| type1 | 22 |
+| type2 | 8 |
 
-## Rows Extracted per Games Year
+## Rows and NOC coverage per Games
+
+| games_year | rows with noc_code | parsed rows | coverage |
+|---:|---:|---:|---:|
+| 1896 | 11 | 11 | 100.0% |
+| 1900 | 19 | 19 | 100.0% |
+| 1904 | 8 | 8 | 100.0% |
+| 1908 | 19 | 19 | 100.0% |
+| 1912 | 19 | 19 | 100.0% |
+| 1920 | 22 | 22 | 100.0% |
+| 1924 | 27 | 27 | 100.0% |
+| 1928 | 33 | 33 | 100.0% |
+| 1932 | 28 | 28 | 100.0% |
+| 1936 | 32 | 32 | 100.0% |
+| 1948 | 38 | 38 | 100.0% |
+| 1952 | 43 | 43 | 100.0% |
+| 1956 | 38 | 38 | 100.0% |
+| 1960 | 44 | 44 | 100.0% |
+| 1964 | 41 | 41 | 100.0% |
+| 1968 | 44 | 44 | 100.0% |
+| 1972 | 48 | 48 | 100.0% |
+| 1976 | 41 | 41 | 100.0% |
+| 1980 | 36 | 36 | 100.0% |
+| 1984 | 47 | 47 | 100.0% |
+| 1988 | 52 | 52 | 100.0% |
+| 1992 | 64 | 64 | 100.0% |
+| 1996 | 79 | 79 | 100.0% |
+| 2000 | 80 | 80 | 100.0% |
+| 2004 | 74 | 74 | 100.0% |
+| 2008 | 87 | 87 | 100.0% |
+| 2012 | 86 | 86 | 100.0% |
+| 2016 | 86 | 86 | 100.0% |
+| 2020 | 93 | 93 | 100.0% |
+| 2024 | 92 | 92 | 100.0% |
+
+### Games with zero NOC codes
+
+None
+
+## Rows parsed per Games
 
 | games_year | rows |
-|------------|------|
+|---:|---:|
 | 1896 | 11 |
 | 1900 | 19 |
 | 1904 | 8 |
@@ -55,17 +96,10 @@ Generated: 2026-11-30T20:17:25Z
 | 2020 | 93 |
 | 2024 | 92 |
 
-## Layout Descriptions
+## Totals-row mismatches
 
-- **type1** — Modern wikitable sortable (≈ 2000–present). Columns: Rank, Team (NOC), Gold, Silver, Bronze, Total.
-- **type2** — Mid-era plain wikitable (≈ 1960–1996). Columns: Rank, Nation, Gold, Silver, Bronze, Total.
-- **type3** — Early-era plain wikitable (≈ 1896–1956). Columns: Nation, Gold, Silver, Bronze, Total (Rank may be absent).
+- 2024: parsed 92 rows but Totals row says 91 NOCs.
 
-## Known Limitations
+## Failures
 
-- Rows with zero medals in all three columns are dropped (they would inflate team counts).
-- The "Totals" summary row at the bottom of each table is excluded.
-- NOC codes in parentheses (e.g. '(USA)') are stripped; `team_original` retains the linked team name from Wikipedia.
-- Some early Games (1896–1912) may have footnotes in the team column that require manual review by Role 4.
-- Live scraping requires a real email address in config.yaml → scraper.user_agent.
-- This report reflects the last run only; re-run to update counts.
+None.

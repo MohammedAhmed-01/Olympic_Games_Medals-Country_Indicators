@@ -39,6 +39,35 @@ def test_crosswalk_flags_missing_and_duplicate_cioc() -> None:
     assert frc.unresolved_codes(pd.Series(["EGY", "XXX", None]), frame) == ["XXX"]
 
 
+def test_crosswalk_report_lists_scraped_codes_absent_from_cioc(monkeypatch, tmp_path) -> None:
+    monkeypatch.setattr(frc, "PROJECT_ROOT", tmp_path)
+    parsed_dir = tmp_path / "data" / "interim" / "medals_parsed"
+    parsed_dir.mkdir(parents=True)
+    pd.DataFrame({
+        "games_year": [2020, 2024, 2024],
+        "noc_code": ["ZZZ", "ZZZ", "EGY"],
+    }).to_csv(parsed_dir / "games_2024.csv", index=False)
+    countries = frc.flatten_countries(PAYLOAD)
+    report_path = frc.write_crosswalk_report(
+        frc.build_crosswalk(countries), tmp_path / "crosswalk.md"
+    )
+    report = report_path.read_text(encoding="utf-8")
+    assert "## Scraped NOC codes not found in cioc" in report
+    assert "- ZZZ: 2020, 2024" in report
+    assert "- EGY:" not in report
+
+
+def test_crosswalk_report_skips_noc_check_without_parsed_directory(
+    monkeypatch, tmp_path
+) -> None:
+    monkeypatch.setattr(frc, "PROJECT_ROOT", tmp_path)
+    report_path = frc.write_crosswalk_report(
+        frc.build_crosswalk(frc.flatten_countries(PAYLOAD)), tmp_path / "crosswalk.md"
+    )
+    report = report_path.read_text(encoding="utf-8")
+    assert "Cross-check unavailable" in report
+
+
 def test_sample_mode_does_not_touch_production_file(monkeypatch, tmp_path) -> None:
     raw = tmp_path / "raw.json"
     raw.write_text(json.dumps(PAYLOAD), encoding="utf-8")

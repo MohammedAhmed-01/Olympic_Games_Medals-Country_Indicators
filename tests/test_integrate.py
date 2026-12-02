@@ -30,6 +30,15 @@ def test_one_to_one_success_and_left_duplicate_failure() -> None:
         merge_checked(pd.DataFrame({"k": [1, 1]}), right, on="k", expected="one_to_one", name="bad")
 
 
+def test_one_to_one_rejects_a_many_to_one_left_relationship() -> None:
+    medals = pd.DataFrame({"country_code": ["EGY", "EGY"], "games_year": [2020, 2024]})
+    countries = pd.DataFrame({"country_code": ["EGY"], "name_common": ["Egypt"]})
+    with pytest.raises(MergeCardinalityError, match="expected one_to_one but left side has duplicate"):
+        merge_checked(
+            medals, countries, on="country_code", expected="one_to_one", name="many_medals_one_country"
+        )
+
+
 def test_duplicate_right_keys_rejected() -> None:
     left = pd.DataFrame({"k": [1, 2]})
     right = pd.DataFrame({"k": [1, 1], "w": [5, 6]})
@@ -44,7 +53,9 @@ def test_unknown_cardinality_rejected() -> None:
 
 def _fixtures():
     medals = pd.DataFrame({
-        "games_year": [2020, 2020, 2016, 1960], "team_original": ["Egypt", "Japan", "Egypt", "United Arab Republic"],
+        "games_year": [2020, 2020, 2016, 1960],
+        "held_year": [2021, 2021, 2016, 1960],
+        "team_original": ["Egypt", "Japan", "Egypt", "United Arab Republic"],
         "country_code": ["EGY", "JPN", "EGY", "EGY"], "mapping_type": ["current", "current", "current", "historical_to_current"],
         "gold": [0, 27, 0, 0], "silver": [1, 14, 3, 0], "bronze": [1, 17, 3, 1],
     })
@@ -58,8 +69,13 @@ def _fixtures():
 
 
 def test_integrate_uses_held_year_and_keeps_every_row() -> None:
-    final = integ.integrate(*_fixtures())
+    medals, countries, indicators, games = _fixtures()
+    final = integ.integrate(medals, countries, indicators, games)
     assert len(final) == 4
+    assert list(final.columns) == list(medals.columns) + [
+        "name_common", "region", "subregion", "population", "gdp_usd"
+    ]
+    assert not {"cca2", "cioc", "name_official"}.intersection(final.columns)
     tokyo_egypt = final[(final["games_year"] == 2020) & (final["country_code"] == "EGY")].iloc[0]
     assert tokyo_egypt["population"] == 100 and tokyo_egypt["held_year"] == 2021
     assert final.loc[final["games_year"] == 1960, "population"].isna().all()

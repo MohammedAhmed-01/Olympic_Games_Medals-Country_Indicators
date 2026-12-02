@@ -1,0 +1,87 @@
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout
+2012,1,United States ‡,United States,USA,48,26,32,106,True,type1
+2012,2,China ‡,China,CHN,39,31,22,92,True,type1
+2012,3,Great Britain *‡,Great Britain,GBR,29,18,18,65,True,type1
+2012,4,Russia ‡,Russia,RUS,18,19,26,63,True,type1
+2012,5,South Korea ‡,South Korea,KOR,13,9,9,31,True,type1
+2012,6,Germany ‡,Germany,GER,11,20,13,44,True,type1
+2012,7,France ‡,France,FRA,11,11,13,35,True,type1
+2012,8,Australia ‡,Australia,AUS,8,15,12,35,True,type1
+2012,9,Italy,Italy,ITA,8,9,11,28,False,type1
+2012,10,Hungary ‡,Hungary,HUN,8,4,6,18,True,type1
+2012,11,Japan,Japan,JPN,7,14,17,38,False,type1
+2012,12,Iran ‡,Iran,IRI,7,5,1,13,True,type1
+2012,13,Netherlands,Netherlands,NED,6,6,8,20,False,type1
+2012,14,New Zealand ‡,New Zealand,NZL,6,2,5,13,True,type1
+2012,15,Ukraine ‡,Ukraine,UKR,5,4,10,19,True,type1
+2012,16,Cuba ‡,Cuba,CUB,5,3,7,15,True,type1
+2012,17,Spain ‡,Spain,ESP,4,10,6,20,True,type1
+2012,18,Jamaica ‡,Jamaica,JAM,4,5,4,13,True,type1
+2012,19,Czech Republic ‡,Czech Republic,CZE,4,4,3,11,True,type1
+2012,20,South Africa ‡,South Africa,RSA,4,1,1,6,True,type1
+2012,21,North Korea ‡,North Korea,PRK,4,0,3,7,True,type1
+2012,22,Brazil,Brazil,BRA,3,5,9,17,False,type1
+2012,23,Ethiopia ‡,Ethiopia,ETH,3,3,2,8,True,type1
+2012,24,Kazakhstan ‡,Kazakhstan,KAZ,3,2,6,11,True,type1
+2012,,Poland ‡,Poland,POL,3,2,6,11,True,type1
+2012,26,Croatia,Croatia,CRO,3,1,2,6,False,type1
+2012,27,Canada ‡,Canada,CAN,2,6,10,18,True,type1
+2012,28,Kenya ‡,Kenya,KEN,2,5,6,13,True,type1
+2012,29,Belarus ‡,Belarus,BLR,2,5,3,10,True,type1
+2012,30,Denmark,Denmark,DEN,2,4,3,9,False,type1
+2012,31,Romania ‡,Romania,ROU,2,4,1,7,True,type1
+2012,32,Azerbaijan ‡,Azerbaijan,AZE,2,2,5,9,True,type1
+2012,33,Switzerland,Switzerland,SUI,2,2,0,4,False,type1
+2012,34,Norway,Norway,NOR,2,1,1,4,False,type1
+2012,35,Lithuania ‡,Lithuania,LTU,2,0,3,5,True,type1
+2012,36,Tunisia ‡,Tunisia,TUN,2,0,1,3,True,type1
+2012,37,Sweden,Sweden,SWE,1,4,3,8,False,type1
+2012,38,Colombia ‡,Colombia,COL,1,3,5,9,True,type1
+2012,39,Mexico ‡,Mexico,MEX,1,3,4,8,True,type1
+2012,40,Georgia ‡,Georgia,GEO,1,2,3,6,True,type1
+2012,41,Ireland ‡,Ireland,IRL,1,1,4,6,True,type1
+2012,42,Argentina,Argentina,ARG,1,1,2,4,False,type1
+2012,,Serbia,Serbia,SRB,1,1,2,4,False,type1
+2012,,Slovenia,Slovenia,SLO,1,1,2,4,False,type1
+2012,,Trinidad and Tobago ‡,Trinidad and Tobago,TTO,1,1,2,4,True,type1
+2012,46,Turkey ‡,Turkey,TUR,1,1,1,3,True,type1
+2012,47,Dominican Republic,Dominican Republic,DOM,1,1,0,2,False,type1
+2012,48,Chinese Taipei ‡,Chinese Taipei,TPE,1,0,1,2,True,type1
+2012,,Latvia,Latvia,LAT,1,0,1,2,False,type1
+2012,50,Algeria,Algeria,ALG,1,0,0,1,False,type1
+2012,,Bahamas,Bahamas,BAH,1,0,0,1,False,type1
+2012,,Bahrain ‡,Bahrain,BRN,1,0,0,1,True,type1
+2012,,Grenada,Grenada,GRN,1,0,0,1,False,type1
+2012,,Uganda,Uganda,UGA,1,0,0,1,False,type1
+2012,,Venezuela,Venezuela,VEN,1,0,0,1,False,type1
+2012,56,Egypt ‡,Egypt,EGY,0,3,1,4,True,type1
+2012,57,India,India,IND,0,2,4,6,False,type1
+2012,58,Mongolia,Mongolia,MGL,0,2,3,5,False,type1
+2012,59,Thailand ‡,Thailand,THA,0,2,2,4,True,type1
+2012,60,Bulgaria ‡,Bulgaria,BUL,0,2,1,3,True,type1
+2012,,Finland ‡,Finland,FIN,0,2,1,3,True,type1
+2012,,Indonesia ‡,Indonesia,INA,0,2,1,3,True,type1
+2012,63,Slovakia,Slovakia,SVK,0,1,3,4,False,type1
+2012,64,Belgium,Belgium,BEL,0,1,2,3,False,type1
+2012,65,Armenia ‡,Armenia,ARM,0,1,1,2,True,type1
+2012,,Estonia,Estonia,EST,0,1,1,2,False,type1
+2012,,Malaysia,Malaysia,MAS,0,1,1,2,False,type1
+2012,,Puerto Rico,Puerto Rico,PUR,0,1,1,2,False,type1
+2012,,Qatar ‡,Qatar,QAT,0,1,1,2,True,type1
+2012,70,Botswana,Botswana,BOT,0,1,0,1,False,type1
+2012,,Cyprus,Cyprus,CYP,0,1,0,1,False,type1
+2012,,Gabon,Gabon,GAB,0,1,0,1,False,type1
+2012,,Guatemala,Guatemala,GUA,0,1,0,1,False,type1
+2012,,Montenegro,Montenegro,MNE,0,1,0,1,False,type1
+2012,,Portugal,Portugal,POR,0,1,0,1,False,type1
+2012,76,Uzbekistan ‡,Uzbekistan,UZB,0,0,3,3,True,type1
+2012,77,Greece,Greece,GRE,0,0,2,2,False,type1
+2012,,Singapore,Singapore,SGP,0,0,2,2,False,type1
+2012,79,Afghanistan,Afghanistan,AFG,0,0,1,1,False,type1
+2012,,Cameroon ‡,Cameroon,CMR,0,0,1,1,True,type1
+2012,,Hong Kong,Hong Kong,HKG,0,0,1,1,False,type1
+2012,,Kuwait,Kuwait,KUW,0,0,1,1,False,type1
+2012,,Morocco,Morocco,MAR,0,0,1,1,False,type1
+2012,,Saudi Arabia,Saudi Arabia,KSA,0,0,1,1,False,type1
+2012,,Tajikistan,Tajikistan,TJK,0,0,1,1,False,type1
+2012,,Vietnam ‡,Vietnam,VIE,0,0,1,1,True,type1

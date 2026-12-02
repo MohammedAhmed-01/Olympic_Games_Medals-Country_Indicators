@@ -16,8 +16,8 @@ LOGGER = get_logger("fetch_restcountries")
 CONTRACT_COLUMNS = ["cca3", "cca2", "cioc", "name_common", "name_official", "region", "subregion"]
 CROSSWALK_COLUMNS = ["cioc", "cca3", "cca2", "name_common", "name_official", "status", "notes"]
 
-RAW_PATH = PROJECT_ROOT / "data" / "raw" / "restcountries_all.json"
-INTERIM = PROJECT_ROOT / "data" / "interim"
+RAW_PATH = PROJECT_ROOT / str(get("paths", "raw")) / "restcountries_all.json"
+INTERIM = PROJECT_ROOT / str(get("paths", "interim"))
 
 
 class MissingRawDataError(FileNotFoundError):
@@ -99,9 +99,38 @@ def unresolved_codes(codes: pd.Series, countries: pd.DataFrame, code_system: str
     return sorted({str(code) for code in codes.dropna() if str(code) not in known})
 
 
+def _unmatched_scraped_nocs(crosswalk: pd.DataFrame) -> list[tuple[str, list[str]]] | None:
+    """Return explicit parsed NOC codes absent from cioc, with observed Games years."""
+    parsed_dir = PROJECT_ROOT / str(get("paths", "interim")) / "medals_parsed"
+    if not parsed_dir.exists():
+        LOGGER.info("Scraped NOC cross-check skipped: %s is absent", parsed_dir)
+        return None
+    files = sorted(parsed_dir.glob("*.csv"))
+    if not files:
+        LOGGER.info("Scraped NOC cross-check skipped: no per-Games CSV files in %s", parsed_dir)
+        return None
+
+    known_codes = {str(code) for code in crosswalk["cioc"].dropna()}
+    years_by_code: dict[str, set[str]] = {}
+    for path in files:
+        frame = pd.read_csv(path, dtype=str)
+        if not {"noc_code", "games_year"}.issubset(frame.columns):
+            LOGGER.warning("Skipping NOC cross-check for %s: required columns are missing", path.name)
+            continue
+        rows = frame.loc[frame["noc_code"].notna(), ["noc_code", "games_year"]]
+        for code, year in rows.itertuples(index=False, name=None):
+            code_text = str(code).strip()
+            if code_text and code_text not in known_codes:
+                years_by_code.setdefault(code_text, set()).add(str(year))
+    return [
+        (code, sorted(years, key=int))
+        for code, years in sorted(years_by_code.items())
+    ]
+
+
 def write_crosswalk_report(crosswalk: pd.DataFrame, path: Path | None = None) -> Path:
     """Write a short markdown summary of missing/duplicated codes next to the other reports."""
-    path = path or PROJECT_ROOT / "reports" / "country_crosswalk_report.md"
+    path = path or PROJECT_ROOT / str(get("paths", "reports")) / "country_crosswalk_report.md"
     path.parent.mkdir(parents=True, exist_ok=True)
     counts = crosswalk["status"].value_counts().to_dict()
     lines = ["# Country Crosswalk Report", "",
@@ -112,6 +141,20 @@ def write_crosswalk_report(crosswalk: pd.DataFrame, path: Path | None = None) ->
         lines += [f"- {row.cca3} ({row.name_common})" for row in part.itertuples()] or ["- none"]
         lines.append("")
     lines += ["Historical IOC codes (e.g. URS, GDR, EUN) are not in the API; R4 maps those in `team_mapping.csv`.", ""]
+    lines += [
+        "## Scraped NOC codes not found in cioc",
+        "",
+        "Informational comparison of explicit `noc_code` values in parsed medal files; no code is inferred or mapped.",
+        "",
+    ]
+    unmatched_nocs = _unmatched_scraped_nocs(crosswalk)
+    if unmatched_nocs is None:
+        lines.append("- Cross-check unavailable: `data/interim/medals_parsed/` is absent or empty.")
+    elif unmatched_nocs:
+        lines.extend(f"- {code}: {', '.join(years)}" for code, years in unmatched_nocs)
+    else:
+        lines.append("- None found.")
+    lines.append("")
     path.write_text("\n".join(lines), encoding="utf-8")
     return path
 

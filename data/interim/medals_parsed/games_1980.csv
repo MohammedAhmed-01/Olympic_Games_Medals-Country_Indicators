@@ -1,0 +1,37 @@
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout
+1980,1,Soviet Union *,Soviet Union,URS,80,69,46,195,True,type1
+1980,2,East Germany,East Germany,GDR,47,37,42,126,False,type1
+1980,3,Bulgaria,Bulgaria,BUL,8,16,17,41,False,type1
+1980,4,Cuba,Cuba,CUB,8,7,5,20,False,type1
+1980,5,Italy,Italy,ITA,8,3,4,15,False,type1
+1980,6,Hungary,Hungary,HUN,7,10,15,32,False,type1
+1980,7,Romania,Romania,ROU,6,6,13,25,False,type1
+1980,8,France,France,FRA,6,5,3,14,False,type1
+1980,9,Great Britain,Great Britain,GBR,5,7,9,21,False,type1
+1980,10,Poland,Poland,POL,3,14,15,32,False,type1
+1980,11,Sweden,Sweden,SWE,3,3,6,12,False,type1
+1980,12,Finland,Finland,FIN,3,1,4,8,False,type1
+1980,13,Czechoslovakia,Czechoslovakia,TCH,2,3,9,14,False,type1
+1980,14,Yugoslavia,Yugoslavia,YUG,2,3,4,9,False,type1
+1980,15,Australia,Australia,AUS,2,2,5,9,False,type1
+1980,16,Denmark,Denmark,DEN,2,1,2,5,False,type1
+1980,17,Brazil,Brazil,BRA,2,0,2,4,False,type1
+1980,,Ethiopia,Ethiopia,ETH,2,0,2,4,False,type1
+1980,19,Switzerland,Switzerland,SUI,2,0,0,2,False,type1
+1980,20,Spain,Spain,ESP,1,3,2,6,False,type1
+1980,21,Austria,Austria,AUT,1,2,1,4,False,type1
+1980,22,Greece,Greece,GRE,1,0,2,3,False,type1
+1980,23,Belgium,Belgium,BEL,1,0,0,1,False,type1
+1980,,India,India,IND,1,0,0,1,False,type1
+1980,,Zimbabwe,Zimbabwe,ZIM,1,0,0,1,False,type1
+1980,26,North Korea,North Korea,PRK,0,3,2,5,False,type1
+1980,27,Mongolia,Mongolia,MGL,0,2,2,4,False,type1
+1980,28,Tanzania,Tanzania,TAN,0,2,0,2,False,type1
+1980,29,Mexico,Mexico,MEX,0,1,3,4,False,type1
+1980,30,Netherlands,Netherlands,NED,0,1,2,3,False,type1
+1980,31,Ireland,Ireland,IRL,0,1,1,2,False,type1
+1980,32,Uganda,Uganda,UGA,0,1,0,1,False,type1
+1980,,Venezuela,Venezuela,VEN,0,1,0,1,False,type1
+1980,34,Jamaica,Jamaica,JAM,0,0,3,3,False,type1
+1980,35,Guyana,Guyana,GUY,0,0,1,1,False,type1
+1980,,Lebanon,Lebanon,LBN,0,0,1,1,False,type1

@@ -1,6 +1,5 @@
 """Generate the Summer Olympics games index."""
 
-import time
 from pathlib import Path
 
 import pandas as pd
@@ -13,7 +12,23 @@ from .logging_setup import get_logger
 LOGGER = get_logger("games_index")
 
 
-def build_games_index(download_status: bool = True) -> pd.DataFrame:
+def _check_url_status(url: str, user_agent: str, delay: float) -> int:
+    """Check a Games URL through the scraper's shared robots and pacing logic."""
+    from .scrape_medals import _fetch_live
+
+    try:
+        _fetch_live(url, user_agent, delay)
+    except requests.HTTPError as error:
+        if error.response is None:
+            raise
+        return int(error.response.status_code)
+    return 200
+
+
+def build_games_index(
+    download_status: bool = True,
+    output_path: Path | None = None,
+) -> pd.DataFrame:
     """Build one row per Summer Games event through 2024."""
     held = list(range(1896, 1917, 4)) + list(range(1920, 1940, 4))
     held += [1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984,
@@ -34,17 +49,14 @@ def build_games_index(download_status: bool = True) -> pd.DataFrame:
         if year == 2020:
             note = "Tokyo 2020 Games held in 2021"
         if download_status:
-            headers = {"User-Agent": str(get("scraper", "user_agent"))}
-            response = requests.get(url, headers=headers, timeout=30)
-            primary_status = response.status_code
+            user_agent = str(get("scraper", "user_agent"))
+            delay = float(get("scraper", "delay_seconds"))
+            primary_status = _check_url_status(url, user_agent, delay)
             LOGGER.info("Checked %s: HTTP %d", url, primary_status)
-            time.sleep(float(get("scraper", "delay_seconds")))
             if primary_status != 200:
                 fallback_url = page_url if url == table_url else table_url
-                fallback = requests.get(fallback_url, headers=headers, timeout=30)
-                fallback_status = fallback.status_code
+                fallback_status = _check_url_status(fallback_url, user_agent, delay)
                 LOGGER.info("Checked fallback %s: HTTP %d", fallback_url, fallback_status)
-                time.sleep(float(get("scraper", "delay_seconds")))
                 if fallback_status != 200:
                     raise RuntimeError(
                         f"Both Games URLs failed for {year}: "
@@ -76,8 +88,38 @@ def build_games_index(download_status: bool = True) -> pd.DataFrame:
     frame = pd.DataFrame(rows, columns=[
         "games_year", "held_year", "games_name", "url", "status", "include_in_scope", "notes"
     ])
-    output = PROJECT_ROOT / "data" / "interim" / "games_index.csv"
+    output = output_path or PROJECT_ROOT / str(get("paths", "interim")) / "games_index.csv"
     output.parent.mkdir(parents=True, exist_ok=True)
     frame.to_csv(output, index=False, encoding="utf-8")
     LOGGER.info("Wrote games index: %s rows", len(frame))
     return frame
+
+
+def prepare_games_index(
+    offline: bool = False,
+    download: bool = False,
+    sample_n: int | None = None,
+) -> pd.DataFrame:
+    """Reuse the saved index offline or rebuild it after shared live URL checks."""
+    production_path = PROJECT_ROOT / str(get("paths", "interim")) / "games_index.csv"
+    if offline:
+        if not production_path.exists():
+            raise FileNotFoundError(
+                f"Offline mode requires an existing Games index: {production_path}"
+            )
+        return pd.read_csv(production_path, encoding="utf-8")
+    if download:
+        output_path = production_path
+        if sample_n is not None:
+            output_path = production_path.parent / "sample" / production_path.name
+        return build_games_index(download_status=True, output_path=output_path)
+    if production_path.exists():
+        return pd.read_csv(production_path, encoding="utf-8")
+    raise FileNotFoundError(
+        f"Games index is missing: {production_path}. Use --offline with a saved index "
+        "or --download to rebuild it."
+    )
+
+
+if __name__ == "__main__":
+    build_games_index()

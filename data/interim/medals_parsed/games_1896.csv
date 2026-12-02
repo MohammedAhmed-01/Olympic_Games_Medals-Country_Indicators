@@ -1,0 +1,12 @@
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout
+1896,1,United States,United States,USA,11,7,2,20,False,type2
+1896,2,Greece *,Greece,GRE,10,18,19,47,True,type2
+1896,3,Germany,Germany,GER,6,5,2,13,False,type2
+1896,4,France,France,FRA,5,4,2,11,False,type2
+1896,5,Great Britain,Great Britain,GBR,2,3,2,7,False,type2
+1896,6,Hungary,Hungary,HUN,2,1,3,6,False,type2
+1896,7,Austria,Austria,AUT,2,1,2,5,False,type2
+1896,8,Australia,Australia,AUS,2,0,0,2,False,type2
+1896,9,Denmark,Denmark,DEN,1,2,3,6,False,type2
+1896,10,Switzerland,Switzerland,SUI,1,2,0,3,False,type2
+1896,11,Mixed team,Mixed team,ZZX,1,0,1,2,False,type2
