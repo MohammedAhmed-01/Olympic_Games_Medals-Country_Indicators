@@ -2,6 +2,7 @@
 paths:
   raw: data/raw
   interim: data/interim
+  reference: data/reference
   rejected: data/rejected
   final: data/final
   reports: reports

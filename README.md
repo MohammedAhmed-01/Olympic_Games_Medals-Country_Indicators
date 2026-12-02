@@ -4,13 +4,15 @@
 
 ## Sources
 
-| Source | Data used | Local handling and known quality limits |
-|---|---|---|
-| Wikipedia Summer Olympics medal tables | Games-year team medal tables | Cached HTML is parsed offline into `data/interim/medals_parsed/games_<year>.csv`. Table structures span three detected eras; source footnotes and markers are retained in `team_raw` and represented separately. The cached 2024 table has a totals-row entry-count mismatch documented in `reports/scraping_report.md`. |
-| World Bank bulk CSV | Population (`SP.POP.TOTL`) and GDP (`NY.GDP.MKTP.CD`) | Raw ZIPs are retained under `data/raw/`; ingestion skips metadata lines and removes empty unnamed columns. The series begins in 1960, and missing values are not imputed. |
-| REST Countries v3.1 | Current ISO/IOC country codes and regional metadata | The response is flattened to `countries_api.csv`; `cca3` uniqueness is checked and missing `cioc` values are preserved rather than inferred. There is no local REST Countries snapshot in this workspace, so its live response and missing-code counts are not included in the offline evaluation. |
+| Source | URL | Data and retrieval method | Observed quality limits |
+|---|---|---|---|
+| Wikipedia Summer Olympics medal tables | `https://en.wikipedia.org/wiki/{year}_Summer_Olympics_medal_table` | One cached HTML page per Games; offline parsing writes `data/interim/medals_parsed/games_<year>.csv`. Live requests use the robots checker and configured delay. | The offline run parsed 1,431 rows across 30 Games pages. Header-derived layouts differed (22 `type1`, 8 `type2`); visible footnotes and host markers occur in team cells. The 2024 totals row says 91 NOCs while 92 rows parse; 1904 parses 8 rows and agrees with its declared count. No cell contained an explicit parenthetical NOC code; codes were resolved from the separate exact-name/year reference crosswalk. |
+| World Bank bulk CSV | `https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?downloadformat=csv` and `https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?downloadformat=csv` | ZIP archives are retained under `data/raw/`; offline ingestion skips the configured metadata lines, removes empty unnamed columns, and writes interim tables plus `wb_country_metadata.csv`. | The retained tables each have 266 rows and 70 columns. The series begins in 1960; missing values are retained rather than imputed. |
+| REST Countries v3.1 | `https://restcountries.com/v3.1/all?fields=name,cca2,cca3,cioc,region,subregion` | `--download` stores the complete JSON response; flattening writes the country and crosswalk CSVs. Offline mode requires the saved response. | No local REST Countries response or flattened output is present in this workspace, so this offline run cannot report current missing-`cioc` counts. The code preserves missing `cioc` and does not infer it. |
 
 See [`reports/source_evaluation.md`](reports/source_evaluation.md) for the source assessment and observed defects.
+
+The auxiliary [NOC code crosswalk](data/reference/noc_code_crosswalk.csv) is a source-attributed snapshot of the published IOC country-code list, with year-specific event-page entries for ambiguous historical labels. The scraper uses exact normalized team-name and Games-year matches only; it does not fuzzy-match or infer codes. The crosswalk resolves all 1,431 parsed rows in the current cached scope, including the historical code `RU1`.
 
 ## How to run
 
@@ -47,7 +49,7 @@ REST Countries sample mode: the raw JSON is always stored in full, but only the 
 ## Country-code mapping (R2 -> R4)
 
 - `data/interim/country_crosswalk.csv` (cioc, cca3, cca2, names, `status`, `notes`) is the reference table for R4's historical team mapping. `status` is `ok`, `missing_cioc` or `duplicate_cioc`; see `reports/country_crosswalk_report.md`.
-- Historical IOC teams (e.g. URS, GDR, EUN) are not in the API and are not guessed here; R4 decides them in `team_mapping.csv` (`mapping_type`, including `no_current_country`).
+- Historical IOC teams (e.g. URS, GDR, EUN) are not in the API. R3 assigns an NOC code only from the source cell or exact year-aware reference crosswalk; R4 still decides whether and how a historical team maps to a current country in `team_mapping.csv` (`mapping_type`, including `no_current_country`).
 
 ## Integration (R2)
 
@@ -62,16 +64,24 @@ Both use `merge_checked()`, which rejects duplicate right keys, never lets missi
 
 `held_year` (not `games_year`) is used for World Bank years because Tokyo 2020 was held in 2021.
 
-Outputs: `data/final/medals_by_games_team.csv`, `reports/teams_without_country.csv`, `data/final/egypt_case_study.csv`, `reports/integration_report.md`, `reports/figures/figure_3_merge_counts.png` (all generated from the merge log in `data/interim/merge_log.json`).
+Outputs: `data/final/medals_by_games_team.csv`, `reports/teams_without_country.csv`, `data/final/egypt_case_study.csv`, `reports/integration_report.md`, `reports/figures/figure_3_merge_counts.png` (all generated from the merge log in `data/interim/merge_log.json`). The final table preserves the `medals_stacked` columns and adds `name_common`, `region`, `subregion`, `population`, and `gdp_usd`.
 
 ## Row counts
 
-The validation stage writes `reports/row_counts.csv`. Counts are included only when both the raw archive and ingested table are available; downstream sources that are still pending are logged and skipped.
+The validation stage writes `reports/row_counts.csv` with columns `source, raw, final, rejected, difference`. Pending sources whose downstream outputs are unavailable are logged and skipped; no counts are fabricated.
 
-| Source | Raw rows | Ingested/final rows | Rejected rows |
-|---|---:|---:|---:|
-| population | 266 | 266 | 0 |
-| gdp | 266 | 266 | 0 |
+| Source | Raw rows | Final rows | Rejected rows | Difference |
+|---|---:|---:|---:|---:|
+| wb_population | 266 | 266 | 0 | 0 |
+| wb_gdp | 266 | 266 | 0 | 0 |
+
+<!-- final-table-contract
+path=data/final/medals_by_games_team.csv
+rows=pending
+columns=pending
+-->
+
+The final-table contract remains pending until the R4/R5 cleaning and stacking outputs are available. Run `python scripts/fresh_copy_test.py` after those dependencies are delivered to compare the generated final table with this block.
 
 ## Key cleaning decisions
 
