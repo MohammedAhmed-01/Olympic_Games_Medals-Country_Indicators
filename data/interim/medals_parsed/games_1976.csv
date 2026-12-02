@@ -1,42 +1,42 @@
-games_year,held_year,games_name,rank_raw,team_raw,team_text_clean,gold,silver,bronze,total,noc_code,host_flag,source_url,layout_type
-1976,1976,1976 Summer Olympics,1,Soviet Union,Soviet Union,49,41,35,125,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,2,East Germany,East Germany,40,25,25,90,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,3,United States,United States,34,35,25,94,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,4,West Germany,West Germany,10,12,17,39,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,5,Japan,Japan,9,6,10,25,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,6,Poland,Poland,7,6,13,26,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,7,Bulgaria,Bulgaria,6,9,7,22,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,8,Cuba,Cuba,6,4,3,13,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,9,Romania,Romania,4,9,14,27,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,10,Hungary,Hungary,4,5,13,22,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,11,Finland,Finland,4,2,0,6,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,12,Sweden,Sweden,4,1,0,5,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,13,Great Britain,Great Britain,3,5,5,13,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,14,Italy,Italy,2,7,4,13,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,15,France,France,2,3,4,9,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,16,Yugoslavia,Yugoslavia,2,3,3,8,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,17,Czechoslovakia,Czechoslovakia,2,2,4,8,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,18,New Zealand,New Zealand,2,1,1,4,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,19,South Korea,South Korea,1,1,4,6,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,20,Switzerland,Switzerland,1,1,2,4,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,21,Jamaica,Jamaica,1,1,0,2,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,,North Korea,North Korea,1,1,0,2,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,,Norway,Norway,1,1,0,2,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,24,Denmark,Denmark,1,0,2,3,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,25,Mexico,Mexico,1,0,1,2,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,26,Trinidad and Tobago,Trinidad and Tobago,1,0,0,1,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,27,Canada *,Canada,0,5,6,11,,True,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,28,Belgium,Belgium,0,3,3,6,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,29,Netherlands,Netherlands,0,2,3,5,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,30,Portugal,Portugal,0,2,0,2,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,,Spain,Spain,0,2,0,2,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,32,Australia,Australia,0,1,4,5,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,33,Iran,Iran,0,1,1,2,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,34,Mongolia,Mongolia,0,1,0,1,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,,Venezuela,Venezuela,0,1,0,1,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,36,Brazil,Brazil,0,0,2,2,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,37,Austria,Austria,0,0,1,1,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,,Bermuda,Bermuda,0,0,1,1,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,,Pakistan,Pakistan,0,0,1,1,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,,Puerto Rico,Puerto Rico,0,0,1,1,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
-1976,1976,1976 Summer Olympics,,Thailand,Thailand,0,0,1,1,,False,https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table,type2
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout
+1976,1,Soviet Union,Soviet Union,URS,49,41,35,125,False,type1
+1976,2,East Germany,East Germany,GDR,40,25,25,90,False,type1
+1976,3,United States,United States,USA,34,35,25,94,False,type1
+1976,4,West Germany,West Germany,FRG,10,12,17,39,False,type1
+1976,5,Japan,Japan,JPN,9,6,10,25,False,type1
+1976,6,Poland,Poland,POL,7,6,13,26,False,type1
+1976,7,Bulgaria,Bulgaria,BUL,6,9,7,22,False,type1
+1976,8,Cuba,Cuba,CUB,6,4,3,13,False,type1
+1976,9,Romania,Romania,ROU,4,9,14,27,False,type1
+1976,10,Hungary,Hungary,HUN,4,5,13,22,False,type1
+1976,11,Finland,Finland,FIN,4,2,0,6,False,type1
+1976,12,Sweden,Sweden,SWE,4,1,0,5,False,type1
+1976,13,Great Britain,Great Britain,GBR,3,5,5,13,False,type1
+1976,14,Italy,Italy,ITA,2,7,4,13,False,type1
+1976,15,France,France,FRA,2,3,4,9,False,type1
+1976,16,Yugoslavia,Yugoslavia,YUG,2,3,3,8,False,type1
+1976,17,Czechoslovakia,Czechoslovakia,TCH,2,2,4,8,False,type1
+1976,18,New Zealand,New Zealand,NZL,2,1,1,4,False,type1
+1976,19,South Korea,South Korea,KOR,1,1,4,6,False,type1
+1976,20,Switzerland,Switzerland,SUI,1,1,2,4,False,type1
+1976,21,Jamaica,Jamaica,JAM,1,1,0,2,False,type1
+1976,,North Korea,North Korea,PRK,1,1,0,2,False,type1
+1976,,Norway,Norway,NOR,1,1,0,2,False,type1
+1976,24,Denmark,Denmark,DEN,1,0,2,3,False,type1
+1976,25,Mexico,Mexico,MEX,1,0,1,2,False,type1
+1976,26,Trinidad and Tobago,Trinidad and Tobago,TTO,1,0,0,1,False,type1
+1976,27,Canada *,Canada,CAN,0,5,6,11,True,type1
+1976,28,Belgium,Belgium,BEL,0,3,3,6,False,type1
+1976,29,Netherlands,Netherlands,NED,0,2,3,5,False,type1
+1976,30,Portugal,Portugal,POR,0,2,0,2,False,type1
+1976,,Spain,Spain,ESP,0,2,0,2,False,type1
+1976,32,Australia,Australia,AUS,0,1,4,5,False,type1
+1976,33,Iran,Iran,IRI,0,1,1,2,False,type1
+1976,34,Mongolia,Mongolia,MGL,0,1,0,1,False,type1
+1976,,Venezuela,Venezuela,VEN,0,1,0,1,False,type1
+1976,36,Brazil,Brazil,BRA,0,0,2,2,False,type1
+1976,37,Austria,Austria,AUT,0,0,1,1,False,type1
+1976,,Bermuda,Bermuda,BER,0,0,1,1,False,type1
+1976,,Pakistan,Pakistan,PAK,0,0,1,1,False,type1
+1976,,Puerto Rico,Puerto Rico,PUR,0,0,1,1,False,type1
+1976,,Thailand,Thailand,THA,0,0,1,1,False,type1

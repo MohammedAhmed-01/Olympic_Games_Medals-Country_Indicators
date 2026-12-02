@@ -1,39 +1,39 @@
-games_year,held_year,games_name,rank_raw,team_raw,team_text_clean,gold,silver,bronze,total,noc_code,host_flag,source_url,layout_type
-1956,1956,1956 Summer Olympics,1,Soviet Union,Soviet Union,37,29,32,98,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,2,United States,United States,32,25,17,74,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,3,Australia *,Australia,13,8,14,35,,True,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,4,Hungary,Hungary,9,10,7,26,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,5,Italy,Italy,8,8,9,25,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,6,Sweden,Sweden,8,5,6,19,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,7,United Team of Germany [ e ],United Team of Germany,6,13,7,26,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,8,Great Britain,Great Britain,6,7,11,24,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,9,Romania,Romania,5,3,5,13,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,10,Japan,Japan,4,10,5,19,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,11,France,France,4,4,6,14,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,12,Turkey,Turkey,3,2,2,7,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,13,Finland,Finland,3,1,11,15,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,14,Iran,Iran,2,2,1,5,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,15,Canada,Canada,2,1,3,6,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,16,New Zealand,New Zealand,2,0,0,2,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,17,Poland,Poland,1,4,4,9,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,18,Czechoslovakia,Czechoslovakia,1,4,1,6,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,19,Bulgaria,Bulgaria,1,3,1,5,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,20,Denmark,Denmark,1,2,1,4,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,21,Ireland,Ireland,1,1,3,5,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,22,Norway,Norway,1,0,2,3,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,23,Mexico,Mexico,1,0,1,2,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,24,Brazil,Brazil,1,0,0,1,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,,India,India,1,0,0,1,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,26,Yugoslavia,Yugoslavia,0,3,0,3,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,27,Chile,Chile,0,2,2,4,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,28,Belgium,Belgium,0,2,0,2,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,29,Argentina,Argentina,0,1,1,2,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,,South Korea,South Korea,0,1,1,2,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,31,Iceland,Iceland,0,1,0,1,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,,Pakistan,Pakistan,0,1,0,1,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,33,South Africa,South Africa,0,0,4,4,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,34,Austria,Austria,0,0,2,2,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,35,Bahamas,Bahamas,0,0,1,1,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,,Greece,Greece,0,0,1,1,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,,Switzerland,Switzerland,0,0,1,1,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
-1956,1956,1956 Summer Olympics,,Uruguay,Uruguay,0,0,1,1,,False,https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table,type3
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout
+1956,1,Soviet Union,Soviet Union,URS,37,29,32,98,False,type2
+1956,2,United States,United States,USA,32,25,17,74,False,type2
+1956,3,Australia *,Australia,AUS,13,8,14,35,True,type2
+1956,4,Hungary,Hungary,HUN,9,10,7,26,False,type2
+1956,5,Italy,Italy,ITA,8,8,9,25,False,type2
+1956,6,Sweden,Sweden,SWE,8,5,6,19,False,type2
+1956,7,United Team of Germany [ e ],United Team of Germany,EUA,6,13,7,26,False,type2
+1956,8,Great Britain,Great Britain,GBR,6,7,11,24,False,type2
+1956,9,Romania,Romania,ROU,5,3,5,13,False,type2
+1956,10,Japan,Japan,JPN,4,10,5,19,False,type2
+1956,11,France,France,FRA,4,4,6,14,False,type2
+1956,12,Turkey,Turkey,TUR,3,2,2,7,False,type2
+1956,13,Finland,Finland,FIN,3,1,11,15,False,type2
+1956,14,Iran,Iran,IRI,2,2,1,5,False,type2
+1956,15,Canada,Canada,CAN,2,1,3,6,False,type2
+1956,16,New Zealand,New Zealand,NZL,2,0,0,2,False,type2
+1956,17,Poland,Poland,POL,1,4,4,9,False,type2
+1956,18,Czechoslovakia,Czechoslovakia,TCH,1,4,1,6,False,type2
+1956,19,Bulgaria,Bulgaria,BUL,1,3,1,5,False,type2
+1956,20,Denmark,Denmark,DEN,1,2,1,4,False,type2
+1956,21,Ireland,Ireland,IRL,1,1,3,5,False,type2
+1956,22,Norway,Norway,NOR,1,0,2,3,False,type2
+1956,23,Mexico,Mexico,MEX,1,0,1,2,False,type2
+1956,24,Brazil,Brazil,BRA,1,0,0,1,False,type2
+1956,,India,India,IND,1,0,0,1,False,type2
+1956,26,Yugoslavia,Yugoslavia,YUG,0,3,0,3,False,type2
+1956,27,Chile,Chile,CHI,0,2,2,4,False,type2
+1956,28,Belgium,Belgium,BEL,0,2,0,2,False,type2
+1956,29,Argentina,Argentina,ARG,0,1,1,2,False,type2
+1956,,South Korea,South Korea,KOR,0,1,1,2,False,type2
+1956,31,Iceland,Iceland,ISL,0,1,0,1,False,type2
+1956,,Pakistan,Pakistan,PAK,0,1,0,1,False,type2
+1956,33,South Africa,South Africa,RSA,0,0,4,4,False,type2
+1956,34,Austria,Austria,AUT,0,0,2,2,False,type2
+1956,35,Bahamas,Bahamas,BAH,0,0,1,1,False,type2
+1956,,Greece,Greece,GRE,0,0,1,1,False,type2
+1956,,Switzerland,Switzerland,SUI,0,0,1,1,False,type2
+1956,,Uruguay,Uruguay,URU,0,0,1,1,False,type2

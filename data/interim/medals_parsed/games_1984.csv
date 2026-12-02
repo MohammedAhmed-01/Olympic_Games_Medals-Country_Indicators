@@ -1,48 +1,48 @@
-games_year,held_year,games_name,rank_raw,team_raw,team_text_clean,gold,silver,bronze,total,noc_code,host_flag,source_url,layout_type
-1984,1984,1984 Summer Olympics,1,United States *,United States,83,61,30,174,,True,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,2,Romania ‡,Romania,20,16,17,53,,True,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,3,West Germany,West Germany,17,19,23,59,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,4,China,China,15,8,9,32,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,5,Italy,Italy,14,6,12,32,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,6,Canada,Canada,10,18,16,44,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,7,Japan,Japan,10,8,14,32,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,8,New Zealand,New Zealand,8,1,2,11,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,9,Yugoslavia ‡,Yugoslavia,7,4,7,18,,True,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,10,South Korea,South Korea,6,6,7,19,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,11,Great Britain ‡,Great Britain,5,11,21,37,,True,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,12,France,France,5,7,16,28,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,13,Netherlands,Netherlands,5,2,6,13,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,14,Australia,Australia,4,8,12,24,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,15,Finland ‡,Finland,4,2,6,12,,True,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,16,Sweden ‡,Sweden,2,11,6,19,,True,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,17,Mexico,Mexico,2,3,1,6,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,18,Morocco,Morocco,2,0,0,2,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,19,Brazil,Brazil,1,5,2,8,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,20,Spain,Spain,1,2,2,5,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,21,Belgium,Belgium,1,1,2,4,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,22,Austria,Austria,1,1,1,3,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,23,Kenya ‡,Kenya,1,0,2,3,,True,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,,Portugal,Portugal,1,0,2,3,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,25,Pakistan,Pakistan,1,0,0,1,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,26,Switzerland,Switzerland,0,4,4,8,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,27,Denmark,Denmark,0,3,3,6,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,28,Jamaica,Jamaica,0,1,2,3,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,,Norway,Norway,0,1,2,3,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,30,Greece,Greece,0,1,1,2,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,,Nigeria,Nigeria,0,1,1,2,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,,Puerto Rico,Puerto Rico,0,1,1,2,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,33,Colombia,Colombia,0,1,0,1,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,,Egypt,Egypt,0,1,0,1,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,,Ireland,Ireland,0,1,0,1,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,,Ivory Coast,Ivory Coast,0,1,0,1,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,,Peru,Peru,0,1,0,1,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,,Syria,Syria,0,1,0,1,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,,Thailand,Thailand,0,1,0,1,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,40,Turkey,Turkey,0,0,3,3,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,,Venezuela,Venezuela,0,0,3,3,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,42,Algeria,Algeria,0,0,2,2,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,43,Cameroon,Cameroon,0,0,1,1,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,,Chinese Taipei,Chinese Taipei,0,0,1,1,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,,Dominican Republic,Dominican Republic,0,0,1,1,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,,Iceland,Iceland,0,0,1,1,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
-1984,1984,1984 Summer Olympics,,Zambia,Zambia,0,0,1,1,,False,https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table,type2
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout
+1984,1,United States *,United States,USA,83,61,30,174,True,type1
+1984,2,Romania ‡,Romania,ROU,20,16,17,53,True,type1
+1984,3,West Germany,West Germany,FRG,17,19,23,59,False,type1
+1984,4,China,China,CHN,15,8,9,32,False,type1
+1984,5,Italy,Italy,ITA,14,6,12,32,False,type1
+1984,6,Canada,Canada,CAN,10,18,16,44,False,type1
+1984,7,Japan,Japan,JPN,10,8,14,32,False,type1
+1984,8,New Zealand,New Zealand,NZL,8,1,2,11,False,type1
+1984,9,Yugoslavia ‡,Yugoslavia,YUG,7,4,7,18,True,type1
+1984,10,South Korea,South Korea,KOR,6,6,7,19,False,type1
+1984,11,Great Britain ‡,Great Britain,GBR,5,11,21,37,True,type1
+1984,12,France,France,FRA,5,7,16,28,False,type1
+1984,13,Netherlands,Netherlands,NED,5,2,6,13,False,type1
+1984,14,Australia,Australia,AUS,4,8,12,24,False,type1
+1984,15,Finland ‡,Finland,FIN,4,2,6,12,True,type1
+1984,16,Sweden ‡,Sweden,SWE,2,11,6,19,True,type1
+1984,17,Mexico,Mexico,MEX,2,3,1,6,False,type1
+1984,18,Morocco,Morocco,MAR,2,0,0,2,False,type1
+1984,19,Brazil,Brazil,BRA,1,5,2,8,False,type1
+1984,20,Spain,Spain,ESP,1,2,2,5,False,type1
+1984,21,Belgium,Belgium,BEL,1,1,2,4,False,type1
+1984,22,Austria,Austria,AUT,1,1,1,3,False,type1
+1984,23,Kenya ‡,Kenya,KEN,1,0,2,3,True,type1
+1984,,Portugal,Portugal,POR,1,0,2,3,False,type1
+1984,25,Pakistan,Pakistan,PAK,1,0,0,1,False,type1
+1984,26,Switzerland,Switzerland,SUI,0,4,4,8,False,type1
+1984,27,Denmark,Denmark,DEN,0,3,3,6,False,type1
+1984,28,Jamaica,Jamaica,JAM,0,1,2,3,False,type1
+1984,,Norway,Norway,NOR,0,1,2,3,False,type1
+1984,30,Greece,Greece,GRE,0,1,1,2,False,type1
+1984,,Nigeria,Nigeria,NGR,0,1,1,2,False,type1
+1984,,Puerto Rico,Puerto Rico,PUR,0,1,1,2,False,type1
+1984,33,Colombia,Colombia,COL,0,1,0,1,False,type1
+1984,,Egypt,Egypt,EGY,0,1,0,1,False,type1
+1984,,Ireland,Ireland,IRL,0,1,0,1,False,type1
+1984,,Ivory Coast,Ivory Coast,CIV,0,1,0,1,False,type1
+1984,,Peru,Peru,PER,0,1,0,1,False,type1
+1984,,Syria,Syria,SYR,0,1,0,1,False,type1
+1984,,Thailand,Thailand,THA,0,1,0,1,False,type1
+1984,40,Turkey,Turkey,TUR,0,0,3,3,False,type1
+1984,,Venezuela,Venezuela,VEN,0,0,3,3,False,type1
+1984,42,Algeria,Algeria,ALG,0,0,2,2,False,type1
+1984,43,Cameroon,Cameroon,CMR,0,0,1,1,False,type1
+1984,,Chinese Taipei,Chinese Taipei,TPE,0,0,1,1,False,type1
+1984,,Dominican Republic,Dominican Republic,DOM,0,0,1,1,False,type1
+1984,,Iceland,Iceland,ISL,0,0,1,1,False,type1
+1984,,Zambia,Zambia,ZAM,0,0,1,1,False,type1

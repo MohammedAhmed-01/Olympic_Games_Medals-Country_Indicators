@@ -1,34 +1,34 @@
-games_year,held_year,games_name,rank_raw,team_raw,team_text_clean,gold,silver,bronze,total,noc_code,host_flag,source_url,layout_type
-1928,1928,1928 Summer Olympics,1,United States,United States,22,18,16,56,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,2,Germany,Germany,10,7,14,31,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,3,Finland,Finland,8,8,9,25,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,4,Sweden,Sweden,7,6,12,25,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,5,Italy,Italy,7,5,7,19,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,6,Switzerland,Switzerland,7,4,4,15,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,7,France,France,6,10,5,21,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,8,Netherlands *,Netherlands,6,9,4,19,,True,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,9,Hungary,Hungary,4,5,0,9,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,10,Canada,Canada,4,4,7,15,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,11,Great Britain,Great Britain,3,10,7,20,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,12,Argentina,Argentina,3,3,1,7,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,13,Denmark,Denmark,3,1,2,6,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,14,Czechoslovakia,Czechoslovakia,2,5,2,9,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,15,Japan,Japan,2,2,1,5,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,16,Estonia,Estonia,2,1,2,5,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,17,Egypt,Egypt,2,1,1,4,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,18,Austria,Austria,2,0,1,3,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,19,Australia,Australia,1,2,1,4,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,,Norway,Norway,1,2,1,4,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,21,Poland,Poland,1,1,3,5,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,,Yugoslavia,Yugoslavia,1,1,3,5,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,23,South Africa,South Africa,1,0,2,3,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,24,India,India,1,0,0,1,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,,Ireland,Ireland,1,0,0,1,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,,New Zealand,New Zealand,1,0,0,1,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,,Spain,Spain,1,0,0,1,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,,Uruguay,Uruguay,1,0,0,1,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,29,Belgium,Belgium,0,1,2,3,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,30,Chile,Chile,0,1,0,1,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,,Haiti,Haiti,0,1,0,1,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,32,Philippines,Philippines,0,0,1,1,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
-1928,1928,1928 Summer Olympics,,Portugal,Portugal,0,0,1,1,,False,https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table,type3
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout
+1928,1,United States,United States,USA,22,18,16,56,False,type2
+1928,2,Germany,Germany,GER,10,7,14,31,False,type2
+1928,3,Finland,Finland,FIN,8,8,9,25,False,type2
+1928,4,Sweden,Sweden,SWE,7,6,12,25,False,type2
+1928,5,Italy,Italy,ITA,7,5,7,19,False,type2
+1928,6,Switzerland,Switzerland,SUI,7,4,4,15,False,type2
+1928,7,France,France,FRA,6,10,5,21,False,type2
+1928,8,Netherlands *,Netherlands,NED,6,9,4,19,True,type2
+1928,9,Hungary,Hungary,HUN,4,5,0,9,False,type2
+1928,10,Canada,Canada,CAN,4,4,7,15,False,type2
+1928,11,Great Britain,Great Britain,GBR,3,10,7,20,False,type2
+1928,12,Argentina,Argentina,ARG,3,3,1,7,False,type2
+1928,13,Denmark,Denmark,DEN,3,1,2,6,False,type2
+1928,14,Czechoslovakia,Czechoslovakia,TCH,2,5,2,9,False,type2
+1928,15,Japan,Japan,JPN,2,2,1,5,False,type2
+1928,16,Estonia,Estonia,EST,2,1,2,5,False,type2
+1928,17,Egypt,Egypt,EGY,2,1,1,4,False,type2
+1928,18,Austria,Austria,AUT,2,0,1,3,False,type2
+1928,19,Australia,Australia,AUS,1,2,1,4,False,type2
+1928,,Norway,Norway,NOR,1,2,1,4,False,type2
+1928,21,Poland,Poland,POL,1,1,3,5,False,type2
+1928,,Yugoslavia,Yugoslavia,YUG,1,1,3,5,False,type2
+1928,23,South Africa,South Africa,RSA,1,0,2,3,False,type2
+1928,24,India,India,IND,1,0,0,1,False,type2
+1928,,Ireland,Ireland,IRL,1,0,0,1,False,type2
+1928,,New Zealand,New Zealand,NZL,1,0,0,1,False,type2
+1928,,Spain,Spain,ESP,1,0,0,1,False,type2
+1928,,Uruguay,Uruguay,URU,1,0,0,1,False,type2
+1928,29,Belgium,Belgium,BEL,0,1,2,3,False,type2
+1928,30,Chile,Chile,CHI,0,1,0,1,False,type2
+1928,,Haiti,Haiti,HAI,0,1,0,1,False,type2
+1928,32,Philippines,Philippines,PHI,0,0,1,1,False,type2
+1928,,Portugal,Portugal,POR,0,0,1,1,False,type2
