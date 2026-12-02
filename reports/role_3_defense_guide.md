@@ -2,59 +2,67 @@
 
 ## What the role delivers
 
-Role 3 reads cached Wikipedia Summer Olympics medal-table HTML and writes one parsed CSV per Games year:
+Role 3 parses cached Wikipedia Summer Olympics medal-table HTML and writes one CSV per in-scope Games:
 
 - `data/interim/medals_parsed/games_<year>.csv`
-- `data/rejected/scrape_failures.csv` for Games pages that could not be fetched or parsed
+- `data/rejected/scrape_failures.csv` for pages that could not be fetched or parsed
 - `reports/scraping_report.md`
 
-Role 3 does **not** write `medals_stacked.csv`; Role 5 owns that later handoff.
+Failures use the columns `games_year`, `url`, and `reject_reason`. A run logs and enforces the invariant that each in-scope Games has either one parsed file or one failure row. Role 3 does **not** write `medals_stacked.csv`; Role 5 owns that later handoff.
 
 ## Parsed schema
 
-Each parsed file uses `PARSED_COLUMNS`:
+Every per-Games CSV has exactly these columns, in this order:
 
 | Column | Meaning |
 |---|---|
-| `games_year`, `held_year`, `games_name` | Official Games identity and actual held year |
-| `rank_raw` | Rank as text from the source table |
-| `team_raw` | Original team-cell text, including visible markers |
-| `team_text_clean` | Separate normalized copy of the team label |
-| `gold`, `silver`, `bronze`, `total` | Medal counts preserved as text |
-| `noc_code` | Three uppercase letters found in parentheses, otherwise empty |
-| `host_flag` | Whether the original team label contains a host/special marker |
-| `source_url`, `layout_type` | Source provenance and detected table era |
+| `games_year` | Games year from the index |
+| `rank_raw` | Rank exactly as source text after footnote/host-marker removal; empty if the table has no rank |
+| `team_raw` | Full visible team-cell text, including codes and markers outside links |
+| `team_text_clean` | Normalized copy of the team label; `team_raw` is not overwritten |
+| `noc_code` | Explicit code in parentheses, else an exact team-name and Games-year crosswalk match; empty if unresolved |
+| `gold`, `silver`, `bronze` | Medal values as text after presentational marker removal |
+| `total_raw` | Source total as text; empty if the table has no total column |
+| `host_flag` | Whether the original team cell contains a special marker |
+| `source_layout` | `type1`, `type2`, or `type3` based on header names |
 
-Preserving the values as text lets Role 4 inspect and validate source values before numeric conversion. `team_raw` is not overwritten by cleaning.
+No rank ties are recalculated, counts are not converted to integers, and totals are not synthesized. Header names select columns; the parser logs any positional fallback when a heading is missing.
 
 ## How parsing works
 
-`parse_page(html, meta)` locates a medal table by its Gold, Silver and Bronze headers, maps its logical columns, accounts for cells spanning rows, and returns a DataFrame in `PARSED_COLUMNS` order. Totals rows are excluded. When a totals row declares an entry count, the parser compares it with parsed rows and logs a warning on disagreement.
+`parse_page(html, meta)` locates medal tables, maps named headers, handles spanning cells, and excludes the totals row by its `sortbottom` class or a first cell beginning with “total”. It compares parsed rows with the entry count in a totals declaration and compares parsed medal sums with medal totals. Disagreements are logged and listed in the report without discarding source rows.
 
-The layout label uses the Games year and observed table eras:
+Layouts are classified from the table headers, not the Games year or sortable CSS class:
 
-| Layout | Games-year period |
+| Layout | Header rule |
 |---|---|
-| `type3` | Early tables, before 1960 |
-| `type2` | Mid-era tables, 1960 through 1996 |
-| `type1` | Modern tables, 2000 onward |
+| `type1` | A `Team` or `NOC` header and a `Rank` header |
+| `type2` | A `Nation` header and a `Rank` header |
+| `type3` | No `Rank` column |
+| `unknown` | No recognized rule; logged as a page failure, never treated as type3 |
 
-The cached-page run produced all three layout labels. One observed source inconsistency remains: the 2024 page has 92 distinct parsed team rows while its totals row says 91 entries. Its additional row is Individual Neutral Athletes. The parsed medal sums match the page totals, so the row is retained rather than dropped to force the summary count to match. The 1904 cached page has eight parsed rows and its totals row also says eight entries.
+The offline cached run parsed 30 pages and 1,431 rows with zero live requests and no fetch/parse failures. It found 22 `type1` pages and 8 `type2` pages. For 1904, all 8 rows were retained; the totals row declares 8 entries and the medal sums agree. For 2024, 92 rows were parsed while its totals row says 91 NOCs. No medal-sum mismatch was reported, so the extra source row is retained rather than dropped.
+
+The cached pages contained no explicit parenthetical NOC codes. The scraper now supplements `extract_noc_code` with the source-attributed, year-aware crosswalk in `data/reference/noc_code_crosswalk.csv`; the offline run resolved 1,431 of 1,431 rows. It requires an exact normalized name and applicable Games year, logs ambiguity, and never fuzzy-matches. This keeps extraction (`extract_noc_code`) distinct from sourced lookup (`lookup_noc_code`).
 
 ## Text functions
 
-`src/text_features.py` keeps cleaning separate from the source text:
+`src/text_features.py` keeps cleaning separate from source text:
 
-- `strip_footnotes("Individual Neutral Athletes [ A ]")` returns `"Individual Neutral Athletes"`.
-- `strip_host_marker("France *")` returns `"France"`.
-- `extract_noc_code("United States (USA)")` returns `"USA"`; `"Australia (host)"` returns `None`.
+- `strip_footnotes("Individual Neutral Athletes [ A ] [ B ]")` returns `"Individual Neutral Athletes"`.
+- `strip_host_marker("United States ‡")` returns `"United States"`.
+- `extract_noc_code("United States (USA)")` returns `"USA"`.
+- `extract_noc_code("ROC (ROC)[a]")` returns `"ROC"`.
+- `extract_noc_code("Japan *")` and `extract_noc_code("Soviet Union")` return `None`; names are never used to guess a code.
+- `lookup_noc_code("Soviet Union", 1964)` returns `"URS"` from the historical crosswalk.
+- `lookup_noc_code("Russian Empire", 1908)` returns `"RU1"`; the published historical code is three characters and includes a digit.
 - `normalize_team_name("France (FRA)*")` returns `"France"`.
 
-The text functions are also tested with footnotes in count cells (for example `"12 [b]"` becomes `"12"`). `has_special_marker` supplies the parsed `host_flag`; historical-team detection is a flag only and does not assign a modern country code.
+The same footnote and host-marker helpers remove only presentational marks from count strings. Historical-team detection remains a flag; the NOC lookup adds a code but does not rename the team or map it to a modern country.
 
 ## Ethical fetching and cache behavior
 
-`fetch_page()` reads a non-empty cache file first. With `offline=True`, a missing cache raises an error and does not make an HTTP request. Live article requests pass through `_RobotsChecker.check`, which caches robots rules per domain and fails closed if robots.txt cannot be retrieved or the page is disallowed. `validate_email_config()` blocks live downloading while the configured User-Agent still contains the contact placeholder. Live downloads are delayed and registered in the raw-file manifest; cached HTML under `data/raw/wikipedia/` is treated as source data and is not modified by this workflow.
+`fetch_page()` reads a non-empty cache file first. With `offline=True`, a missing cache raises an error and does not make an HTTP request. Live article requests pass through `_RobotsChecker.check`, which caches robots rules per domain and fails closed if robots.txt cannot be retrieved or the page is disallowed. `validate_email_config()` blocks live downloading while the configured User-Agent contains the contact placeholder. Live downloads are delayed and registered in the raw-file manifest; cached HTML under `data/raw/wikipedia/` remains source data.
 
 ## Helpful symbols
 
@@ -67,7 +75,8 @@ The text functions are also tested with footnotes in count cells (for example `"
 | robots.txt policy | `_RobotsChecker.check` |
 | Email guard | `validate_email_config` |
 | Offline/live orchestration | `scrape_stage` |
-| Text cleaning and feature helpers | `strip_footnotes`, `strip_host_marker`, `extract_noc_code`, `normalize_team_name` |
+| Text extraction and cleaning | `strip_footnotes`, `strip_host_marker`, `extract_noc_code`, `normalize_team_name` |
+| Year-aware NOC reference lookup | `lookup_noc_code` |
 
 Run the cached workflow with:
 
@@ -77,20 +86,17 @@ python -m src.pipeline --offline --stage scrape
 
 ## Oral-defense prompts
 
-**Why keep both `team_raw` and `team_text_clean`?**
+**Why keep both `team_raw` and `team_text_clean`?**  
 The raw field preserves the source label for audit and later mapping. Cleaning creates a separate value without losing markers or provenance.
 
-**Why are counts text instead of integers?**
-The scraper is an extraction stage. It strips presentational footnotes but leaves conversion and numeric validation to the downstream cleaning role.
+**Why are counts text instead of integers?**  
+The scraper is an extraction stage. It strips presentational footnotes but leaves numeric conversion and validation to the downstream cleaning role.
 
-**Why does `host_flag` not remove the marker from `team_raw`?**
+**Why does `host_flag` not remove the marker from `team_raw`?**  
 The flag records evidence from the original cell; the marker is removed only from `team_text_clean`.
 
-**What does `noc_code` mean?**
-It captures an explicit three-letter uppercase code in parentheses when one appears in the source text. It is not a country mapping and is not inferred when absent.
+**What does `noc_code` mean?**  
+It preserves a code explicitly present in the cell; otherwise it uses an exact, year-valid match in the published IOC-code crosswalk. An unmatched or ambiguous name remains empty. This is a NOC-code lookup, not a mapping from a historical team to a modern country; that country mapping remains Role 4's responsibility.
 
-**Why is the 2024 totals warning retained?**
-The cached page has one more distinct team row than the summary declares, but the additional Individual Neutral Athletes row is present in the source table and the parsed medal sums match the totals. Dropping that row would lose source data.
-
-**Why does Role 3 not create `medals_stacked.csv`?**
+**Why does Role 3 not create `medals_stacked.csv`?**  
 That combined, downstream handoff belongs to Role 5. Role 3 writes auditable per-Games parsed files and the scrape-failure report.
