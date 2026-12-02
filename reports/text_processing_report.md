@@ -1,106 +1,66 @@
 # Text Processing Report — Role 3: Scraping & Text Lead
 
-Generated: 2026-11-29
+Generated: 2026-12-02
 
 ## Overview
 
-This report documents the text-processing rules applied in `src/text_features.py`
-to raw team names scraped from Wikipedia Olympic medal tables.
+This report documents the text-processing rules in `src/text_features.py` and the parsed team labels from the offline cached-page run. The functions create clean copies; the original `team_raw` value remains unchanged.
 
----
+## Public functions
 
-## Text-Processing Rules
+| Function | Behavior | Example |
+|---|---|---|
+| `strip_footnotes(text)` | Removes bracket references and Unicode superscripts | `"Greece [a]"` → `"Greece"` |
+| `strip_host_marker(text)` | Removes a host/special marker | `"France *"` → `"France"` |
+| `extract_noc_code(text)` | Returns a three-uppercase-letter code in parentheses, otherwise `None` | `"United States (USA)"` → `"USA"` |
+| `normalize_team_name(raw)` | NFC-normalizes, strips footnotes, parentheticals and special markers, then collapses whitespace | `"France (FRA)*"` → `"France"` |
 
-The function `normalize_team_name(raw)` applies the following pipeline in order:
+`add_text_features(df, source_col="team_raw")` adds `team_normalized`, `noc_code`, `team_has_footnote`, `team_has_parenthetical_note`, `team_is_historical_candidate`, and `team_contains_special_marker`. The scraper writes the cleaned name as `team_text_clean` and records special markers in `host_flag`; it preserves all medal counts as text.
+
+The NOC-code examples describe the function contract. No parenthetical NOC code was present in the team labels from this cached-page run, so no `noc_code` value was extracted from those rows.
+
+## Normalisation order
 
 | Step | Rule | Purpose |
-|------|------|---------|
-| 1 | NFC Unicode normalisation | Pre-compose combining characters (é instead of e + ́) |
-| 2 | Replace non-breaking and invisible spaces (`\u00a0`, `\u200b`) | Eliminate invisible width differences |
-| 3 | Strip bracket footnote markers `[a]`, `[1]`, `[note x]` | Remove Wikipedia citation references |
-| 4 | Strip Unicode superscript characters (²³¹ etc.) | Remove HTML-converted superscripts |
-| 5 | Strip parenthetical groups `(USA)`, `(host nation)` | Remove NOC codes and notes |
-| 6 | Strip host-nation markers `* † ‡ § ✱ ¶` | Remove decorative symbols |
-| 7 | Collapse repeated whitespace and strip | Uniform whitespace |
-
-**Critical rule:** `team_original` is **never modified**. The normalised form is stored
-in a separate `team_normalized` column only.
-
----
-
-## Regex Patterns Used
-
-| Pattern name | Regex | Matches |
 |---|---|---|
-| `_FOOTNOTE_BRACKET_RE` | `\[\s*[a-z0-9][a-z0-9\s]*\s*\]` | `[a]`, `[1]`, `[note 2]` |
-| `_SUPERSCRIPT_REF_RE` | `\[\d+\]` | `[1]`, `[12]` |
-| `_UNICODE_SUPERSCRIPT_RE` | `[\u00b2\u00b3\u00b9\u2070-\u209f]+` | ² ³ ¹ ⁰–⁹ |
-| `_PARENTHETICAL_RE` | `\([^)]*\)` | `(USA)`, `(host)`, `(EGY)` |
-| `_HOST_STAR_RE` | `[*✱†‡§¶]` | `*`, `†`, `‡` |
-| `_NBSP_RE` | `[\u00a0\u200b\u200c\u200d\ufeff]+` | Non-breaking and zero-width spaces |
-| `_WHITESPACE_RE` | `\s{2,}` | Multiple consecutive spaces |
-| `_HISTORICAL_RE` | compound OR of team-name patterns | 15+ known historical team names |
+| 1 | NFC Unicode normalization | Compose combining characters |
+| 2 | Replace non-breaking and invisible spaces | Remove invisible separators |
+| 3 | Strip bracket footnotes and Unicode superscripts | Remove citation references |
+| 4 | Strip parenthetical groups | Remove NOC codes or notes from the clean copy |
+| 5 | Strip host/special markers | Remove stars and dagger-style marks from the clean copy |
+| 6 | Collapse and trim whitespace | Produce consistent spacing |
 
----
+The raw team text and raw medal-count strings are not modified in place.
 
-## Text Features Added
+## Parsed feature counts
+
+Counts below are computed by applying `add_text_features` to the per-Games files in `data/interim/medals_parsed/`.
+
+| Feature | Rows affected |
+|---|---:|
+| Parsed team rows | 1,431 |
+| Footnote marker present | 5 |
+| Parenthetical group present | 0 |
+| Special marker present (`host_flag` source) | 165 |
+| Historical-team candidate | 72 |
+| NOC code extracted | 0 |
+
+Examples observed in the cached pages include `Greece *` (host/special marker), `Greece [a]` (footnote), and `Individual Neutral Athletes [ A ] [ B ]` (footnotes). The clean-copy functions remove these markers without replacing historical team identities.
+
+## Feature columns
 
 | Column | Type | Description |
-|--------|------|-------------|
-| `team_normalized` | string | Clean name after all normalisation rules |
-| `team_has_footnote` | bool | True when bracket or superscript footnote found |
-| `team_has_parenthetical_note` | bool | True when parenthetical group found (e.g. NOC code) |
-| `team_is_historical_candidate` | bool | True when name matches a known historical team pattern |
-| `team_contains_special_marker` | bool | True when host-star or dagger marker found |
+|---|---|---|
+| `team_normalized` | string | Clean team label |
+| `noc_code` | string or missing | Explicit code extracted from parentheses |
+| `team_has_footnote` | boolean | Bracket or superscript marker detected |
+| `team_has_parenthetical_note` | boolean | Any parenthetical group detected |
+| `team_is_historical_candidate` | boolean | Team matches a historical-name heuristic |
+| `team_contains_special_marker` | boolean | Star, dagger or related marker detected |
 
----
+## Limitations
 
-## Normalisation Examples
-
-| Original (`team_original`) | Normalised (`team_normalized`) |
-|---|---|
-| `Australia [a]` | `Australia` |
-| `France (FRA)*` | `France` |
-| `United States` | `United States` |
-| `Japan†` | `Japan` |
-| `Soviet Union` | `Soviet Union` _(preserved)_ |
-| `ROC` | `ROC` _(preserved)_ |
-| `United Arab Republic` | `United Arab Republic` _(preserved)_ |
-
----
-
-## Historical Names Detected
-
-The following patterns are flagged as `team_is_historical_candidate = True`:
-
-Soviet Union, Unified Team, ROC, East Germany, West Germany, United Arab Republic,
-Yugoslavia, Czechoslovakia, Bohemia, Australasia, British West Indies,
-Independent Olympic Athletes/Participants, Individual Neutral Athletes,
-Refugee Olympic Team, Mixed Team, Netherlands Antilles, Saar, Malaya, North Borneo.
-
-**Important:** This flag does NOT make any country mapping. The Cleaning Lead (Role 4)
-is solely responsible for `team_mapping.csv` and historical country code assignments.
-
----
-
-## Rows Affected (fixture-based run)
-
-Based on the 4 cached fixture pages (1896, 1964, 2020, 2024):
-
-- Rows with footnote markers: 2 (Australia [a] in 2024, ROC [a] in 2020)
-- Rows with parenthetical notes: 0 (NOC codes stripped at extraction time)
-- Rows with special markers (host star): 2 (Greece 1896, Japan 1964)
-- Rows flagged as historical candidates: 3 (Soviet Union, East Germany, West Germany, United Arab Republic in 1964; ROC in 2020)
-
----
-
-## Known Limitations
-
-1. `team_original` retains the team name as extracted by BeautifulSoup from the `<a>` link text.
-   NOC codes like `(USA)` that appear inside the same `<th>` cell outside the `<a>` tag are
-   already excluded at extraction time, not at text-processing time.
-2. Some early Games pages (1896–1912) may use unusual Unicode characters not covered by the
-   current pattern set. These will be visible in `team_normalized` for manual review.
-3. The `team_is_historical_candidate` flag is a heuristic; it may miss rare team names.
-   Role 4 must audit all unique `team_original` values independently.
-4. This module does not perform any country-code assignment.
+- Historical-team detection is a flag only; Role 4 owns authoritative country mapping.
+- `noc_code` is not inferred when a source label lacks an explicit parenthetical code.
+- The marker detector also flags special symbols; it does not independently establish host status.
+- Current offline team labels contained no parenthetical group, so that feature and extracted NOC codes are empty in these parsed rows.

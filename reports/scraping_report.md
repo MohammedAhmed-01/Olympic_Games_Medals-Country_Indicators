@@ -1,29 +1,31 @@
 # Scraping Report — Role 3: Scraping & Text Lead
 
-Generated: 2026-11-30T20:17:25Z
+Generated: 2026-12-02T13:52:50Z
 
 ## Summary
 
 | Metric | Value |
 |--------|-------|
 | Games pages in scope | 30 |
-| Pages read from cache | 0 |
-| Pages downloaded (live) | 30 |
+| Pages read from cache | 30 |
+| Pages downloaded (live) | 0 |
 | Pages failed | 0 |
-| Total medal rows extracted | 1431 |
-| Distinct Games years | 30 |
-| Layout types detected | 1 (type1) |
+| Total medal rows parsed | 1431 |
+| Distinct Games years parsed | 30 |
+| Live requests this run | 0 |
 
 ## Table Layouts Detected
 
 | Layout | Pages |
-|--------|-------|
-| type1 | 1431 |
+|--------|------:|
+| type1 | 7 |
+| type2 | 10 |
+| type3 | 13 |
 
-## Rows Extracted per Games Year
+## Rows Parsed per Games Year
 
 | games_year | rows |
-|------------|------|
+|------------|-----:|
 | 1896 | 11 |
 | 1900 | 19 |
 | 1904 | 8 |
@@ -55,17 +57,19 @@ Generated: 2026-11-30T20:17:25Z
 | 2020 | 93 |
 | 2024 | 92 |
 
+## Totals-row discrepancies
+
+- 2024: parsed 92 rows; the Totals row declares 91 entries.
+
 ## Layout Descriptions
 
-- **type1** — Modern wikitable sortable (≈ 2000–present). Columns: Rank, Team (NOC), Gold, Silver, Bronze, Total.
-- **type2** — Mid-era plain wikitable (≈ 1960–1996). Columns: Rank, Nation, Gold, Silver, Bronze, Total.
-- **type3** — Early-era plain wikitable (≈ 1896–1956). Columns: Nation, Gold, Silver, Bronze, Total (Rank may be absent).
+- **type1** — Modern medal tables (2000 onward).
+- **type2** — Mid-era medal tables (1960–1996).
+- **type3** — Early medal tables (1896–1956).
 
 ## Known Limitations
 
-- Rows with zero medals in all three columns are dropped (they would inflate team counts).
-- The "Totals" summary row at the bottom of each table is excluded.
-- NOC codes in parentheses (e.g. '(USA)') are stripped; `team_original` retains the linked team name from Wikipedia.
-- Some early Games (1896–1912) may have footnotes in the team column that require manual review by Role 4.
-- Live scraping requires a real email address in config.yaml → scraper.user_agent.
-- This report reflects the last run only; re-run to update counts.
+- Medal counts remain text; Role 4 performs numeric conversion and validation.
+- Totals rows are excluded and their declared NOC/entry count is checked against parsed rows.
+- Team labels retain their source spelling; normalized text, NOC code and host marker are separate fields.
+- Cached HTML is read without making network requests in offline mode.

@@ -11,4 +11,4 @@
 | gdp_positive | SKIPPED | 0 | SKIPPED (input missing: indicators_long) |
 | indicator_country_year_unique | SKIPPED | 0 | SKIPPED (input missing: indicators_long) |
 | no_regional_aggregates | SKIPPED | 0 | SKIPPED (input missing: final) |
-| raw_final_rejected_balance | SKIPPED | 0 | SKIPPED (input missing: row_counts.csv) |
+| raw_final_rejected_balance | PASSED | 0 | PASSED |
