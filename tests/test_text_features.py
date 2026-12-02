@@ -8,11 +8,14 @@ import pytest
 from src.text_features import (
     HISTORICAL_TEAM_PATTERNS,
     add_text_features,
+    extract_noc_code,
     has_footnote_marker,
     has_parenthetical_note,
     has_special_marker,
     is_historical_candidate,
     normalize_team_name,
+    strip_footnotes,
+    strip_host_marker,
 )
 
 
@@ -224,3 +227,35 @@ class TestAddTextFeatures:
             "team_contains_special_marker",
         ]:
             assert col in result.columns, f"Missing column: {col}"
+class TestNewRoleFunctions:
+    @pytest.mark.parametrize("text,expected", [
+        ("United States (USA)", "USA"),
+        ("France (FRA)*", "FRA"),
+        ("Soviet Union (URS)", "URS"),
+        ("Unified Team (EUN)", "EUN"),
+        ("ROC (ROC) [a]", "ROC"),
+        ("Australia (host)", None),
+        ("Soviet Union", None),
+        ("", None),
+    ])
+    def test_extract_noc_code(self, text, expected):
+        assert extract_noc_code(text) == expected
+
+    def test_extract_noc_code_non_string(self):
+        assert extract_noc_code(None) is None  # type: ignore[arg-type]
+
+    def test_strip_footnotes(self):
+        assert strip_footnotes("Australia [a]") == "Australia"
+        assert strip_footnotes("12 [b]") == "12"
+        assert strip_footnotes("France\u00b2") == "France"
+
+    def test_strip_host_marker(self):
+        assert strip_host_marker("France*") == "France"
+        assert strip_host_marker("Japan \u2020") == "Japan"
+
+    def test_add_text_features_has_noc_code(self):
+        df = pd.DataFrame({"team_original": ["United States (USA)", "Soviet Union"]})
+        out = add_text_features(df)
+        assert out["noc_code"].iloc[0] == "USA"
+        assert out["noc_code"].iloc[1] is None
+        assert list(out["team_original"]) == list(df["team_original"])

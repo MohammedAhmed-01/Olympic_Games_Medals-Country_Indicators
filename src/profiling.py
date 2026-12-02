@@ -115,6 +115,86 @@ def write_worldbank_quality_report(population: pd.DataFrame, gdp: pd.DataFrame) 
         f"- Numeric ranges: {gdp_profile['numeric_ranges']}",
         "",
     ]
+    countries_path = PROJECT_ROOT / "data" / "interim" / "countries_api.csv"
+    if countries_path.exists():
+        countries_profile = profile_dataframe(
+            pd.read_csv(countries_path), "countries_api"
+        )
+        lines += [
+            "## countries_api", "",
+            f"- Shape: {countries_profile['rows']} rows x {countries_profile['columns']} columns",
+            f"- Duplicate rows: {countries_profile['duplicate_count']}",
+            f"- Dtypes: {countries_profile['dtypes']}",
+            f"- Missing share: {countries_profile['missing_share']}",
+            "",
+        ]
+    else:
+        LOGGER.warning("countries_api profile skipped: data/interim/countries_api.csv is missing")
+        lines += ["## countries_api", "", "- Profile unavailable: input file is pending.", ""]
+
+    parsed_dir = PROJECT_ROOT / "data" / "interim" / "medals_parsed"
+    parsed_files = sorted(parsed_dir.glob("games_*.csv")) if parsed_dir.exists() else []
+    if parsed_files:
+        parsed = pd.concat(
+            [pd.read_csv(path, dtype={"gold": str, "silver": str, "bronze": str, "total": str})
+             for path in parsed_files],
+            ignore_index=True,
+        )
+        parsed_profile = profile_dataframe(parsed, "medals_parsed")
+        lines += [
+            "## medals_parsed", "",
+            f"- Shape: {parsed_profile['rows']} rows x {parsed_profile['columns']} columns",
+            f"- Duplicate rows: {parsed_profile['duplicate_count']}",
+            f"- Dtypes: {parsed_profile['dtypes']}",
+            f"- Missing share: {parsed_profile['missing_share']}",
+            "",
+        ]
+    else:
+        LOGGER.warning("medals_parsed profile skipped: no per-Games parsed CSV files are present")
+        lines += ["## medals_parsed", "", "- Profile unavailable: parsed files are pending.", ""]
     (PROJECT_ROOT / "reports" / "data_quality_report.md").write_text(
         "\n".join(lines), encoding="utf-8"
     )
+
+
+def main() -> None:
+    """Profile available datasets and write the quality report."""
+    interim = PROJECT_ROOT / "data" / "interim"
+    population_path = interim / "wb_population_raw.csv"
+    gdp_path = interim / "wb_gdp_raw.csv"
+    if population_path.exists() and gdp_path.exists():
+        write_worldbank_quality_report(
+            pd.read_csv(population_path), pd.read_csv(gdp_path)
+        )
+        return
+    LOGGER.warning("World Bank quality report skipped: one or both interim inputs are missing")
+    countries_path = interim / "countries_api.csv"
+    countries_lines = ["# Data Quality Report", ""]
+    if countries_path.exists():
+        profile = profile_dataframe(pd.read_csv(countries_path), "countries_api")
+        countries_lines += [
+            "## countries_api", "",
+            f"- Shape: {profile['rows']} rows x {profile['columns']} columns",
+            f"- Duplicate rows: {profile['duplicate_count']}", "",
+        ]
+    else:
+        countries_lines += ["## countries_api", "", "- Profile unavailable: input file is pending.", ""]
+    parsed_dir = interim / "medals_parsed"
+    parsed_files = sorted(parsed_dir.glob("games_*.csv")) if parsed_dir.exists() else []
+    if parsed_files:
+        parsed = pd.concat([pd.read_csv(path) for path in parsed_files], ignore_index=True)
+        profile = profile_dataframe(parsed, "medals_parsed")
+        countries_lines += [
+            "## medals_parsed", "",
+            f"- Shape: {profile['rows']} rows x {profile['columns']} columns",
+            f"- Duplicate rows: {profile['duplicate_count']}", "",
+        ]
+    else:
+        countries_lines += ["## medals_parsed", "", "- Profile unavailable: parsed files are pending.", ""]
+    (PROJECT_ROOT / "reports" / "data_quality_report.md").write_text(
+        "\n".join(countries_lines), encoding="utf-8"
+    )
+
+
+if __name__ == "__main__":
+    main()

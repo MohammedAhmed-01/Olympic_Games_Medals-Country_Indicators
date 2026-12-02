@@ -252,7 +252,9 @@ def integrate_stage(offline: bool = False, download: bool = False,
     final.to_csv(out["final"] / "medals_by_games_team.csv", index=False, encoding="utf-8")
 
     if "mapping_type" in final.columns:
-        teams_without_country(final).to_csv(out["final"] / "teams_without_country.csv", index=False, encoding="utf-8")
+        teams_without_country(final).to_csv(
+            out["reports"] / "teams_without_country.csv", index=False, encoding="utf-8"
+        )
     else:
         LOGGER.warning("mapping_type column missing from medals_stacked; teams_without_country.csv skipped (needs R4)")
     try:

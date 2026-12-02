@@ -81,3 +81,7 @@ def build_games_index(download_status: bool = True) -> pd.DataFrame:
     frame.to_csv(output, index=False, encoding="utf-8")
     LOGGER.info("Wrote games index: %s rows", len(frame))
     return frame
+
+
+if __name__ == "__main__":
+    build_games_index()

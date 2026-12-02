@@ -8,7 +8,7 @@ from .logging_setup import get_logger
 from .fetch_restcountries import MissingRawDataError, fetch_restcountries
 from .ingest_worldbank import ingest_worldbank
 from .integrate import MissingDependencyError, integrate_stage
-from .validate import validate_stage
+from .reconcile import validate_all
 from .scrape_medals import scrape_stage
 
 LOGGER = get_logger("pipeline")
@@ -43,7 +43,7 @@ def ingest_all(offline: bool = False, download: bool = False,
 STAGES["ingest"] = ingest_all
 STAGES["scrape"] = scrape_stage
 STAGES["integrate"] = integrate_stage
-STAGES["validate"] = validate_stage
+STAGES["validate"] = validate_all
 
 
 def parse_args() -> argparse.Namespace:

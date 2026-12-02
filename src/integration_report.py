@@ -48,7 +48,7 @@ def write_integration_report(merge_log: list[dict[str, Any]], unmatched: pd.Data
               "- Left-only rows in the indicator merge mean no World Bank value for that country/year "
               "(e.g. historical teams, years before 1960).",
               "- No country mappings are guessed; teams without a current country are listed in "
-              "`data/final/teams_without_country.csv`.", ""]
+              "`reports/teams_without_country.csv`.", ""]
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("\n".join(lines), encoding="utf-8")
     LOGGER.info("Wrote %s", path)
