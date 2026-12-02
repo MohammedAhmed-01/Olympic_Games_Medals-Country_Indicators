@@ -1,0 +1,80 @@
+games_year,held_year,games_name,rank_raw,team_raw,team_text_clean,gold,silver,bronze,total,noc_code,host_flag,source_url,layout_type
+1996,1996,1996 Summer Olympics,1,United States *,United States,44,32,25,101,,True,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,2,Russia,Russia,26,21,16,63,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,3,Germany,Germany,20,18,27,65,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,4,China,China,16,22,12,50,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,5,France,France,15,7,15,37,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,6,Italy,Italy,13,10,12,35,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,7,Australia,Australia,9,9,23,41,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,8,Cuba,Cuba,9,8,8,25,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,9,Ukraine,Ukraine,9,2,12,23,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,10,South Korea,South Korea,7,15,5,27,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,11,Poland,Poland,7,5,5,17,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,12,Hungary,Hungary,7,4,10,21,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,13,Spain,Spain,5,6,6,17,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,14,Romania,Romania,4,7,9,20,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,15,Netherlands,Netherlands,4,5,10,19,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,16,Greece,Greece,4,4,0,8,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,17,Czech Republic,Czech Republic,4,3,4,11,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,18,Switzerland,Switzerland,4,3,0,7,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,19,Denmark,Denmark,4,1,1,6,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Turkey,Turkey,4,1,1,6,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,21,Canada,Canada,3,11,8,22,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,22,Bulgaria,Bulgaria,3,7,5,15,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,23,Japan,Japan,3,6,5,14,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,24,Kazakhstan,Kazakhstan,3,4,4,11,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,25,Brazil,Brazil,3,3,9,15,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,26,New Zealand,New Zealand,3,2,1,6,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,27,South Africa,South Africa,3,1,1,5,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,28,Ireland,Ireland,3,0,1,4,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,29,Sweden,Sweden,2,4,2,8,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,30,Norway,Norway,2,2,3,7,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,31,Belgium,Belgium,2,2,2,6,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,32,Nigeria,Nigeria,2,1,3,6,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,33,North Korea,North Korea,2,1,2,5,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,34,Algeria,Algeria,2,0,1,3,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Ethiopia,Ethiopia,2,0,1,3,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,36,Great Britain,Great Britain,1,8,6,15,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,37,Belarus,Belarus,1,6,8,15,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,38,Kenya,Kenya,1,4,3,8,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,39,Jamaica,Jamaica,1,3,2,6,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,40,Finland,Finland,1,2,1,4,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,41,FR Yugoslavia,FR Yugoslavia,1,1,2,4,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Indonesia,Indonesia,1,1,2,4,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,43,Iran,Iran,1,1,1,3,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Slovakia,Slovakia,1,1,1,3,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,45,Armenia,Armenia,1,1,0,2,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Croatia,Croatia,1,1,0,2,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,47,Portugal,Portugal,1,0,1,2,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Thailand,Thailand,1,0,1,2,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,49,Burundi,Burundi,1,0,0,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Costa Rica,Costa Rica,1,0,0,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Ecuador,Ecuador,1,0,0,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Hong Kong,Hong Kong,1,0,0,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Syria,Syria,1,0,0,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,54,Argentina,Argentina,0,2,1,3,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,55,Namibia,Namibia,0,2,0,2,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Slovenia,Slovenia,0,2,0,2,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,57,Austria,Austria,0,1,2,3,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,58,Malaysia,Malaysia,0,1,1,2,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Moldova,Moldova,0,1,1,2,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Uzbekistan,Uzbekistan,0,1,1,2,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,61,Azerbaijan,Azerbaijan,0,1,0,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Bahamas,Bahamas,0,1,0,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Chinese Taipei,Chinese Taipei,0,1,0,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Latvia,Latvia,0,1,0,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Philippines,Philippines,0,1,0,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Tonga,Tonga,0,1,0,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Zambia,Zambia,0,1,0,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,68,Georgia,Georgia,0,0,2,2,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Morocco,Morocco,0,0,2,2,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Trinidad and Tobago,Trinidad and Tobago,0,0,2,2,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,71,India,India,0,0,1,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Israel,Israel,0,0,1,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Lithuania,Lithuania,0,0,1,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Mexico,Mexico,0,0,1,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Mongolia,Mongolia,0,0,1,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Mozambique,Mozambique,0,0,1,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Puerto Rico,Puerto Rico,0,0,1,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Tunisia,Tunisia,0,0,1,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2
+1996,1996,1996 Summer Olympics,,Uganda,Uganda,0,0,1,1,,False,https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table,type2

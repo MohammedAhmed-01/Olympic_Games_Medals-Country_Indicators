@@ -1,0 +1,53 @@
+games_year,held_year,games_name,rank_raw,team_raw,team_text_clean,gold,silver,bronze,total,noc_code,host_flag,source_url,layout_type
+1988,1988,1988 Summer Olympics,1,Soviet Union,Soviet Union,55,31,46,132,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,2,East Germany,East Germany,37,35,30,102,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,3,United States,United States,36,31,27,94,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,4,South Korea *,South Korea,12,10,11,33,,True,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,5,West Germany,West Germany,11,14,15,40,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,6,Hungary,Hungary,11,6,6,23,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,7,Bulgaria,Bulgaria,10,12,13,35,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,8,Romania,Romania,7,11,6,24,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,9,France,France,6,4,6,16,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,10,Italy,Italy,6,4,4,14,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,11,China,China,5,11,12,28,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,12,Great Britain,Great Britain,5,10,9,24,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,13,Kenya,Kenya,5,2,2,9,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,14,Japan,Japan,4,3,7,14,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,15,Australia,Australia,3,6,5,14,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,16,Yugoslavia,Yugoslavia,3,4,5,12,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,17,Czechoslovakia,Czechoslovakia,3,3,2,8,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,18,New Zealand,New Zealand,3,2,8,13,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,19,Canada,Canada,3,2,5,10,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,20,Poland,Poland,2,5,9,16,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,21,Norway,Norway,2,3,0,5,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,22,Netherlands,Netherlands,2,2,5,9,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,23,Denmark,Denmark,2,1,1,4,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,24,Brazil,Brazil,1,2,3,6,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,25,Finland,Finland,1,1,2,4,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Spain,Spain,1,1,2,4,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,27,Turkey,Turkey,1,1,0,2,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,28,Morocco,Morocco,1,0,2,3,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,29,Austria,Austria,1,0,0,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Portugal,Portugal,1,0,0,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Suriname,Suriname,1,0,0,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,32,Sweden,Sweden,0,4,7,11,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,33,Switzerland,Switzerland,0,2,2,4,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,34,Jamaica,Jamaica,0,2,0,2,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,35,Argentina,Argentina,0,1,1,2,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,36,Chile,Chile,0,1,0,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Costa Rica,Costa Rica,0,1,0,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Indonesia,Indonesia,0,1,0,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Iran,Iran,0,1,0,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Netherlands Antilles,Netherlands Antilles,0,1,0,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Peru,Peru,0,1,0,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Senegal,Senegal,0,1,0,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Virgin Islands,Virgin Islands,0,1,0,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,44,Belgium,Belgium,0,0,2,2,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Mexico,Mexico,0,0,2,2,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,46,Colombia,Colombia,0,0,1,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Djibouti,Djibouti,0,0,1,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Greece,Greece,0,0,1,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Mongolia,Mongolia,0,0,1,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Pakistan,Pakistan,0,0,1,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Philippines,Philippines,0,0,1,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2
+1988,1988,1988 Summer Olympics,,Thailand,Thailand,0,0,1,1,,False,https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table,type2

@@ -1,0 +1,87 @@
+games_year,held_year,games_name,rank_raw,team_raw,team_text_clean,gold,silver,bronze,total,noc_code,host_flag,source_url,layout_type
+2012,2012,2012 Summer Olympics,1,United States ‡,United States,48,26,32,106,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,2,China ‡,China,39,31,22,92,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,3,Great Britain *‡,Great Britain,29,18,18,65,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,4,Russia ‡,Russia,18,19,26,63,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,5,South Korea ‡,South Korea,13,9,9,31,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,6,Germany ‡,Germany,11,20,13,44,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,7,France ‡,France,11,11,13,35,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,8,Australia ‡,Australia,8,15,12,35,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,9,Italy,Italy,8,9,11,28,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,10,Hungary ‡,Hungary,8,4,6,18,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,11,Japan,Japan,7,14,17,38,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,12,Iran ‡,Iran,7,5,1,13,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,13,Netherlands,Netherlands,6,6,8,20,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,14,New Zealand ‡,New Zealand,6,2,5,13,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,15,Ukraine ‡,Ukraine,5,4,10,19,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,16,Cuba ‡,Cuba,5,3,7,15,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,17,Spain ‡,Spain,4,10,6,20,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,18,Jamaica ‡,Jamaica,4,5,4,13,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,19,Czech Republic ‡,Czech Republic,4,4,3,11,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,20,South Africa ‡,South Africa,4,1,1,6,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,21,North Korea ‡,North Korea,4,0,3,7,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,22,Brazil,Brazil,3,5,9,17,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,23,Ethiopia ‡,Ethiopia,3,3,2,8,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,24,Kazakhstan ‡,Kazakhstan,3,2,6,11,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Poland ‡,Poland,3,2,6,11,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,26,Croatia,Croatia,3,1,2,6,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,27,Canada ‡,Canada,2,6,10,18,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,28,Kenya ‡,Kenya,2,5,6,13,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,29,Belarus ‡,Belarus,2,5,3,10,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,30,Denmark,Denmark,2,4,3,9,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,31,Romania ‡,Romania,2,4,1,7,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,32,Azerbaijan ‡,Azerbaijan,2,2,5,9,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,33,Switzerland,Switzerland,2,2,0,4,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,34,Norway,Norway,2,1,1,4,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,35,Lithuania ‡,Lithuania,2,0,3,5,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,36,Tunisia ‡,Tunisia,2,0,1,3,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,37,Sweden,Sweden,1,4,3,8,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,38,Colombia ‡,Colombia,1,3,5,9,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,39,Mexico ‡,Mexico,1,3,4,8,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,40,Georgia ‡,Georgia,1,2,3,6,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,41,Ireland ‡,Ireland,1,1,4,6,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,42,Argentina,Argentina,1,1,2,4,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Serbia,Serbia,1,1,2,4,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Slovenia,Slovenia,1,1,2,4,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Trinidad and Tobago ‡,Trinidad and Tobago,1,1,2,4,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,46,Turkey ‡,Turkey,1,1,1,3,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,47,Dominican Republic,Dominican Republic,1,1,0,2,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,48,Chinese Taipei ‡,Chinese Taipei,1,0,1,2,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Latvia,Latvia,1,0,1,2,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,50,Algeria,Algeria,1,0,0,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Bahamas,Bahamas,1,0,0,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Bahrain ‡,Bahrain,1,0,0,1,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Grenada,Grenada,1,0,0,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Uganda,Uganda,1,0,0,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Venezuela,Venezuela,1,0,0,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,56,Egypt ‡,Egypt,0,3,1,4,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,57,India,India,0,2,4,6,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,58,Mongolia,Mongolia,0,2,3,5,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,59,Thailand ‡,Thailand,0,2,2,4,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,60,Bulgaria ‡,Bulgaria,0,2,1,3,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Finland ‡,Finland,0,2,1,3,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Indonesia ‡,Indonesia,0,2,1,3,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,63,Slovakia,Slovakia,0,1,3,4,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,64,Belgium,Belgium,0,1,2,3,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,65,Armenia ‡,Armenia,0,1,1,2,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Estonia,Estonia,0,1,1,2,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Malaysia,Malaysia,0,1,1,2,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Puerto Rico,Puerto Rico,0,1,1,2,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Qatar ‡,Qatar,0,1,1,2,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,70,Botswana,Botswana,0,1,0,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Cyprus,Cyprus,0,1,0,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Gabon,Gabon,0,1,0,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Guatemala,Guatemala,0,1,0,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Montenegro,Montenegro,0,1,0,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Portugal,Portugal,0,1,0,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,76,Uzbekistan ‡,Uzbekistan,0,0,3,3,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,77,Greece,Greece,0,0,2,2,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Singapore,Singapore,0,0,2,2,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,79,Afghanistan,Afghanistan,0,0,1,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Cameroon ‡,Cameroon,0,0,1,1,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Hong Kong,Hong Kong,0,0,1,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Kuwait,Kuwait,0,0,1,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Morocco,Morocco,0,0,1,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Saudi Arabia,Saudi Arabia,0,0,1,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Tajikistan,Tajikistan,0,0,1,1,,False,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1
+2012,2012,2012 Summer Olympics,,Vietnam ‡,Vietnam,0,0,1,1,,True,https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table,type1

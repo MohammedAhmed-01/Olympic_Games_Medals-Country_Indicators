@@ -1,0 +1,88 @@
+games_year,held_year,games_name,rank_raw,team_raw,team_text_clean,gold,silver,bronze,total,noc_code,host_flag,source_url,layout_type
+2008,2008,2008 Summer Olympics,1,China *‡,China,48,22,30,100,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,2,United States ‡,United States,36,39,37,112,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,3,Russia ‡,Russia,24,13,23,60,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,4,Great Britain ‡,Great Britain,19,13,19,51,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,5,Germany ‡,Germany,16,11,14,41,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,6,Australia,Australia,14,15,17,46,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,7,South Korea ‡,South Korea,13,11,8,32,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,8,Japan ‡,Japan,9,8,8,25,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,9,Italy ‡,Italy,8,9,10,27,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,10,France ‡,France,7,16,20,43,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,11,Netherlands,Netherlands,7,5,4,16,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,12,Ukraine ‡,Ukraine,7,4,11,22,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,13,Kenya ‡,Kenya,6,4,6,16,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,14,Spain ‡,Spain,5,11,3,19,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,15,Jamaica ‡,Jamaica,5,4,2,11,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,16,Poland ‡,Poland,4,5,2,11,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,17,Ethiopia ‡,Ethiopia,4,2,1,7,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,18,Romania ‡,Romania,4,1,4,9,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,19,Cuba ‡,Cuba,3,10,17,30,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,20,Canada ‡,Canada,3,9,8,20,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,21,Hungary,Hungary,3,5,2,10,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,22,Norway ‡,Norway,3,5,1,9,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,23,Brazil ‡,Brazil,3,4,10,17,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,24,Belarus ‡,Belarus,3,4,7,14,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,25,Czech Republic ‡,Czech Republic,3,3,1,7,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,26,Slovakia ‡,Slovakia,3,3,0,6,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,27,New Zealand ‡,New Zealand,3,2,4,9,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,28,Georgia ‡,Georgia,3,2,2,7,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,29,Kazakhstan ‡,Kazakhstan,2,3,4,9,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,30,Denmark,Denmark,2,2,3,7,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,31,North Korea ‡,North Korea,2,2,2,6,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Thailand ‡,Thailand,2,2,2,6,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,33,Mongolia,Mongolia,2,2,0,4,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,34,Switzerland ‡,Switzerland,2,1,4,7,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,35,Argentina,Argentina,2,0,4,6,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,36,Mexico,Mexico,2,0,2,4,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,37,Belgium ‡,Belgium,2,0,0,2,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,38,Zimbabwe,Zimbabwe,1,3,0,4,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,39,Slovenia,Slovenia,1,2,2,5,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,40,Azerbaijan ‡,Azerbaijan,1,1,4,6,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Indonesia ‡,Indonesia,1,1,4,6,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,42,Bulgaria,Bulgaria,1,1,3,5,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Turkey ‡,Turkey,1,1,3,5,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,44,Chinese Taipei ‡,Chinese Taipei,1,1,2,4,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Finland,Finland,1,1,2,4,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,46,Latvia,Latvia,1,1,1,3,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,47,Dominican Republic,Dominican Republic,1,1,0,2,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Estonia,Estonia,1,1,0,2,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Portugal,Portugal,1,1,0,2,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Trinidad and Tobago ‡,Trinidad and Tobago,1,1,0,2,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,51,India,India,1,0,2,3,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,52,Iran,Iran,1,0,1,2,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,53,Cameroon,Cameroon,1,0,0,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Panama,Panama,1,0,0,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Tunisia,Tunisia,1,0,0,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,56,Sweden ‡,Sweden,0,4,1,5,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,57,Lithuania ‡,Lithuania,0,3,2,5,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Nigeria ‡,Nigeria,0,3,2,5,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,59,Croatia,Croatia,0,2,3,5,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,60,Colombia ‡,Colombia,0,2,1,3,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Greece ‡,Greece,0,2,1,3,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,62,Armenia ‡,Armenia,0,1,4,5,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,63,Uzbekistan ‡,Uzbekistan,0,1,3,4,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,64,Austria,Austria,0,1,2,3,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Ireland,Ireland,0,1,2,3,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Kyrgyzstan ‡,Kyrgyzstan,0,1,2,3,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Serbia,Serbia,0,1,2,3,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,68,Algeria,Algeria,0,1,1,2,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Bahamas,Bahamas,0,1,1,2,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Morocco,Morocco,0,1,1,2,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Tajikistan,Tajikistan,0,1,1,2,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,72,Chile,Chile,0,1,0,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Ecuador,Ecuador,0,1,0,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Iceland,Iceland,0,1,0,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Malaysia,Malaysia,0,1,0,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Samoa ‡,Samoa,0,1,0,1,,True,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Singapore,Singapore,0,1,0,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,South Africa,South Africa,0,1,0,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Sudan,Sudan,0,1,0,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Vietnam,Vietnam,0,1,0,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,81,Egypt,Egypt,0,0,2,2,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,82,Afghanistan,Afghanistan,0,0,1,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Israel,Israel,0,0,1,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Mauritius,Mauritius,0,0,1,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Moldova,Moldova,0,0,1,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Togo,Togo,0,0,1,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1
+2008,2008,2008 Summer Olympics,,Venezuela,Venezuela,0,0,1,1,,False,https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table,type1

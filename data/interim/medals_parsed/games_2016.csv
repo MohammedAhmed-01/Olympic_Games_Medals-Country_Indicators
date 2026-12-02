@@ -1,0 +1,87 @@
+games_year,held_year,games_name,rank_raw,team_raw,team_text_clean,gold,silver,bronze,total,noc_code,host_flag,source_url,layout_type
+2016,2016,2016 Summer Olympics,1,United States,United States,46,37,38,121,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,2,Great Britain,Great Britain,27,23,17,67,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,3,China,China,26,18,26,70,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,4,Russia ‡,Russia,19,17,20,56,,True,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,5,Germany,Germany,17,10,15,42,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,6,Japan,Japan,12,8,21,41,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,7,France,France,10,18,14,42,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,8,South Korea,South Korea,9,3,9,21,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,9,Italy,Italy,8,12,8,28,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,10,Australia,Australia,8,11,10,29,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,11,Netherlands,Netherlands,8,7,4,19,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,12,Hungary,Hungary,8,3,4,15,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,13,Brazil *,Brazil,7,6,6,19,,True,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,14,Spain,Spain,7,4,6,17,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,15,Kenya,Kenya,6,6,1,13,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,16,Jamaica,Jamaica,6,3,2,11,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,17,Croatia,Croatia,5,3,2,10,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,18,Cuba,Cuba,5,2,4,11,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,19,New Zealand,New Zealand,4,9,5,18,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,20,Canada,Canada,4,3,15,22,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,21,Uzbekistan,Uzbekistan,4,2,7,13,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,22,Colombia ‡,Colombia,3,2,3,8,,True,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,23,Switzerland,Switzerland,3,2,2,7,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,24,Iran,Iran,3,1,4,8,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,25,Greece,Greece,3,1,2,6,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,26,Argentina,Argentina,3,1,0,4,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,27,Denmark,Denmark,2,6,7,15,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,28,Sweden,Sweden,2,6,3,11,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,29,South Africa,South Africa,2,6,2,10,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,30,Kazakhstan ‡,Kazakhstan,2,5,10,17,,True,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,31,Ukraine,Ukraine,2,5,4,11,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,32,Serbia,Serbia,2,4,2,8,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,33,Poland,Poland,2,3,6,11,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,34,North Korea,North Korea,2,3,2,7,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,35,Belgium,Belgium,2,2,2,6,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Thailand,Thailand,2,2,2,6,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,37,Slovakia,Slovakia,2,2,0,4,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,38,Georgia,Georgia,2,1,4,7,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,39,Azerbaijan,Azerbaijan,1,7,10,18,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,40,Belarus,Belarus,1,4,4,9,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,41,Turkey,Turkey,1,3,4,8,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,42,Armenia,Armenia,1,3,0,4,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,43,Czech Republic,Czech Republic,1,2,7,10,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,44,Ethiopia,Ethiopia,1,2,5,8,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,45,Slovenia,Slovenia,1,2,1,4,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,46,Indonesia,Indonesia,1,2,0,3,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,47,Romania ‡,Romania,1,1,2,4,,True,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,48,Bahrain,Bahrain,1,1,0,2,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Vietnam,Vietnam,1,1,0,2,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,50,Chinese Taipei,Chinese Taipei,1,0,2,3,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,51,Bahamas,Bahamas,1,0,1,2,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Independent Olympic Athletes [ D ],Independent Olympic Athletes,1,0,1,2,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Ivory Coast,Ivory Coast,1,0,1,2,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,54,Fiji,Fiji,1,0,0,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Jordan,Jordan,1,0,0,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Kosovo,Kosovo,1,0,0,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Puerto Rico,Puerto Rico,1,0,0,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Singapore,Singapore,1,0,0,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Tajikistan,Tajikistan,1,0,0,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,60,Malaysia,Malaysia,0,4,1,5,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,61,Mexico,Mexico,0,3,2,5,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,62,Venezuela ‡,Venezuela,0,2,1,3,,True,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,63,Algeria,Algeria,0,2,0,2,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Ireland,Ireland,0,2,0,2,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,65,Lithuania,Lithuania,0,1,3,4,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,66,Bulgaria,Bulgaria,0,1,2,3,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,67,India,India,0,1,1,2,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Mongolia,Mongolia,0,1,1,2,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,69,Burundi,Burundi,0,1,0,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Grenada,Grenada,0,1,0,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Niger,Niger,0,1,0,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Philippines,Philippines,0,1,0,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Qatar,Qatar,0,1,0,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,74,Norway,Norway,0,0,4,4,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,75,Egypt,Egypt,0,0,3,3,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Tunisia,Tunisia,0,0,3,3,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,77,Israel,Israel,0,0,2,2,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,78,Austria,Austria,0,0,1,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Dominican Republic,Dominican Republic,0,0,1,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Estonia,Estonia,0,0,1,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Finland,Finland,0,0,1,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Morocco,Morocco,0,0,1,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Nigeria,Nigeria,0,0,1,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Portugal,Portugal,0,0,1,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,Trinidad and Tobago,Trinidad and Tobago,0,0,1,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1
+2016,2016,2016 Summer Olympics,,United Arab Emirates,United Arab Emirates,0,0,1,1,,False,https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table,type1

@@ -1,0 +1,20 @@
+games_year,held_year,games_name,rank_raw,team_raw,team_text_clean,gold,silver,bronze,total,noc_code,host_flag,source_url,layout_type
+1912,1912,1912 Summer Olympics,1,United States,United States,26,19,19,64,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,2,Sweden *,Sweden,23,25,17,65,,True,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,3,Great Britain,Great Britain,10,15,16,41,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,4,Finland,Finland,9,8,9,26,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,5,France,France,7,5,3,15,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,6,Germany,Germany,6,13,7,26,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,7,South Africa,South Africa,4,2,0,6,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,8,Norway,Norway,3,2,5,10,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,9,Canada,Canada,3,2,3,8,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,,Hungary,Hungary,3,2,3,8,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,11,Italy,Italy,3,1,2,6,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,12,Australasia,Australasia,2,2,3,7,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,13,Belgium,Belgium,2,1,3,6,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,14,Denmark,Denmark,1,6,5,12,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,15,Greece,Greece,1,0,1,2,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,16,Switzerland,Switzerland,1,0,0,1,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,17,Russian Empire,Russian Empire,0,2,3,5,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,18,Austria,Austria,0,2,2,4,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
+1912,1912,1912 Summer Olympics,19,Netherlands,Netherlands,0,0,3,3,,False,https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table,type3
