@@ -1,0 +1,167 @@
+team_original,noc_code,best_match,matched_country_code,similarity_score,review_status
+Afghanistan,AFG,Afghanistan,AFG,100.0,high_similarity_review
+Netherlands Antilles,AHO,Netherlands,NLD,90.0,high_similarity_review
+Individual Neutral Athletes,AIN,India,IND,80.0,manual_review
+Albania,ALB,Albania,ALB,100.0,high_similarity_review
+Algeria,ALG,Algeria,DZA,100.0,high_similarity_review
+Australasia,ANZ,Australia,AUS,90.0,high_similarity_review
+Argentina,ARG,Argentina,ARG,100.0,high_similarity_review
+Armenia,ARM,Armenia,ARM,100.0,high_similarity_review
+Australia,AUS,Australia,AUS,100.0,high_similarity_review
+Austria,AUT,Austria,AUT,100.0,high_similarity_review
+Azerbaijan,AZE,Azerbaijan,AZE,100.0,high_similarity_review
+Bahamas,BAH,Bahamas,BHS,100.0,high_similarity_review
+Barbados,BAR,Barbados,BRB,100.0,high_similarity_review
+Burundi,BDI,Burundi,BDI,100.0,high_similarity_review
+Belgium,BEL,Belgium,BEL,100.0,high_similarity_review
+Bermuda,BER,Bermuda,BMU,100.0,high_similarity_review
+Belarus,BLR,Belarus,BLR,100.0,high_similarity_review
+Bohemia,BOH,Bahamas,BHS,57.14285714285714,low_similarity_review
+Botswana,BOT,Botswana,BWA,100.0,high_similarity_review
+Brazil,BRA,Brazil,BRA,100.0,high_similarity_review
+Bahrain,BRN,Bahrain,BHR,100.0,high_similarity_review
+Bulgaria,BUL,Bulgaria,BGR,100.0,high_similarity_review
+Burkina Faso,BUR,Burkina Faso,BFA,100.0,high_similarity_review
+British West Indies,BWI,British Indian Ocean Territory,IOT,85.5,manual_review
+Canada,CAN,Canada,CAN,100.0,high_similarity_review
+Ceylon,CEY,Saint Pierre and Miquelon,SPM,72.0,low_similarity_review
+Chile,CHI,Chile,CHL,100.0,high_similarity_review
+China,CHN,China,CHN,100.0,high_similarity_review
+Ivory Coast,CIV,Ivory Coast,CIV,100.0,high_similarity_review
+Cameroon,CMR,Cameroon,CMR,100.0,high_similarity_review
+Colombia,COL,Colombia,COL,100.0,high_similarity_review
+Cape Verde,CPV,Cape Verde,CPV,100.0,high_similarity_review
+Costa Rica,CRC,Costa Rica,CRI,100.0,high_similarity_review
+Croatia,CRO,Croatia,HRV,100.0,high_similarity_review
+Cuba,CUB,Cuba,CUB,100.0,high_similarity_review
+Cyprus,CYP,Cyprus,CYP,100.0,high_similarity_review
+Czech Republic,CZE,Central African Republic,CAF,85.5,manual_review
+Denmark,DEN,Denmark,DNK,100.0,high_similarity_review
+Djibouti,DJI,Djibouti,DJI,100.0,high_similarity_review
+Dominica,DMA,Dominica,DMA,100.0,high_similarity_review
+Dominican Republic,DOM,Dominican Republic,DOM,100.0,high_similarity_review
+Ecuador,ECU,Ecuador,ECU,100.0,high_similarity_review
+Egypt,EGY,Egypt,EGY,100.0,high_similarity_review
+Refugee Olympic Team,EOR,Guam,GUM,60.00000000000001,low_similarity_review
+Eritrea,ERI,Eritrea,ERI,100.0,high_similarity_review
+Spain,ESP,Spain,ESP,100.0,high_similarity_review
+Estonia,EST,Estonia,EST,100.0,high_similarity_review
+Ethiopia,ETH,Ethiopia,ETH,100.0,high_similarity_review
+United Team of Germany,EUA,Germany,DEU,90.0,high_similarity_review
+Unified Team,EUN,Guam,GUM,60.00000000000001,low_similarity_review
+Fiji,FIJ,Fiji,FJI,100.0,high_similarity_review
+Finland,FIN,Finland,FIN,100.0,high_similarity_review
+France,FRA,France,FRA,100.0,high_similarity_review
+West Germany,FRG,Germany,DEU,90.0,high_similarity_review
+Gabon,GAB,Gabon,GAB,100.0,high_similarity_review
+Great Britain,GBR,Spain,ESP,67.5,low_similarity_review
+East Germany,GDR,Germany,DEU,90.0,high_similarity_review
+Georgia,GEO,Georgia,GEO,100.0,high_similarity_review
+Germany,GER,Germany,DEU,100.0,high_similarity_review
+Ghana,GHA,Ghana,GHA,100.0,high_similarity_review
+Greece,GRE,Greece,GRC,100.0,high_similarity_review
+Grenada,GRN,Grenada,GRD,100.0,high_similarity_review
+Guatemala,GUA,Guatemala,GTM,100.0,high_similarity_review
+Guyana,GUY,Guyana,GUY,100.0,high_similarity_review
+Haiti,HAI,Haiti,HTI,100.0,high_similarity_review
+Hong Kong,HKG,Hong Kong,HKG,100.0,high_similarity_review
+Hungary,HUN,Hungary,HUN,100.0,high_similarity_review
+Indonesia,INA,Indonesia,IDN,100.0,high_similarity_review
+India,IND,India,IND,100.0,high_similarity_review
+Independent Olympic Athletes,IOA,India,IND,67.5,low_similarity_review
+Independent Olympic Participants,IOP,India,IND,67.5,low_similarity_review
+Iran,IRI,Iran,IRN,100.0,high_similarity_review
+Ireland,IRL,Ireland,IRL,100.0,high_similarity_review
+Iraq,IRQ,Iraq,IRQ,100.0,high_similarity_review
+Iceland,ISL,Iceland,ISL,100.0,high_similarity_review
+Israel,ISR,Israel,ISR,100.0,high_similarity_review
+Virgin Islands,ISV,British Virgin Islands,VGB,90.0,high_similarity_review
+Italy,ITA,Italy,ITA,100.0,high_similarity_review
+Jamaica,JAM,Jamaica,JAM,100.0,high_similarity_review
+Jordan,JOR,Jordan,JOR,100.0,high_similarity_review
+Japan,JPN,Japan,JPN,100.0,high_similarity_review
+Kazakhstan,KAZ,Kazakhstan,KAZ,100.0,high_similarity_review
+Kenya,KEN,Kenya,KEN,100.0,high_similarity_review
+Kyrgyzstan,KGZ,Kyrgyzstan,KGZ,100.0,high_similarity_review
+South Korea,KOR,South Korea,KOR,100.0,high_similarity_review
+Kosovo,KOS,Kosovo,UNK,100.0,high_similarity_review
+Saudi Arabia,KSA,Saudi Arabia,SAU,100.0,high_similarity_review
+Kuwait,KUW,Kuwait,KWT,100.0,high_similarity_review
+Latvia,LAT,Latvia,LVA,100.0,high_similarity_review
+Lebanon,LBN,Lebanon,LBN,100.0,high_similarity_review
+Saint Lucia,LCA,Saint Lucia,LCA,100.0,high_similarity_review
+Lithuania,LTU,Lithuania,LTU,100.0,high_similarity_review
+Luxembourg,LUX,Luxembourg,LUX,100.0,high_similarity_review
+Morocco,MAR,Morocco,MAR,100.0,high_similarity_review
+Malaysia,MAS,Malaysia,MYS,100.0,high_similarity_review
+Moldova,MDA,Moldova,MDA,100.0,high_similarity_review
+Mexico,MEX,Mexico,MEX,100.0,high_similarity_review
+Mongolia,MGL,Mongolia,MNG,100.0,high_similarity_review
+Macedonia,MKD,North Macedonia,MKD,90.0,high_similarity_review
+North Macedonia,MKD,North Macedonia,MKD,100.0,high_similarity_review
+Montenegro,MNE,Montenegro,MNE,100.0,high_similarity_review
+Mozambique,MOZ,Mozambique,MOZ,100.0,high_similarity_review
+Mauritius,MRI,Mauritius,MUS,100.0,high_similarity_review
+Namibia,NAM,Namibia,NAM,100.0,high_similarity_review
+Netherlands,NED,Netherlands,NLD,100.0,high_similarity_review
+Nigeria,NGR,Nigeria,NGA,100.0,high_similarity_review
+Niger,NIG,Niger,NER,100.0,high_similarity_review
+Norway,NOR,Norway,NOR,100.0,high_similarity_review
+New Zealand,NZL,New Zealand,NZL,100.0,high_similarity_review
+Pakistan,PAK,Pakistan,PAK,100.0,high_similarity_review
+Panama,PAN,Panama,PAN,100.0,high_similarity_review
+Paraguay,PAR,Paraguay,PRY,100.0,high_similarity_review
+Peru,PER,Peru,PER,100.0,high_similarity_review
+Philippines,PHI,Philippines,PHL,100.0,high_similarity_review
+Poland,POL,Poland,POL,100.0,high_similarity_review
+Portugal,POR,Portugal,PRT,100.0,high_similarity_review
+North Korea,PRK,North Korea,PRK,100.0,high_similarity_review
+Puerto Rico,PUR,Puerto Rico,PRI,100.0,high_similarity_review
+Qatar,QAT,Qatar,QAT,100.0,high_similarity_review
+United Arab Republic,RAU,United States Minor Outlying Islands,UMI,85.5,manual_review
+Formosa,RCF,Comoros,COM,57.14285714285714,low_similarity_review
+ROC,ROC,DR Congo,COD,60.00000000000001,low_similarity_review
+Romania,ROU,Romania,ROU,100.0,high_similarity_review
+South Africa,RSA,South Africa,ZAF,100.0,high_similarity_review
+Russian Empire,RU1,Russia,RUS,90.0,high_similarity_review
+Russia,RUS,Russia,RUS,100.0,high_similarity_review
+Samoa,SAM,Samoa,WSM,100.0,high_similarity_review
+Serbia and Montenegro,SCG,Montenegro,MNE,90.0,high_similarity_review
+Senegal,SEN,Senegal,SEN,100.0,high_similarity_review
+Singapore,SGP,Singapore,SGP,100.0,high_similarity_review
+Slovenia,SLO,Slovenia,SVN,100.0,high_similarity_review
+San Marino,SMR,San Marino,SMR,100.0,high_similarity_review
+Serbia,SRB,Serbia,SRB,100.0,high_similarity_review
+Sri Lanka,SRI,Sri Lanka,LKA,100.0,high_similarity_review
+Sudan,SUD,Sudan,SDN,100.0,high_similarity_review
+Switzerland,SUI,Switzerland,CHE,100.0,high_similarity_review
+Suriname,SUR,Suriname,SUR,100.0,high_similarity_review
+Slovakia,SVK,Slovakia,SVK,100.0,high_similarity_review
+Sweden,SWE,Sweden,SWE,100.0,high_similarity_review
+Syria,SYR,Syria,SYR,100.0,high_similarity_review
+Tanzania,TAN,Tanzania,TZA,100.0,high_similarity_review
+Czechoslovakia,TCH,Slovakia,SVK,84.0,manual_review
+Tonga,TGA,Tonga,TON,100.0,high_similarity_review
+Thailand,THA,Thailand,THA,100.0,high_similarity_review
+Tajikistan,TJK,Tajikistan,TJK,100.0,high_similarity_review
+Turkmenistan,TKM,Turkmenistan,TKM,100.0,high_similarity_review
+Togo,TOG,Togo,TGO,100.0,high_similarity_review
+Chinese Taipei,TPE,China,CHN,80.0,manual_review
+Trinidad and Tobago,TTO,Trinidad and Tobago,TTO,100.0,high_similarity_review
+Tunisia,TUN,Tunisia,TUN,100.0,high_similarity_review
+Turkey,TUR,Turkmenistan,TKM,75.00000000000001,manual_review
+Taiwan,TWN,Taiwan,TWN,100.0,high_similarity_review
+United Arab Emirates,UAE,United Arab Emirates,ARE,100.0,high_similarity_review
+Uganda,UGA,Uganda,UGA,100.0,high_similarity_review
+Ukraine,UKR,Ukraine,UKR,100.0,high_similarity_review
+Soviet Union,URS,Réunion,REU,65.45454545454547,low_similarity_review
+Uruguay,URU,Uruguay,URY,100.0,high_similarity_review
+United States,USA,United States,USA,100.0,high_similarity_review
+Uzbekistan,UZB,Uzbekistan,UZB,100.0,high_similarity_review
+Venezuela,VEN,Venezuela,VEN,100.0,high_similarity_review
+Vietnam,VIE,Vietnam,VNM,100.0,high_similarity_review
+FR Yugoslavia,YUG,Latvia,LVA,72.0,low_similarity_review
+Yugoslavia,YUG,Latvia,LVA,72.0,low_similarity_review
+Zambia,ZAM,Zambia,ZMB,100.0,high_similarity_review
+Zimbabwe,ZIM,Zimbabwe,ZWE,100.0,high_similarity_review
+Mixed team,ZZX,Guam,GUM,60.00000000000001,low_similarity_review

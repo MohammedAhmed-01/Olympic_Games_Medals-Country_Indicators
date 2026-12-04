@@ -1,0 +1,167 @@
+team_original,noc_code,best_match,matched_country_code,similarity_score,review_status,country_code,mapping_type,note
+Afghanistan,AFG,Afghanistan,AFG,100.0,high_similarity_review,AFG,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Netherlands Antilles,AHO,Netherlands,NLD,90.0,high_similarity_review,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Individual Neutral Athletes,AIN,India,IND,80.0,manual_review,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Albania,ALB,Albania,ALB,100.0,high_similarity_review,ALB,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Algeria,ALG,Algeria,DZA,100.0,high_similarity_review,DZA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Australasia,ANZ,Australia,AUS,90.0,high_similarity_review,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Argentina,ARG,Argentina,ARG,100.0,high_similarity_review,ARG,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Armenia,ARM,Armenia,ARM,100.0,high_similarity_review,ARM,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Australia,AUS,Australia,AUS,100.0,high_similarity_review,AUS,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Austria,AUT,Austria,AUT,100.0,high_similarity_review,AUT,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Azerbaijan,AZE,Azerbaijan,AZE,100.0,high_similarity_review,AZE,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Bahamas,BAH,Bahamas,BHS,100.0,high_similarity_review,BHS,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Barbados,BAR,Barbados,BRB,100.0,high_similarity_review,BRB,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Burundi,BDI,Burundi,BDI,100.0,high_similarity_review,BDI,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Belgium,BEL,Belgium,BEL,100.0,high_similarity_review,BEL,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Bermuda,BER,Bermuda,BMU,100.0,high_similarity_review,BMU,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Belarus,BLR,Belarus,BLR,100.0,high_similarity_review,BLR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Bohemia,BOH,Bahamas,BHS,57.14285714285714,low_similarity_review,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Botswana,BOT,Botswana,BWA,100.0,high_similarity_review,BWA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Brazil,BRA,Brazil,BRA,100.0,high_similarity_review,BRA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Bahrain,BRN,Bahrain,BHR,100.0,high_similarity_review,BHR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Bulgaria,BUL,Bulgaria,BGR,100.0,high_similarity_review,BGR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Burkina Faso,BUR,Burkina Faso,BFA,100.0,high_similarity_review,BFA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+British West Indies,BWI,British Indian Ocean Territory,IOT,85.5,manual_review,,no_current_country,British West Indies; historical team representing multiple countries
+Canada,CAN,Canada,CAN,100.0,high_similarity_review,CAN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Ceylon,CEY,Saint Pierre and Miquelon,SPM,72.0,low_similarity_review,LKA,renamed,Ceylon; historical name for Sri Lanka
+Chile,CHI,Chile,CHL,100.0,high_similarity_review,CHL,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+China,CHN,China,CHN,100.0,high_similarity_review,CHN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Ivory Coast,CIV,Ivory Coast,CIV,100.0,high_similarity_review,CIV,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Cameroon,CMR,Cameroon,CMR,100.0,high_similarity_review,CMR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Colombia,COL,Colombia,COL,100.0,high_similarity_review,COL,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Cape Verde,CPV,Cape Verde,CPV,100.0,high_similarity_review,CPV,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Costa Rica,CRC,Costa Rica,CRI,100.0,high_similarity_review,CRI,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Croatia,CRO,Croatia,HRV,100.0,high_similarity_review,HRV,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Cuba,CUB,Cuba,CUB,100.0,high_similarity_review,CUB,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Cyprus,CYP,Cyprus,CYP,100.0,high_similarity_review,CYP,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Czech Republic,CZE,Central African Republic,CAF,85.5,manual_review,CZE,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Denmark,DEN,Denmark,DNK,100.0,high_similarity_review,DNK,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Djibouti,DJI,Djibouti,DJI,100.0,high_similarity_review,DJI,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Dominica,DMA,Dominica,DMA,100.0,high_similarity_review,DMA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Dominican Republic,DOM,Dominican Republic,DOM,100.0,high_similarity_review,DOM,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Ecuador,ECU,Ecuador,ECU,100.0,high_similarity_review,ECU,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Egypt,EGY,Egypt,EGY,100.0,high_similarity_review,EGY,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Refugee Olympic Team,EOR,Guam,GUM,60.00000000000001,low_similarity_review,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Eritrea,ERI,Eritrea,ERI,100.0,high_similarity_review,ERI,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Spain,ESP,Spain,ESP,100.0,high_similarity_review,ESP,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Estonia,EST,Estonia,EST,100.0,high_similarity_review,EST,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Ethiopia,ETH,Ethiopia,ETH,100.0,high_similarity_review,ETH,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+United Team of Germany,EUA,Germany,DEU,90.0,high_similarity_review,DEU,successor,United Team of Germany; reunified Germany
+Unified Team,EUN,Guam,GUM,60.00000000000001,low_similarity_review,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Fiji,FIJ,Fiji,FJI,100.0,high_similarity_review,FJI,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Finland,FIN,Finland,FIN,100.0,high_similarity_review,FIN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+France,FRA,France,FRA,100.0,high_similarity_review,FRA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+West Germany,FRG,Germany,DEU,90.0,high_similarity_review,DEU,successor,West Germany; reunified Germany
+Gabon,GAB,Gabon,GAB,100.0,high_similarity_review,GAB,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Great Britain,GBR,Spain,ESP,67.5,low_similarity_review,GBR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+East Germany,GDR,Germany,DEU,90.0,high_similarity_review,DEU,successor,East Germany; reunified Germany
+Georgia,GEO,Georgia,GEO,100.0,high_similarity_review,GEO,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Germany,GER,Germany,DEU,100.0,high_similarity_review,DEU,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Ghana,GHA,Ghana,GHA,100.0,high_similarity_review,GHA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Greece,GRE,Greece,GRC,100.0,high_similarity_review,GRC,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Grenada,GRN,Grenada,GRD,100.0,high_similarity_review,GRD,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Guatemala,GUA,Guatemala,GTM,100.0,high_similarity_review,GTM,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Guyana,GUY,Guyana,GUY,100.0,high_similarity_review,GUY,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Haiti,HAI,Haiti,HTI,100.0,high_similarity_review,HTI,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Hong Kong,HKG,Hong Kong,HKG,100.0,high_similarity_review,HKG,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Hungary,HUN,Hungary,HUN,100.0,high_similarity_review,HUN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Indonesia,INA,Indonesia,IDN,100.0,high_similarity_review,IDN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+India,IND,India,IND,100.0,high_similarity_review,IND,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Independent Olympic Athletes,IOA,India,IND,67.5,low_similarity_review,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Independent Olympic Participants,IOP,India,IND,67.5,low_similarity_review,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Iran,IRI,Iran,IRN,100.0,high_similarity_review,IRN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Ireland,IRL,Ireland,IRL,100.0,high_similarity_review,IRL,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Iraq,IRQ,Iraq,IRQ,100.0,high_similarity_review,IRQ,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Iceland,ISL,Iceland,ISL,100.0,high_similarity_review,ISL,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Israel,ISR,Israel,ISR,100.0,high_similarity_review,ISR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Virgin Islands,ISV,British Virgin Islands,VGB,90.0,high_similarity_review,VIR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Italy,ITA,Italy,ITA,100.0,high_similarity_review,ITA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Jamaica,JAM,Jamaica,JAM,100.0,high_similarity_review,JAM,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Jordan,JOR,Jordan,JOR,100.0,high_similarity_review,JOR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Japan,JPN,Japan,JPN,100.0,high_similarity_review,JPN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Kazakhstan,KAZ,Kazakhstan,KAZ,100.0,high_similarity_review,KAZ,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Kenya,KEN,Kenya,KEN,100.0,high_similarity_review,KEN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Kyrgyzstan,KGZ,Kyrgyzstan,KGZ,100.0,high_similarity_review,KGZ,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+South Korea,KOR,South Korea,KOR,100.0,high_similarity_review,KOR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Kosovo,KOS,Kosovo,UNK,100.0,high_similarity_review,UNK,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Saudi Arabia,KSA,Saudi Arabia,SAU,100.0,high_similarity_review,SAU,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Kuwait,KUW,Kuwait,KWT,100.0,high_similarity_review,KWT,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Latvia,LAT,Latvia,LVA,100.0,high_similarity_review,LVA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Lebanon,LBN,Lebanon,LBN,100.0,high_similarity_review,LBN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Saint Lucia,LCA,Saint Lucia,LCA,100.0,high_similarity_review,LCA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Lithuania,LTU,Lithuania,LTU,100.0,high_similarity_review,LTU,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Luxembourg,LUX,Luxembourg,LUX,100.0,high_similarity_review,LUX,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Morocco,MAR,Morocco,MAR,100.0,high_similarity_review,MAR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Malaysia,MAS,Malaysia,MYS,100.0,high_similarity_review,MYS,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Moldova,MDA,Moldova,MDA,100.0,high_similarity_review,MDA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Mexico,MEX,Mexico,MEX,100.0,high_similarity_review,MEX,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Mongolia,MGL,Mongolia,MNG,100.0,high_similarity_review,MNG,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Macedonia,MKD,North Macedonia,MKD,90.0,high_similarity_review,MKD,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+North Macedonia,MKD,North Macedonia,MKD,100.0,high_similarity_review,MKD,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Montenegro,MNE,Montenegro,MNE,100.0,high_similarity_review,MNE,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Mozambique,MOZ,Mozambique,MOZ,100.0,high_similarity_review,MOZ,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Mauritius,MRI,Mauritius,MUS,100.0,high_similarity_review,MUS,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Namibia,NAM,Namibia,NAM,100.0,high_similarity_review,NAM,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Netherlands,NED,Netherlands,NLD,100.0,high_similarity_review,NLD,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Nigeria,NGR,Nigeria,NGA,100.0,high_similarity_review,NGA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Niger,NIG,Niger,NER,100.0,high_similarity_review,NER,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Norway,NOR,Norway,NOR,100.0,high_similarity_review,NOR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+New Zealand,NZL,New Zealand,NZL,100.0,high_similarity_review,NZL,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Pakistan,PAK,Pakistan,PAK,100.0,high_similarity_review,PAK,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Panama,PAN,Panama,PAN,100.0,high_similarity_review,PAN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Paraguay,PAR,Paraguay,PRY,100.0,high_similarity_review,PRY,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Peru,PER,Peru,PER,100.0,high_similarity_review,PER,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Philippines,PHI,Philippines,PHL,100.0,high_similarity_review,PHL,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Poland,POL,Poland,POL,100.0,high_similarity_review,POL,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Portugal,POR,Portugal,PRT,100.0,high_similarity_review,PRT,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+North Korea,PRK,North Korea,PRK,100.0,high_similarity_review,PRK,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Puerto Rico,PUR,Puerto Rico,PRI,100.0,high_similarity_review,PRI,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Qatar,QAT,Qatar,QAT,100.0,high_similarity_review,QAT,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+United Arab Republic,RAU,United States Minor Outlying Islands,UMI,85.5,manual_review,,no_current_country,United Arab Republic; historical union of Egypt and Syria
+Formosa,RCF,Comoros,COM,57.14285714285714,low_similarity_review,TWN,renamed,Formosa; historical name used for Taiwan
+ROC,ROC,DR Congo,COD,60.00000000000001,low_similarity_review,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Romania,ROU,Romania,ROU,100.0,high_similarity_review,ROU,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+South Africa,RSA,South Africa,ZAF,100.0,high_similarity_review,ZAF,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Russian Empire,RU1,Russia,RUS,90.0,high_similarity_review,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Russia,RUS,Russia,RUS,100.0,high_similarity_review,RUS,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Samoa,SAM,Samoa,WSM,100.0,high_similarity_review,WSM,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Serbia and Montenegro,SCG,Montenegro,MNE,90.0,high_similarity_review,,no_current_country,Serbia and Montenegro; predecessor state that split into Serbia and Montenegro
+Senegal,SEN,Senegal,SEN,100.0,high_similarity_review,SEN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Singapore,SGP,Singapore,SGP,100.0,high_similarity_review,SGP,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Slovenia,SLO,Slovenia,SVN,100.0,high_similarity_review,SVN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+San Marino,SMR,San Marino,SMR,100.0,high_similarity_review,SMR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Serbia,SRB,Serbia,SRB,100.0,high_similarity_review,SRB,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Sri Lanka,SRI,Sri Lanka,LKA,100.0,high_similarity_review,LKA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Sudan,SUD,Sudan,SDN,100.0,high_similarity_review,SDN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Switzerland,SUI,Switzerland,CHE,100.0,high_similarity_review,CHE,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Suriname,SUR,Suriname,SUR,100.0,high_similarity_review,SUR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Slovakia,SVK,Slovakia,SVK,100.0,high_similarity_review,SVK,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Sweden,SWE,Sweden,SWE,100.0,high_similarity_review,SWE,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Syria,SYR,Syria,SYR,100.0,high_similarity_review,SYR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Tanzania,TAN,Tanzania,TZA,100.0,high_similarity_review,TZA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Czechoslovakia,TCH,Slovakia,SVK,84.0,manual_review,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Tonga,TGA,Tonga,TON,100.0,high_similarity_review,TON,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Thailand,THA,Thailand,THA,100.0,high_similarity_review,THA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Tajikistan,TJK,Tajikistan,TJK,100.0,high_similarity_review,TJK,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Turkmenistan,TKM,Turkmenistan,TKM,100.0,high_similarity_review,TKM,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Togo,TOG,Togo,TGO,100.0,high_similarity_review,TGO,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Chinese Taipei,TPE,China,CHN,80.0,manual_review,TWN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Trinidad and Tobago,TTO,Trinidad and Tobago,TTO,100.0,high_similarity_review,TTO,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Tunisia,TUN,Tunisia,TUN,100.0,high_similarity_review,TUN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Turkey,TUR,Turkmenistan,TKM,75.00000000000001,manual_review,TUR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Taiwan,TWN,Taiwan,TWN,100.0,high_similarity_review,TWN,same,Taiwan; mapped to ISO country code TWN
+United Arab Emirates,UAE,United Arab Emirates,ARE,100.0,high_similarity_review,ARE,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Uganda,UGA,Uganda,UGA,100.0,high_similarity_review,UGA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Ukraine,UKR,Ukraine,UKR,100.0,high_similarity_review,UKR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Soviet Union,URS,Réunion,REU,65.45454545454547,low_similarity_review,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Uruguay,URU,Uruguay,URY,100.0,high_similarity_review,URY,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+United States,USA,United States,USA,100.0,high_similarity_review,USA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Uzbekistan,UZB,Uzbekistan,UZB,100.0,high_similarity_review,UZB,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Venezuela,VEN,Venezuela,VEN,100.0,high_similarity_review,VEN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Vietnam,VIE,Vietnam,VNM,100.0,high_similarity_review,VNM,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+FR Yugoslavia,YUG,Latvia,LVA,72.0,low_similarity_review,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Yugoslavia,YUG,Latvia,LVA,72.0,low_similarity_review,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Zambia,ZAM,Zambia,ZMB,100.0,high_similarity_review,ZMB,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Zimbabwe,ZIM,Zimbabwe,ZWE,100.0,high_similarity_review,ZWE,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Mixed team,ZZX,Guam,GUM,60.00000000000001,low_similarity_review,,no_current_country,Mixed team; not a single country

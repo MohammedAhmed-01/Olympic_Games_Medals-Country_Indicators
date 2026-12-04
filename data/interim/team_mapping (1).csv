@@ -1,0 +1,167 @@
+team_original,noc_code,games_years,country_code,mapping_type,note
+Afghanistan,AFG,"2008, 2012",AFG,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Netherlands Antilles,AHO,1988,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Individual Neutral Athletes,AIN,2024,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Albania,ALB,2024,ALB,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Algeria,ALG,"1984, 1992, 1996, 2000, 2008, 2012, 2016, 2024",DZA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Australasia,ANZ,"1908, 1912",,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Argentina,ARG,"1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",ARG,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Armenia,ARM,"1996, 2000, 2008, 2012, 2016, 2020, 2024",ARM,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Australia,AUS,"1896, 1900, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",AUS,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Austria,AUT,"1896, 1900, 1908, 1912, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2016, 2020, 2024",AUT,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Azerbaijan,AZE,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",AZE,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Bahamas,BAH,"1956, 1964, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020",BHS,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Barbados,BAR,2000,BRB,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Burundi,BDI,"1996, 2016",BDI,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Belgium,BEL,"1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",BEL,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Bermuda,BER,"1976, 2020",BMU,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Belarus,BLR,"1996, 2000, 2004, 2008, 2012, 2016, 2020",BLR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Bohemia,BOH,"1900, 1908",,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Botswana,BOT,"2012, 2020, 2024",BWA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Brazil,BRA,"1920, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",BRA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Bahrain,BRN,"2012, 2016, 2020, 2024",BHR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Bulgaria,BUL,"1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",BGR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Burkina Faso,BUR,2020,BFA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+British West Indies,BWI,1960,,no_current_country,British West Indies; historical team representing multiple countries
+Canada,CAN,"1904, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",CAN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Ceylon,CEY,1948,LKA,renamed,Ceylon; historical name for Sri Lanka
+Chile,CHI,"1928, 1952, 1956, 1988, 2000, 2004, 2008, 2024",CHL,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+China,CHN,"1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",CHN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Ivory Coast,CIV,"1984, 2016, 2020, 2024",CIV,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Cameroon,CMR,"1968, 1984, 2000, 2004, 2008, 2012",CMR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Colombia,COL,"1972, 1984, 1988, 1992, 2000, 2004, 2008, 2012, 2016, 2020, 2024",COL,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Cape Verde,CPV,2024,CPV,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Costa Rica,CRC,"1988, 1996, 2000",CRI,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Croatia,CRO,"1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",HRV,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Cuba,CUB,"1900, 1904, 1948, 1964, 1968, 1972, 1976, 1980, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",CUB,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Cyprus,CYP,"2012, 2024",CYP,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Czech Republic,CZE,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",CZE,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Denmark,DEN,"1896, 1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",DNK,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Djibouti,DJI,1988,DJI,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Dominica,DMA,2024,DMA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Dominican Republic,DOM,"1984, 2004, 2008, 2012, 2016, 2020, 2024",DOM,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Ecuador,ECU,"1996, 2008, 2020, 2024",ECU,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Egypt,EGY,"1928, 1936, 1948, 1952, 1984, 2004, 2008, 2012, 2016, 2020, 2024",EGY,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Refugee Olympic Team,EOR,2024,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Eritrea,ERI,2004,ERI,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Spain,ESP,"1900, 1920, 1928, 1932, 1948, 1952, 1960, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",ESP,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Estonia,EST,"1920, 1924, 1928, 1936, 1992, 2000, 2004, 2008, 2012, 2016, 2020",EST,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Ethiopia,ETH,"1960, 1964, 1968, 1972, 1980, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",ETH,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+United Team of Germany,EUA,"1956, 1960, 1964",DEU,successor,United Team of Germany; reunified Germany
+Unified Team,EUN,1992,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Fiji,FIJ,"2016, 2020, 2024",FJI,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Finland,FIN,"1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020",FIN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+France,FRA,"1896, 1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",FRA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+West Germany,FRG,"1968, 1972, 1976, 1984, 1988",DEU,successor,West Germany; reunified Germany
+Gabon,GAB,2012,GAB,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Great Britain,GBR,"1896, 1900, 1904, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",GBR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+East Germany,GDR,"1968, 1972, 1976, 1980, 1988",DEU,successor,East Germany; reunified Germany
+Georgia,GEO,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",GEO,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Germany,GER,"1896, 1900, 1904, 1908, 1912, 1928, 1932, 1936, 1952, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",DEU,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Ghana,GHA,"1960, 1964, 1972, 1992, 2020",GHA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Greece,GRE,"1896, 1904, 1908, 1912, 1920, 1956, 1960, 1968, 1972, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",GRC,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Grenada,GRN,"2012, 2016, 2020, 2024",GRD,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Guatemala,GUA,"2012, 2024",GTM,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Guyana,GUY,1980,GUY,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Haiti,HAI,"1924, 1928",HTI,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Hong Kong,HKG,"1996, 2004, 2012, 2020, 2024",HKG,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Hungary,HUN,"1896, 1900, 1904, 1908, 1912, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",HUN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Indonesia,INA,"1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",IDN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+India,IND,"1900, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1980, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",IND,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Independent Olympic Athletes,IOA,2016,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Independent Olympic Participants,IOP,1992,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Iran,IRI,"1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",IRN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Ireland,IRL,"1928, 1932, 1948, 1952, 1956, 1964, 1980, 1984, 1992, 1996, 2000, 2008, 2012, 2016, 2020, 2024",IRL,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Iraq,IRQ,1960,IRQ,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Iceland,ISL,"1956, 1984, 2000, 2008",ISL,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Israel,ISR,"1992, 1996, 2000, 2004, 2008, 2016, 2020, 2024",ISR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Virgin Islands,ISV,1988,VIR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Italy,ITA,"1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",ITA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Jamaica,JAM,"1948, 1952, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",JAM,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Jordan,JOR,"2016, 2020, 2024",JOR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Japan,JPN,"1920, 1924, 1928, 1932, 1936, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",JPN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Kazakhstan,KAZ,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",KAZ,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Kenya,KEN,"1964, 1968, 1972, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",KEN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Kyrgyzstan,KGZ,"2000, 2008, 2020, 2024",KGZ,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+South Korea,KOR,"1948, 1952, 1956, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",KOR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Kosovo,KOS,"2016, 2020, 2024",UNK,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Saudi Arabia,KSA,"2000, 2012, 2020",SAU,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Kuwait,KUW,"2000, 2012, 2020",KWT,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Latvia,LAT,"1932, 1936, 1992, 1996, 2000, 2004, 2008, 2012, 2020",LVA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Lebanon,LBN,"1952, 1972, 1980",LBN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Saint Lucia,LCA,2024,LCA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Lithuania,LTU,"1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",LTU,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Luxembourg,LUX,"1920, 1952",LUX,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Morocco,MAR,"1960, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",MAR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Malaysia,MAS,"1992, 1996, 2008, 2012, 2016, 2020, 2024",MYS,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Moldova,MDA,"1996, 2000, 2008, 2020, 2024",MDA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Mexico,MEX,"1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",MEX,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Mongolia,MGL,"1968, 1972, 1976, 1980, 1988, 1992, 1996, 2004, 2008, 2012, 2016, 2020, 2024",MNG,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Macedonia,MKD,2000,MKD,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+North Macedonia,MKD,2020,MKD,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Montenegro,MNE,2012,MNE,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Mozambique,MOZ,"1996, 2000",MOZ,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Mauritius,MRI,2008,MUS,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Namibia,NAM,"1992, 1996, 2020",NAM,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Netherlands,NED,"1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",NLD,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Nigeria,NGR,"1964, 1972, 1984, 1992, 1996, 2000, 2004, 2008, 2016, 2020",NGA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Niger,NIG,"1972, 2016",NER,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Norway,NOR,"1900, 1908, 1912, 1920, 1924, 1928, 1936, 1948, 1952, 1956, 1960, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",NOR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+New Zealand,NZL,"1920, 1924, 1928, 1932, 1936, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",NZL,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Pakistan,PAK,"1956, 1960, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 2024",PAK,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Panama,PAN,"1948, 2008, 2024",PAN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Paraguay,PAR,2004,PRY,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Peru,PER,"1948, 1984, 1988, 1992, 2024",PER,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Philippines,PHI,"1928, 1932, 1936, 1964, 1988, 1992, 1996, 2016, 2020, 2024",PHL,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Poland,POL,"1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",POL,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Portugal,POR,"1924, 1928, 1936, 1948, 1952, 1960, 1976, 1984, 1988, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",PRT,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+North Korea,PRK,"1972, 1976, 1980, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2024",PRK,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Puerto Rico,PUR,"1948, 1976, 1984, 1992, 1996, 2012, 2016, 2020, 2024",PRI,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Qatar,QAT,"1992, 2000, 2012, 2016, 2020, 2024",QAT,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+United Arab Republic,RAU,1960,,no_current_country,United Arab Republic; historical union of Egypt and Syria
+Formosa,RCF,1960,TWN,renamed,Formosa; historical name used for Taiwan
+ROC,ROC,2020,,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Romania,ROU,"1924, 1936, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",ROU,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+South Africa,RSA,"1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",ZAF,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Russian Empire,RU1,"1908, 1912",,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Russia,RUS,"1996, 2000, 2004, 2008, 2012, 2016",RUS,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Samoa,SAM,2008,WSM,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Serbia and Montenegro,SCG,2004,,no_current_country,Serbia and Montenegro; predecessor state that split into Serbia and Montenegro
+Senegal,SEN,1988,SEN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Singapore,SGP,"1960, 2008, 2012, 2016, 2024",SGP,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Slovenia,SLO,"1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",SVN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+San Marino,SMR,2020,SMR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Serbia,SRB,"2008, 2012, 2016, 2020, 2024",SRB,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Sri Lanka,SRI,2000,LKA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Sudan,SUD,2008,SDN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Switzerland,SUI,"1896, 1900, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",CHE,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Suriname,SUR,"1988, 1992",SUR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Slovakia,SVK,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",SVK,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Sweden,SWE,"1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",SWE,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Syria,SYR,"1984, 1996, 2004, 2020",SYR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Tanzania,TAN,1980,TZA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Czechoslovakia,TCH,"1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1988, 1992",,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Tonga,TGA,1996,TON,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Thailand,THA,"1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",THA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Tajikistan,TJK,"2008, 2012, 2016, 2024",TJK,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Turkmenistan,TKM,2020,TKM,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Togo,TOG,2008,TGO,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Chinese Taipei,TPE,"1984, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",TWN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Trinidad and Tobago,TTO,"1948, 1952, 1964, 1976, 1996, 2000, 2004, 2008, 2012, 2016",TTO,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Tunisia,TUN,"1964, 1968, 1972, 1996, 2008, 2012, 2016, 2020, 2024",TUN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Turkey,TUR,"1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",TUR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Taiwan,TWN,1968,TWN,same,Taiwan; mapped to ISO country code TWN
+United Arab Emirates,UAE,"2004, 2016",ARE,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Uganda,UGA,"1968, 1972, 1980, 1996, 2012, 2020, 2024",UGA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Ukraine,UKR,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",UKR,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Soviet Union,URS,"1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1988",,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Uruguay,URU,"1924, 1928, 1932, 1948, 1952, 1956, 1964, 2000",URY,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+United States,USA,"1896, 1900, 1904, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",USA,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Uzbekistan,UZB,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",UZB,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Venezuela,VEN,"1952, 1960, 1968, 1976, 1980, 1984, 2004, 2008, 2012, 2016, 2020",VEN,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Vietnam,VIE,"2000, 2008, 2012, 2016",VNM,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+FR Yugoslavia,YUG,"1996, 2000",,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Yugoslavia,YUG,"1924, 1928, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988",,no_current_country,"Historical, multi-country, or Olympic team; no single current country assigned"
+Zambia,ZAM,"1984, 1996, 2024",ZMB,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Zimbabwe,ZIM,"1980, 2004, 2008",ZWE,same,Direct NOC-to-CIOC match in country_crosswalk.csv
+Mixed team,ZZX,"1896, 1900, 1904",,no_current_country,Mixed team; not a single country
