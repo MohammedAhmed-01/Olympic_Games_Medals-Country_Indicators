@@ -1,0 +1,5 @@
+timestamp_utc,step,column,rule,rows_affected,before,after
+2026-12-04T18:07:53.810177+00:00,World Bank cleaning,Country Code,Reject aggregate rows identified by missing Region in country metadata,48,266,218
+2026-12-04T18:07:53.816107+00:00,World Bank cleaning,Country Code,Reject INX because it is Not classified and has no annual data,1,218,217
+2026-12-04T18:07:53.859061+00:00,World Bank cleaning,Country Code,Reject aggregate rows identified by missing Region in country metadata,48,266,218
+2026-12-04T18:07:53.863801+00:00,World Bank cleaning,Country Code,Reject INX because it is Not classified and has no annual data,1,218,217
