@@ -1,0 +1,34 @@
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout,rank_clean,rank_was_missing
+1928,1.0,United States,United States,USA,22,18,16,56,False,type2,1.0,False
+1928,2.0,Germany,Germany,GER,10,7,14,31,False,type2,2.0,False
+1928,3.0,Finland,Finland,FIN,8,8,9,25,False,type2,3.0,False
+1928,4.0,Sweden,Sweden,SWE,7,6,12,25,False,type2,4.0,False
+1928,5.0,Italy,Italy,ITA,7,5,7,19,False,type2,5.0,False
+1928,6.0,Switzerland,Switzerland,SUI,7,4,4,15,False,type2,6.0,False
+1928,7.0,France,France,FRA,6,10,5,21,False,type2,7.0,False
+1928,8.0,Netherlands *,Netherlands,NED,6,9,4,19,True,type2,8.0,False
+1928,9.0,Hungary,Hungary,HUN,4,5,0,9,False,type2,9.0,False
+1928,10.0,Canada,Canada,CAN,4,4,7,15,False,type2,10.0,False
+1928,11.0,Great Britain,Great Britain,GBR,3,10,7,20,False,type2,11.0,False
+1928,12.0,Argentina,Argentina,ARG,3,3,1,7,False,type2,12.0,False
+1928,13.0,Denmark,Denmark,DEN,3,1,2,6,False,type2,13.0,False
+1928,14.0,Czechoslovakia,Czechoslovakia,TCH,2,5,2,9,False,type2,14.0,False
+1928,15.0,Japan,Japan,JPN,2,2,1,5,False,type2,15.0,False
+1928,16.0,Estonia,Estonia,EST,2,1,2,5,False,type2,16.0,False
+1928,17.0,Egypt,Egypt,EGY,2,1,1,4,False,type2,17.0,False
+1928,18.0,Austria,Austria,AUT,2,0,1,3,False,type2,18.0,False
+1928,19.0,Australia,Australia,AUS,1,2,1,4,False,type2,19.0,False
+1928,,Norway,Norway,NOR,1,2,1,4,False,type2,19.0,True
+1928,21.0,Poland,Poland,POL,1,1,3,5,False,type2,21.0,False
+1928,,Yugoslavia,Yugoslavia,YUG,1,1,3,5,False,type2,21.0,True
+1928,23.0,South Africa,South Africa,RSA,1,0,2,3,False,type2,23.0,False
+1928,24.0,India,India,IND,1,0,0,1,False,type2,24.0,False
+1928,,Ireland,Ireland,IRL,1,0,0,1,False,type2,24.0,True
+1928,,New Zealand,New Zealand,NZL,1,0,0,1,False,type2,24.0,True
+1928,,Spain,Spain,ESP,1,0,0,1,False,type2,24.0,True
+1928,,Uruguay,Uruguay,URU,1,0,0,1,False,type2,24.0,True
+1928,29.0,Belgium,Belgium,BEL,0,1,2,3,False,type2,29.0,False
+1928,30.0,Chile,Chile,CHI,0,1,0,1,False,type2,30.0,False
+1928,,Haiti,Haiti,HAI,0,1,0,1,False,type2,30.0,True
+1928,32.0,Philippines,Philippines,PHI,0,0,1,1,False,type2,32.0,False
+1928,,Portugal,Portugal,POR,0,0,1,1,False,type2,32.0,True

@@ -1,0 +1,39 @@
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout,rank_clean,rank_was_missing
+1948,1.0,United States,United States,USA,38,27,19,84,False,type2,1.0,False
+1948,2.0,Sweden,Sweden,SWE,17,11,18,46,False,type2,2.0,False
+1948,3.0,France,France,FRA,11,6,15,32,False,type2,3.0,False
+1948,4.0,Finland,Finland,FIN,10,8,6,24,False,type2,4.0,False
+1948,5.0,Hungary,Hungary,HUN,10,5,13,28,False,type2,5.0,False
+1948,6.0,Italy,Italy,ITA,9,12,10,31,False,type2,6.0,False
+1948,7.0,Turkey,Turkey,TUR,6,4,2,12,False,type2,7.0,False
+1948,8.0,Czechoslovakia,Czechoslovakia,TCH,6,2,3,11,False,type2,8.0,False
+1948,9.0,Switzerland,Switzerland,SUI,5,12,6,23,False,type2,9.0,False
+1948,10.0,Denmark,Denmark,DEN,5,8,9,22,False,type2,10.0,False
+1948,11.0,Netherlands,Netherlands,NED,5,2,9,16,False,type2,11.0,False
+1948,12.0,Great Britain *,Great Britain,GBR,4,16,7,27,True,type2,12.0,False
+1948,13.0,Argentina,Argentina,ARG,3,3,1,7,False,type2,13.0,False
+1948,14.0,Australia,Australia,AUS,2,6,5,13,False,type2,14.0,False
+1948,15.0,Belgium,Belgium,BEL,2,2,3,7,False,type2,15.0,False
+1948,16.0,South Africa,South Africa,RSA,2,2,2,6,False,type2,16.0,False
+1948,17.0,Egypt,Egypt,EGY,2,2,1,5,False,type2,17.0,False
+1948,18.0,Mexico,Mexico,MEX,2,1,2,5,False,type2,18.0,False
+1948,19.0,Norway,Norway,NOR,1,3,3,7,False,type2,19.0,False
+1948,20.0,Jamaica,Jamaica,JAM,1,2,0,3,False,type2,20.0,False
+1948,21.0,Austria,Austria,AUT,1,0,3,4,False,type2,21.0,False
+1948,22.0,Poland,Poland,POL,1,0,1,2,False,type2,22.0,False
+1948,23.0,India,India,IND,1,0,0,1,False,type2,23.0,False
+1948,,Peru,Peru,PER,1,0,0,1,False,type2,23.0,True
+1948,25.0,Canada,Canada,CAN,0,2,2,4,False,type2,25.0,False
+1948,26.0,Yugoslavia,Yugoslavia,YUG,0,2,0,2,False,type2,26.0,False
+1948,27.0,Portugal,Portugal,POR,0,1,1,2,False,type2,27.0,False
+1948,,Uruguay,Uruguay,URU,0,1,1,2,False,type2,27.0,True
+1948,29.0,Ceylon,Ceylon,CEY,0,1,0,1,False,type2,29.0,False
+1948,,Cuba,Cuba,CUB,0,1,0,1,False,type2,29.0,True
+1948,,Spain,Spain,ESP,0,1,0,1,False,type2,29.0,True
+1948,,Trinidad and Tobago,Trinidad and Tobago,TTO,0,1,0,1,False,type2,29.0,True
+1948,33.0,Panama,Panama,PAN,0,0,2,2,False,type2,33.0,False
+1948,,South Korea,South Korea,KOR,0,0,2,2,False,type2,33.0,True
+1948,35.0,Brazil,Brazil,BRA,0,0,1,1,False,type2,35.0,False
+1948,,Iran,Iran,IRI,0,0,1,1,False,type2,35.0,True
+1948,,Ireland,Ireland,IRL,0,0,1,1,False,type2,35.0,True
+1948,,Puerto Rico,Puerto Rico,PUR,0,0,1,1,False,type2,35.0,True

@@ -1,0 +1,33 @@
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout,rank_clean,rank_was_missing
+1936,1.0,Germany *,Germany,GER,38,31,32,101,True,type1,1.0,False
+1936,2.0,United States,United States,USA,24,21,12,57,False,type1,2.0,False
+1936,3.0,Hungary,Hungary,HUN,10,1,5,16,False,type1,3.0,False
+1936,4.0,Italy,Italy,ITA,9,13,5,27,False,type1,4.0,False
+1936,5.0,Finland,Finland,FIN,8,6,6,20,False,type1,5.0,False
+1936,6.0,France,France,FRA,7,6,6,19,False,type1,6.0,False
+1936,7.0,Sweden,Sweden,SWE,6,5,10,21,False,type1,7.0,False
+1936,8.0,Japan,Japan,JPN,6,4,10,20,False,type1,8.0,False
+1936,9.0,Netherlands,Netherlands,NED,6,4,7,17,False,type1,9.0,False
+1936,10.0,Austria,Austria,AUT,5,7,5,17,False,type1,10.0,False
+1936,11.0,Switzerland,Switzerland,SUI,4,9,5,18,False,type1,11.0,False
+1936,12.0,Great Britain,Great Britain,GBR,4,7,3,14,False,type1,12.0,False
+1936,13.0,Czechoslovakia,Czechoslovakia,TCH,3,5,1,9,False,type1,13.0,False
+1936,14.0,Argentina,Argentina,ARG,2,2,3,7,False,type1,14.0,False
+1936,,Estonia,Estonia,EST,2,2,3,7,False,type1,14.0,True
+1936,16.0,Egypt,Egypt,EGY,2,1,2,5,False,type1,16.0,False
+1936,17.0,Canada,Canada,CAN,1,3,5,9,False,type1,17.0,False
+1936,18.0,Norway,Norway,NOR,1,3,2,6,False,type1,18.0,False
+1936,19.0,Turkey,Turkey,TUR,1,0,1,2,False,type1,19.0,False
+1936,20.0,India,India,IND,1,0,0,1,False,type1,20.0,False
+1936,,New Zealand,New Zealand,NZL,1,0,0,1,False,type1,20.0,True
+1936,22.0,Poland,Poland,POL,0,4,5,9,False,type1,22.0,False
+1936,23.0,Denmark,Denmark,DEN,0,2,3,5,False,type1,23.0,False
+1936,24.0,Latvia,Latvia,LAT,0,1,1,2,False,type1,24.0,False
+1936,25.0,Romania,Romania,ROU,0,1,0,1,False,type1,25.0,False
+1936,,South Africa,South Africa,RSA,0,1,0,1,False,type1,25.0,True
+1936,,Yugoslavia,Yugoslavia,YUG,0,1,0,1,False,type1,25.0,True
+1936,28.0,Belgium,Belgium,BEL,0,0,3,3,False,type1,28.0,False
+1936,,Mexico,Mexico,MEX,0,0,3,3,False,type1,28.0,True
+1936,30.0,Australia,Australia,AUS,0,0,1,1,False,type1,30.0,False
+1936,,Philippines,Philippines,PHI,0,0,1,1,False,type1,30.0,True
+1936,,Portugal,Portugal,POR,0,0,1,1,False,type1,30.0,True

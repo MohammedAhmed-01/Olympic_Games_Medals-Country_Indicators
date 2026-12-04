@@ -1,0 +1,42 @@
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout,rank_clean,rank_was_missing
+1976,1.0,Soviet Union,Soviet Union,URS,49,41,35,125,False,type1,1.0,False
+1976,2.0,East Germany,East Germany,GDR,40,25,25,90,False,type1,2.0,False
+1976,3.0,United States,United States,USA,34,35,25,94,False,type1,3.0,False
+1976,4.0,West Germany,West Germany,FRG,10,12,17,39,False,type1,4.0,False
+1976,5.0,Japan,Japan,JPN,9,6,10,25,False,type1,5.0,False
+1976,6.0,Poland,Poland,POL,7,6,13,26,False,type1,6.0,False
+1976,7.0,Bulgaria,Bulgaria,BUL,6,9,7,22,False,type1,7.0,False
+1976,8.0,Cuba,Cuba,CUB,6,4,3,13,False,type1,8.0,False
+1976,9.0,Romania,Romania,ROU,4,9,14,27,False,type1,9.0,False
+1976,10.0,Hungary,Hungary,HUN,4,5,13,22,False,type1,10.0,False
+1976,11.0,Finland,Finland,FIN,4,2,0,6,False,type1,11.0,False
+1976,12.0,Sweden,Sweden,SWE,4,1,0,5,False,type1,12.0,False
+1976,13.0,Great Britain,Great Britain,GBR,3,5,5,13,False,type1,13.0,False
+1976,14.0,Italy,Italy,ITA,2,7,4,13,False,type1,14.0,False
+1976,15.0,France,France,FRA,2,3,4,9,False,type1,15.0,False
+1976,16.0,Yugoslavia,Yugoslavia,YUG,2,3,3,8,False,type1,16.0,False
+1976,17.0,Czechoslovakia,Czechoslovakia,TCH,2,2,4,8,False,type1,17.0,False
+1976,18.0,New Zealand,New Zealand,NZL,2,1,1,4,False,type1,18.0,False
+1976,19.0,South Korea,South Korea,KOR,1,1,4,6,False,type1,19.0,False
+1976,20.0,Switzerland,Switzerland,SUI,1,1,2,4,False,type1,20.0,False
+1976,21.0,Jamaica,Jamaica,JAM,1,1,0,2,False,type1,21.0,False
+1976,,North Korea,North Korea,PRK,1,1,0,2,False,type1,21.0,True
+1976,,Norway,Norway,NOR,1,1,0,2,False,type1,21.0,True
+1976,24.0,Denmark,Denmark,DEN,1,0,2,3,False,type1,24.0,False
+1976,25.0,Mexico,Mexico,MEX,1,0,1,2,False,type1,25.0,False
+1976,26.0,Trinidad and Tobago,Trinidad and Tobago,TTO,1,0,0,1,False,type1,26.0,False
+1976,27.0,Canada *,Canada,CAN,0,5,6,11,True,type1,27.0,False
+1976,28.0,Belgium,Belgium,BEL,0,3,3,6,False,type1,28.0,False
+1976,29.0,Netherlands,Netherlands,NED,0,2,3,5,False,type1,29.0,False
+1976,30.0,Portugal,Portugal,POR,0,2,0,2,False,type1,30.0,False
+1976,,Spain,Spain,ESP,0,2,0,2,False,type1,30.0,True
+1976,32.0,Australia,Australia,AUS,0,1,4,5,False,type1,32.0,False
+1976,33.0,Iran,Iran,IRI,0,1,1,2,False,type1,33.0,False
+1976,34.0,Mongolia,Mongolia,MGL,0,1,0,1,False,type1,34.0,False
+1976,,Venezuela,Venezuela,VEN,0,1,0,1,False,type1,34.0,True
+1976,36.0,Brazil,Brazil,BRA,0,0,2,2,False,type1,36.0,False
+1976,37.0,Austria,Austria,AUT,0,0,1,1,False,type1,37.0,False
+1976,,Bermuda,Bermuda,BER,0,0,1,1,False,type1,37.0,True
+1976,,Pakistan,Pakistan,PAK,0,0,1,1,False,type1,37.0,True
+1976,,Puerto Rico,Puerto Rico,PUR,0,0,1,1,False,type1,37.0,True
+1976,,Thailand,Thailand,THA,0,0,1,1,False,type1,37.0,True

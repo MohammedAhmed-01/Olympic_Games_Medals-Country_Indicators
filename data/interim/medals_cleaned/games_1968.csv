@@ -1,0 +1,45 @@
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout,rank_clean,rank_was_missing
+1968,1.0,United States,United States,USA,45,28,34,107,False,type2,1.0,False
+1968,2.0,Soviet Union,Soviet Union,URS,29,32,30,91,False,type2,2.0,False
+1968,3.0,Japan,Japan,JPN,11,7,7,25,False,type2,3.0,False
+1968,4.0,Hungary,Hungary,HUN,10,10,12,32,False,type2,4.0,False
+1968,5.0,East Germany,East Germany,GDR,9,9,7,25,False,type2,5.0,False
+1968,6.0,France,France,FRA,7,3,5,15,False,type2,6.0,False
+1968,7.0,Czechoslovakia,Czechoslovakia,TCH,7,2,4,13,False,type2,7.0,False
+1968,8.0,West Germany,West Germany,FRG,5,11,10,26,False,type2,8.0,False
+1968,9.0,Australia,Australia,AUS,5,7,5,17,False,type2,9.0,False
+1968,10.0,Great Britain,Great Britain,GBR,5,5,3,13,False,type2,10.0,False
+1968,11.0,Poland,Poland,POL,5,2,11,18,False,type2,11.0,False
+1968,12.0,Romania,Romania,ROU,4,6,5,15,False,type2,12.0,False
+1968,13.0,Italy,Italy,ITA,3,4,9,16,False,type2,13.0,False
+1968,14.0,Kenya,Kenya,KEN,3,4,2,9,False,type2,14.0,False
+1968,15.0,Mexico *,Mexico,MEX,3,3,3,9,True,type2,15.0,False
+1968,16.0,Yugoslavia,Yugoslavia,YUG,3,3,2,8,False,type2,16.0,False
+1968,17.0,Netherlands,Netherlands,NED,3,3,1,7,False,type2,17.0,False
+1968,18.0,Bulgaria,Bulgaria,BUL,2,4,3,9,False,type2,18.0,False
+1968,19.0,Iran,Iran,IRI,2,1,2,5,False,type2,19.0,False
+1968,20.0,Sweden,Sweden,SWE,2,1,1,4,False,type2,20.0,False
+1968,21.0,Turkey,Turkey,TUR,2,0,0,2,False,type2,21.0,False
+1968,22.0,Denmark,Denmark,DEN,1,4,3,8,False,type2,22.0,False
+1968,23.0,Canada,Canada,CAN,1,3,1,5,False,type2,23.0,False
+1968,24.0,Finland,Finland,FIN,1,2,1,4,False,type2,24.0,False
+1968,25.0,Ethiopia,Ethiopia,ETH,1,1,0,2,False,type2,25.0,False
+1968,,Norway,Norway,NOR,1,1,0,2,False,type2,25.0,True
+1968,27.0,New Zealand,New Zealand,NZL,1,0,2,3,False,type2,27.0,False
+1968,28.0,Tunisia,Tunisia,TUN,1,0,1,2,False,type2,28.0,False
+1968,29.0,Pakistan,Pakistan,PAK,1,0,0,1,False,type2,29.0,False
+1968,,Venezuela,Venezuela,VEN,1,0,0,1,False,type2,29.0,True
+1968,31.0,Cuba,Cuba,CUB,0,4,0,4,False,type2,31.0,False
+1968,32.0,Austria,Austria,AUT,0,2,2,4,False,type2,32.0,False
+1968,33.0,Switzerland,Switzerland,SUI,0,1,4,5,False,type2,33.0,False
+1968,34.0,Mongolia,Mongolia,MGL,0,1,3,4,False,type2,34.0,False
+1968,35.0,Brazil,Brazil,BRA,0,1,2,3,False,type2,35.0,False
+1968,36.0,Belgium,Belgium,BEL,0,1,1,2,False,type2,36.0,False
+1968,,South Korea,South Korea,KOR,0,1,1,2,False,type2,36.0,True
+1968,,Uganda,Uganda,UGA,0,1,1,2,False,type2,36.0,True
+1968,39.0,Cameroon,Cameroon,CMR,0,1,0,1,False,type2,39.0,False
+1968,,Jamaica,Jamaica,JAM,0,1,0,1,False,type2,39.0,True
+1968,41.0,Argentina,Argentina,ARG,0,0,2,2,False,type2,41.0,False
+1968,42.0,Greece,Greece,GRE,0,0,1,1,False,type2,42.0,False
+1968,,India,India,IND,0,0,1,1,False,type2,42.0,True
+1968,,Taiwan,Taiwan,TWN,0,0,1,1,False,type2,42.0,True

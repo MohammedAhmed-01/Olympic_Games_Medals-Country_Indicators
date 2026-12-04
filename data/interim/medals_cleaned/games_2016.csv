@@ -1,0 +1,87 @@
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout,rank_clean,rank_was_missing
+2016,1.0,United States,United States,USA,46,37,38,121,False,type1,1.0,False
+2016,2.0,Great Britain,Great Britain,GBR,27,23,17,67,False,type1,2.0,False
+2016,3.0,China,China,CHN,26,18,26,70,False,type1,3.0,False
+2016,4.0,Russia ‡,Russia,RUS,19,17,20,56,True,type1,4.0,False
+2016,5.0,Germany,Germany,GER,17,10,15,42,False,type1,5.0,False
+2016,6.0,Japan,Japan,JPN,12,8,21,41,False,type1,6.0,False
+2016,7.0,France,France,FRA,10,18,14,42,False,type1,7.0,False
+2016,8.0,South Korea,South Korea,KOR,9,3,9,21,False,type1,8.0,False
+2016,9.0,Italy,Italy,ITA,8,12,8,28,False,type1,9.0,False
+2016,10.0,Australia,Australia,AUS,8,11,10,29,False,type1,10.0,False
+2016,11.0,Netherlands,Netherlands,NED,8,7,4,19,False,type1,11.0,False
+2016,12.0,Hungary,Hungary,HUN,8,3,4,15,False,type1,12.0,False
+2016,13.0,Brazil *,Brazil,BRA,7,6,6,19,True,type1,13.0,False
+2016,14.0,Spain,Spain,ESP,7,4,6,17,False,type1,14.0,False
+2016,15.0,Kenya,Kenya,KEN,6,6,1,13,False,type1,15.0,False
+2016,16.0,Jamaica,Jamaica,JAM,6,3,2,11,False,type1,16.0,False
+2016,17.0,Croatia,Croatia,CRO,5,3,2,10,False,type1,17.0,False
+2016,18.0,Cuba,Cuba,CUB,5,2,4,11,False,type1,18.0,False
+2016,19.0,New Zealand,New Zealand,NZL,4,9,5,18,False,type1,19.0,False
+2016,20.0,Canada,Canada,CAN,4,3,15,22,False,type1,20.0,False
+2016,21.0,Uzbekistan,Uzbekistan,UZB,4,2,7,13,False,type1,21.0,False
+2016,22.0,Colombia ‡,Colombia,COL,3,2,3,8,True,type1,22.0,False
+2016,23.0,Switzerland,Switzerland,SUI,3,2,2,7,False,type1,23.0,False
+2016,24.0,Iran,Iran,IRI,3,1,4,8,False,type1,24.0,False
+2016,25.0,Greece,Greece,GRE,3,1,2,6,False,type1,25.0,False
+2016,26.0,Argentina,Argentina,ARG,3,1,0,4,False,type1,26.0,False
+2016,27.0,Denmark,Denmark,DEN,2,6,7,15,False,type1,27.0,False
+2016,28.0,Sweden,Sweden,SWE,2,6,3,11,False,type1,28.0,False
+2016,29.0,South Africa,South Africa,RSA,2,6,2,10,False,type1,29.0,False
+2016,30.0,Kazakhstan ‡,Kazakhstan,KAZ,2,5,10,17,True,type1,30.0,False
+2016,31.0,Ukraine,Ukraine,UKR,2,5,4,11,False,type1,31.0,False
+2016,32.0,Serbia,Serbia,SRB,2,4,2,8,False,type1,32.0,False
+2016,33.0,Poland,Poland,POL,2,3,6,11,False,type1,33.0,False
+2016,34.0,North Korea,North Korea,PRK,2,3,2,7,False,type1,34.0,False
+2016,35.0,Belgium,Belgium,BEL,2,2,2,6,False,type1,35.0,False
+2016,,Thailand,Thailand,THA,2,2,2,6,False,type1,35.0,True
+2016,37.0,Slovakia,Slovakia,SVK,2,2,0,4,False,type1,37.0,False
+2016,38.0,Georgia,Georgia,GEO,2,1,4,7,False,type1,38.0,False
+2016,39.0,Azerbaijan,Azerbaijan,AZE,1,7,10,18,False,type1,39.0,False
+2016,40.0,Belarus,Belarus,BLR,1,4,4,9,False,type1,40.0,False
+2016,41.0,Turkey,Turkey,TUR,1,3,4,8,False,type1,41.0,False
+2016,42.0,Armenia,Armenia,ARM,1,3,0,4,False,type1,42.0,False
+2016,43.0,Czech Republic,Czech Republic,CZE,1,2,7,10,False,type1,43.0,False
+2016,44.0,Ethiopia,Ethiopia,ETH,1,2,5,8,False,type1,44.0,False
+2016,45.0,Slovenia,Slovenia,SLO,1,2,1,4,False,type1,45.0,False
+2016,46.0,Indonesia,Indonesia,INA,1,2,0,3,False,type1,46.0,False
+2016,47.0,Romania ‡,Romania,ROU,1,1,2,4,True,type1,47.0,False
+2016,48.0,Bahrain,Bahrain,BRN,1,1,0,2,False,type1,48.0,False
+2016,,Vietnam,Vietnam,VIE,1,1,0,2,False,type1,48.0,True
+2016,50.0,Chinese Taipei,Chinese Taipei,TPE,1,0,2,3,False,type1,50.0,False
+2016,51.0,Bahamas,Bahamas,BAH,1,0,1,2,False,type1,51.0,False
+2016,,Independent Olympic Athletes [ D ],Independent Olympic Athletes,IOA,1,0,1,2,False,type1,51.0,True
+2016,,Ivory Coast,Ivory Coast,CIV,1,0,1,2,False,type1,51.0,True
+2016,54.0,Fiji,Fiji,FIJ,1,0,0,1,False,type1,54.0,False
+2016,,Jordan,Jordan,JOR,1,0,0,1,False,type1,54.0,True
+2016,,Kosovo,Kosovo,KOS,1,0,0,1,False,type1,54.0,True
+2016,,Puerto Rico,Puerto Rico,PUR,1,0,0,1,False,type1,54.0,True
+2016,,Singapore,Singapore,SGP,1,0,0,1,False,type1,54.0,True
+2016,,Tajikistan,Tajikistan,TJK,1,0,0,1,False,type1,54.0,True
+2016,60.0,Malaysia,Malaysia,MAS,0,4,1,5,False,type1,60.0,False
+2016,61.0,Mexico,Mexico,MEX,0,3,2,5,False,type1,61.0,False
+2016,62.0,Venezuela ‡,Venezuela,VEN,0,2,1,3,True,type1,62.0,False
+2016,63.0,Algeria,Algeria,ALG,0,2,0,2,False,type1,63.0,False
+2016,,Ireland,Ireland,IRL,0,2,0,2,False,type1,63.0,True
+2016,65.0,Lithuania,Lithuania,LTU,0,1,3,4,False,type1,65.0,False
+2016,66.0,Bulgaria,Bulgaria,BUL,0,1,2,3,False,type1,66.0,False
+2016,67.0,India,India,IND,0,1,1,2,False,type1,67.0,False
+2016,,Mongolia,Mongolia,MGL,0,1,1,2,False,type1,67.0,True
+2016,69.0,Burundi,Burundi,BDI,0,1,0,1,False,type1,69.0,False
+2016,,Grenada,Grenada,GRN,0,1,0,1,False,type1,69.0,True
+2016,,Niger,Niger,NIG,0,1,0,1,False,type1,69.0,True
+2016,,Philippines,Philippines,PHI,0,1,0,1,False,type1,69.0,True
+2016,,Qatar,Qatar,QAT,0,1,0,1,False,type1,69.0,True
+2016,74.0,Norway,Norway,NOR,0,0,4,4,False,type1,74.0,False
+2016,75.0,Egypt,Egypt,EGY,0,0,3,3,False,type1,75.0,False
+2016,,Tunisia,Tunisia,TUN,0,0,3,3,False,type1,75.0,True
+2016,77.0,Israel,Israel,ISR,0,0,2,2,False,type1,77.0,False
+2016,78.0,Austria,Austria,AUT,0,0,1,1,False,type1,78.0,False
+2016,,Dominican Republic,Dominican Republic,DOM,0,0,1,1,False,type1,78.0,True
+2016,,Estonia,Estonia,EST,0,0,1,1,False,type1,78.0,True
+2016,,Finland,Finland,FIN,0,0,1,1,False,type1,78.0,True
+2016,,Morocco,Morocco,MAR,0,0,1,1,False,type1,78.0,True
+2016,,Nigeria,Nigeria,NGR,0,0,1,1,False,type1,78.0,True
+2016,,Portugal,Portugal,POR,0,0,1,1,False,type1,78.0,True
+2016,,Trinidad and Tobago,Trinidad and Tobago,TTO,0,0,1,1,False,type1,78.0,True
+2016,,United Arab Emirates,United Arab Emirates,UAE,0,0,1,1,False,type1,78.0,True

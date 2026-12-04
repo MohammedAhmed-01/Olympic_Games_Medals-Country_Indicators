@@ -1,0 +1,20 @@
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout,rank_clean,rank_was_missing
+1908,1.0,Great Britain *,Great Britain,GBR,56,51,39,146,True,type1,1.0,False
+1908,2.0,United States,United States,USA,23,12,12,47,False,type1,2.0,False
+1908,3.0,Sweden,Sweden,SWE,8,6,11,25,False,type1,3.0,False
+1908,4.0,France,France,FRA,5,5,9,19,False,type1,4.0,False
+1908,5.0,Germany,Germany,GER,3,5,5,13,False,type1,5.0,False
+1908,6.0,Hungary,Hungary,HUN,3,4,2,9,False,type1,6.0,False
+1908,7.0,Canada,Canada,CAN,3,3,10,16,False,type1,7.0,False
+1908,8.0,Norway,Norway,NOR,2,3,3,8,False,type1,8.0,False
+1908,9.0,Italy,Italy,ITA,2,2,0,4,False,type1,9.0,False
+1908,10.0,Belgium,Belgium,BEL,1,5,2,8,False,type1,10.0,False
+1908,11.0,Australasia,Australasia,ANZ,1,2,2,5,False,type1,11.0,False
+1908,12.0,Russian Empire,Russian Empire,RU1,1,2,0,3,False,type1,12.0,False
+1908,13.0,Finland,Finland,FIN,1,1,3,5,False,type1,13.0,False
+1908,14.0,South Africa,South Africa,RSA,1,1,0,2,False,type1,14.0,False
+1908,15.0,Greece [a],Greece,GRE,0,3,1,4,False,type1,15.0,False
+1908,16.0,Denmark,Denmark,DEN,0,2,3,5,False,type1,16.0,False
+1908,17.0,Bohemia,Bohemia,BOH,0,0,2,2,False,type1,17.0,False
+1908,,Netherlands,Netherlands,NED,0,0,2,2,False,type1,17.0,True
+1908,19.0,Austria,Austria,AUT,0,0,1,1,False,type1,19.0,False

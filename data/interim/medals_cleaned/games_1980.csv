@@ -1,0 +1,37 @@
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout,rank_clean,rank_was_missing
+1980,1.0,Soviet Union *,Soviet Union,URS,80,69,46,195,True,type1,1.0,False
+1980,2.0,East Germany,East Germany,GDR,47,37,42,126,False,type1,2.0,False
+1980,3.0,Bulgaria,Bulgaria,BUL,8,16,17,41,False,type1,3.0,False
+1980,4.0,Cuba,Cuba,CUB,8,7,5,20,False,type1,4.0,False
+1980,5.0,Italy,Italy,ITA,8,3,4,15,False,type1,5.0,False
+1980,6.0,Hungary,Hungary,HUN,7,10,15,32,False,type1,6.0,False
+1980,7.0,Romania,Romania,ROU,6,6,13,25,False,type1,7.0,False
+1980,8.0,France,France,FRA,6,5,3,14,False,type1,8.0,False
+1980,9.0,Great Britain,Great Britain,GBR,5,7,9,21,False,type1,9.0,False
+1980,10.0,Poland,Poland,POL,3,14,15,32,False,type1,10.0,False
+1980,11.0,Sweden,Sweden,SWE,3,3,6,12,False,type1,11.0,False
+1980,12.0,Finland,Finland,FIN,3,1,4,8,False,type1,12.0,False
+1980,13.0,Czechoslovakia,Czechoslovakia,TCH,2,3,9,14,False,type1,13.0,False
+1980,14.0,Yugoslavia,Yugoslavia,YUG,2,3,4,9,False,type1,14.0,False
+1980,15.0,Australia,Australia,AUS,2,2,5,9,False,type1,15.0,False
+1980,16.0,Denmark,Denmark,DEN,2,1,2,5,False,type1,16.0,False
+1980,17.0,Brazil,Brazil,BRA,2,0,2,4,False,type1,17.0,False
+1980,,Ethiopia,Ethiopia,ETH,2,0,2,4,False,type1,17.0,True
+1980,19.0,Switzerland,Switzerland,SUI,2,0,0,2,False,type1,19.0,False
+1980,20.0,Spain,Spain,ESP,1,3,2,6,False,type1,20.0,False
+1980,21.0,Austria,Austria,AUT,1,2,1,4,False,type1,21.0,False
+1980,22.0,Greece,Greece,GRE,1,0,2,3,False,type1,22.0,False
+1980,23.0,Belgium,Belgium,BEL,1,0,0,1,False,type1,23.0,False
+1980,,India,India,IND,1,0,0,1,False,type1,23.0,True
+1980,,Zimbabwe,Zimbabwe,ZIM,1,0,0,1,False,type1,23.0,True
+1980,26.0,North Korea,North Korea,PRK,0,3,2,5,False,type1,26.0,False
+1980,27.0,Mongolia,Mongolia,MGL,0,2,2,4,False,type1,27.0,False
+1980,28.0,Tanzania,Tanzania,TAN,0,2,0,2,False,type1,28.0,False
+1980,29.0,Mexico,Mexico,MEX,0,1,3,4,False,type1,29.0,False
+1980,30.0,Netherlands,Netherlands,NED,0,1,2,3,False,type1,30.0,False
+1980,31.0,Ireland,Ireland,IRL,0,1,1,2,False,type1,31.0,False
+1980,32.0,Uganda,Uganda,UGA,0,1,0,1,False,type1,32.0,False
+1980,,Venezuela,Venezuela,VEN,0,1,0,1,False,type1,32.0,True
+1980,34.0,Jamaica,Jamaica,JAM,0,0,3,3,False,type1,34.0,False
+1980,35.0,Guyana,Guyana,GUY,0,0,1,1,False,type1,35.0,False
+1980,,Lebanon,Lebanon,LBN,0,0,1,1,False,type1,35.0,True

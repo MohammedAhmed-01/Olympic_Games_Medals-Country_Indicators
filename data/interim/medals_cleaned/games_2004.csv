@@ -1,0 +1,75 @@
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout,rank_clean,rank_was_missing
+2004,1.0,United States ‡,United States,USA,36,39,26,101,True,type1,1.0,False
+2004,2.0,China,China,CHN,32,17,14,63,False,type1,2.0,False
+2004,3.0,Russia ‡,Russia,RUS,28,26,36,90,True,type1,3.0,False
+2004,4.0,Australia ‡,Australia,AUS,17,16,17,50,True,type1,4.0,False
+2004,5.0,Japan ‡,Japan,JPN,16,9,12,37,True,type1,5.0,False
+2004,6.0,Germany ‡,Germany,GER,13,16,20,49,True,type1,6.0,False
+2004,7.0,France,France,FRA,11,9,13,33,False,type1,7.0,False
+2004,8.0,Italy,Italy,ITA,10,11,11,32,False,type1,8.0,False
+2004,9.0,South Korea,South Korea,KOR,9,12,9,30,False,type1,9.0,False
+2004,10.0,Great Britain,Great Britain,GBR,9,9,12,30,False,type1,10.0,False
+2004,11.0,Cuba ‡,Cuba,CUB,9,7,11,27,True,type1,11.0,False
+2004,12.0,Hungary ‡,Hungary,HUN,8,6,3,17,True,type1,12.0,False
+2004,13.0,Ukraine ‡,Ukraine,UKR,8,5,9,22,True,type1,13.0,False
+2004,14.0,Romania,Romania,ROU,8,5,6,19,False,type1,14.0,False
+2004,15.0,Greece *‡,Greece,GRE,6,6,4,16,True,type1,15.0,False
+2004,16.0,Brazil ‡,Brazil,BRA,5,2,3,10,True,type1,16.0,False
+2004,17.0,Norway,Norway,NOR,5,0,1,6,False,type1,17.0,False
+2004,18.0,Netherlands,Netherlands,NED,4,9,9,22,False,type1,18.0,False
+2004,19.0,Sweden,Sweden,SWE,4,2,1,7,False,type1,19.0,False
+2004,20.0,Spain ‡,Spain,ESP,3,11,6,20,True,type1,20.0,False
+2004,21.0,Canada,Canada,CAN,3,6,3,12,False,type1,21.0,False
+2004,22.0,Turkey ‡,Turkey,TUR,3,3,4,10,True,type1,22.0,False
+2004,23.0,Poland,Poland,POL,3,2,5,10,False,type1,23.0,False
+2004,24.0,New Zealand,New Zealand,NZL,3,2,0,5,False,type1,24.0,False
+2004,25.0,Thailand,Thailand,THA,3,1,4,8,False,type1,25.0,False
+2004,26.0,Belarus ‡,Belarus,BLR,2,5,6,13,True,type1,26.0,False
+2004,27.0,Austria,Austria,AUT,2,4,1,7,False,type1,27.0,False
+2004,28.0,Ethiopia,Ethiopia,ETH,2,3,2,7,False,type1,28.0,False
+2004,29.0,Iran,Iran,IRI,2,2,2,6,False,type1,29.0,False
+2004,,Slovakia,Slovakia,SVK,2,2,2,6,False,type1,29.0,True
+2004,31.0,Chinese Taipei,Chinese Taipei,TPE,2,2,1,5,False,type1,31.0,False
+2004,32.0,Georgia,Georgia,GEO,2,2,0,4,False,type1,32.0,False
+2004,33.0,Bulgaria,Bulgaria,BUL,2,1,9,12,False,type1,33.0,False
+2004,34.0,Denmark ‡,Denmark,DEN,2,1,5,8,True,type1,34.0,False
+2004,35.0,Jamaica,Jamaica,JAM,2,1,2,5,False,type1,35.0,False
+2004,,Uzbekistan,Uzbekistan,UZB,2,1,2,5,False,type1,35.0,True
+2004,37.0,Morocco,Morocco,MAR,2,1,0,3,False,type1,37.0,False
+2004,38.0,Argentina,Argentina,ARG,2,0,4,6,False,type1,38.0,False
+2004,39.0,Chile,Chile,CHI,2,0,1,3,False,type1,39.0,False
+2004,40.0,Kazakhstan,Kazakhstan,KAZ,1,4,3,8,False,type1,40.0,False
+2004,41.0,Kenya,Kenya,KEN,1,4,2,7,False,type1,41.0,False
+2004,42.0,Czech Republic ‡,Czech Republic,CZE,1,3,5,9,True,type1,42.0,False
+2004,43.0,South Africa,South Africa,RSA,1,3,2,6,False,type1,43.0,False
+2004,44.0,Croatia,Croatia,CRO,1,2,2,5,False,type1,44.0,False
+2004,45.0,Lithuania ‡,Lithuania,LTU,1,2,0,3,True,type1,45.0,False
+2004,46.0,Egypt,Egypt,EGY,1,1,3,5,False,type1,46.0,False
+2004,,Switzerland,Switzerland,SUI,1,1,3,5,False,type1,46.0,True
+2004,48.0,Indonesia,Indonesia,INA,1,1,2,4,False,type1,48.0,False
+2004,49.0,Zimbabwe,Zimbabwe,ZIM,1,1,1,3,False,type1,49.0,False
+2004,50.0,Azerbaijan,Azerbaijan,AZE,1,0,4,5,False,type1,50.0,False
+2004,51.0,Belgium,Belgium,BEL,1,0,2,3,False,type1,51.0,False
+2004,52.0,Bahamas,Bahamas,BAH,1,0,1,2,False,type1,52.0,False
+2004,,Israel,Israel,ISR,1,0,1,2,False,type1,52.0,True
+2004,54.0,Cameroon,Cameroon,CMR,1,0,0,1,False,type1,54.0,False
+2004,,Dominican Republic,Dominican Republic,DOM,1,0,0,1,False,type1,54.0,True
+2004,,United Arab Emirates,United Arab Emirates,UAE,1,0,0,1,False,type1,54.0,True
+2004,57.0,North Korea,North Korea,PRK,0,4,1,5,False,type1,57.0,False
+2004,58.0,Latvia,Latvia,LAT,0,4,0,4,False,type1,58.0,False
+2004,59.0,Mexico,Mexico,MEX,0,3,1,4,False,type1,59.0,False
+2004,60.0,Portugal,Portugal,POR,0,2,1,3,False,type1,60.0,False
+2004,61.0,Finland,Finland,FIN,0,2,0,2,False,type1,61.0,False
+2004,,Serbia and Montenegro,Serbia and Montenegro,SCG,0,2,0,2,False,type1,61.0,True
+2004,63.0,Slovenia,Slovenia,SLO,0,1,3,4,False,type1,63.0,False
+2004,64.0,Estonia ‡,Estonia,EST,0,1,2,3,True,type1,64.0,False
+2004,65.0,Hong Kong,Hong Kong,HKG,0,1,0,1,False,type1,65.0,False
+2004,,India,India,IND,0,1,0,1,False,type1,65.0,True
+2004,,Paraguay,Paraguay,PAR,0,1,0,1,False,type1,65.0,True
+2004,68.0,Colombia,Colombia,COL,0,0,2,2,False,type1,68.0,False
+2004,,Nigeria,Nigeria,NGR,0,0,2,2,False,type1,68.0,True
+2004,,Venezuela ‡,Venezuela,VEN,0,0,2,2,True,type1,68.0,True
+2004,71.0,Eritrea,Eritrea,ERI,0,0,1,1,False,type1,71.0,False
+2004,,Mongolia,Mongolia,MGL,0,0,1,1,False,type1,71.0,True
+2004,,Syria,Syria,SYR,0,0,1,1,False,type1,71.0,True
+2004,,Trinidad and Tobago,Trinidad and Tobago,TTO,0,0,1,1,False,type1,71.0,True

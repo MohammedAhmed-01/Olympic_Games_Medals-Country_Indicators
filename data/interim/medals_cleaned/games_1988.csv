@@ -1,0 +1,53 @@
+games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout,rank_clean,rank_was_missing
+1988,1.0,Soviet Union,Soviet Union,URS,55,31,46,132,False,type1,1.0,False
+1988,2.0,East Germany,East Germany,GDR,37,35,30,102,False,type1,2.0,False
+1988,3.0,United States,United States,USA,36,31,27,94,False,type1,3.0,False
+1988,4.0,South Korea *,South Korea,KOR,12,10,11,33,True,type1,4.0,False
+1988,5.0,West Germany,West Germany,FRG,11,14,15,40,False,type1,5.0,False
+1988,6.0,Hungary,Hungary,HUN,11,6,6,23,False,type1,6.0,False
+1988,7.0,Bulgaria,Bulgaria,BUL,10,12,13,35,False,type1,7.0,False
+1988,8.0,Romania,Romania,ROU,7,11,6,24,False,type1,8.0,False
+1988,9.0,France,France,FRA,6,4,6,16,False,type1,9.0,False
+1988,10.0,Italy,Italy,ITA,6,4,4,14,False,type1,10.0,False
+1988,11.0,China,China,CHN,5,11,12,28,False,type1,11.0,False
+1988,12.0,Great Britain,Great Britain,GBR,5,10,9,24,False,type1,12.0,False
+1988,13.0,Kenya,Kenya,KEN,5,2,2,9,False,type1,13.0,False
+1988,14.0,Japan,Japan,JPN,4,3,7,14,False,type1,14.0,False
+1988,15.0,Australia,Australia,AUS,3,6,5,14,False,type1,15.0,False
+1988,16.0,Yugoslavia,Yugoslavia,YUG,3,4,5,12,False,type1,16.0,False
+1988,17.0,Czechoslovakia,Czechoslovakia,TCH,3,3,2,8,False,type1,17.0,False
+1988,18.0,New Zealand,New Zealand,NZL,3,2,8,13,False,type1,18.0,False
+1988,19.0,Canada,Canada,CAN,3,2,5,10,False,type1,19.0,False
+1988,20.0,Poland,Poland,POL,2,5,9,16,False,type1,20.0,False
+1988,21.0,Norway,Norway,NOR,2,3,0,5,False,type1,21.0,False
+1988,22.0,Netherlands,Netherlands,NED,2,2,5,9,False,type1,22.0,False
+1988,23.0,Denmark,Denmark,DEN,2,1,1,4,False,type1,23.0,False
+1988,24.0,Brazil,Brazil,BRA,1,2,3,6,False,type1,24.0,False
+1988,25.0,Finland,Finland,FIN,1,1,2,4,False,type1,25.0,False
+1988,,Spain,Spain,ESP,1,1,2,4,False,type1,25.0,True
+1988,27.0,Turkey,Turkey,TUR,1,1,0,2,False,type1,27.0,False
+1988,28.0,Morocco,Morocco,MAR,1,0,2,3,False,type1,28.0,False
+1988,29.0,Austria,Austria,AUT,1,0,0,1,False,type1,29.0,False
+1988,,Portugal,Portugal,POR,1,0,0,1,False,type1,29.0,True
+1988,,Suriname,Suriname,SUR,1,0,0,1,False,type1,29.0,True
+1988,32.0,Sweden,Sweden,SWE,0,4,7,11,False,type1,32.0,False
+1988,33.0,Switzerland,Switzerland,SUI,0,2,2,4,False,type1,33.0,False
+1988,34.0,Jamaica,Jamaica,JAM,0,2,0,2,False,type1,34.0,False
+1988,35.0,Argentina,Argentina,ARG,0,1,1,2,False,type1,35.0,False
+1988,36.0,Chile,Chile,CHI,0,1,0,1,False,type1,36.0,False
+1988,,Costa Rica,Costa Rica,CRC,0,1,0,1,False,type1,36.0,True
+1988,,Indonesia,Indonesia,INA,0,1,0,1,False,type1,36.0,True
+1988,,Iran,Iran,IRI,0,1,0,1,False,type1,36.0,True
+1988,,Netherlands Antilles,Netherlands Antilles,AHO,0,1,0,1,False,type1,36.0,True
+1988,,Peru,Peru,PER,0,1,0,1,False,type1,36.0,True
+1988,,Senegal,Senegal,SEN,0,1,0,1,False,type1,36.0,True
+1988,,Virgin Islands,Virgin Islands,ISV,0,1,0,1,False,type1,36.0,True
+1988,44.0,Belgium,Belgium,BEL,0,0,2,2,False,type1,44.0,False
+1988,,Mexico,Mexico,MEX,0,0,2,2,False,type1,44.0,True
+1988,46.0,Colombia,Colombia,COL,0,0,1,1,False,type1,46.0,False
+1988,,Djibouti,Djibouti,DJI,0,0,1,1,False,type1,46.0,True
+1988,,Greece,Greece,GRE,0,0,1,1,False,type1,46.0,True
+1988,,Mongolia,Mongolia,MGL,0,0,1,1,False,type1,46.0,True
+1988,,Pakistan,Pakistan,PAK,0,0,1,1,False,type1,46.0,True
+1988,,Philippines,Philippines,PHI,0,0,1,1,False,type1,46.0,True
+1988,,Thailand,Thailand,THA,0,0,1,1,False,type1,46.0,True
